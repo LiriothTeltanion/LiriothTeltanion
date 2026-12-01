@@ -1,54 +1,51 @@
 <!-- profile-version: 2.12.0; release-tag: v2.12.0; release-title: Profile 2.12.0 — Live Websites Edition -->
 
 <a id="top"></a>
-<div align="center">
 
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />
-  <source media="(max-width: 640px)" srcset="./assets/profile-banner-mobile-animated.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-static.svg" />
-  <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />
+  <source media="(max-width: 640px)" srcset="./assets/profile-banner-mobile-static.svg" />
+  <img src="./assets/profile-banner-static.svg" width="100%" alt="Kevin Cusnir · Lirioth Teltanion, blue creative identity" />
 </picture>
 
-# Kevin Cusnir · Lirioth Teltanion ✨
+# Kevin Cusnir | Lirioth Teltanion
 
-<p><strong>Junior Frontend & Full-Stack Developer · Creative Technologist</strong></p>
+**Junior Full-Stack Developer · QA · Automation**
 
-**I build React, TypeScript, Python and SQL products with accessible multilingual UX, data honesty and practical automation.**
+Based in Be'er Sheva, Israel. I build accessible, multilingual applications and care about what happens after the first successful demo: reliable behavior, useful tests, clear documentation, and maintainable code.
 
-[💼 LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · [📄 CV EN](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [CV ES](https://github.com/LiriothTeltanion/CV/blob/main/CV_ES.md) · [CV HE](https://github.com/LiriothTeltanion/CV/blob/main/CV_HE.md) · [✉️ Email](mailto:kevincusnir@gmail.com) · [🎧 Nova Music Lab live](https://liriothteltanion.github.io/NovaMusicLab/) · [א Ivrit Sheli live](https://ivrit-sheli.onrender.com)
+I'm completing my full-stack training at Developers Institute and looking for junior development, QA and automation opportunities where I can contribute, learn from feedback and grow with a team.
 
-**Open to:** Junior Frontend & Full-Stack roles · **Born in:** San Cristóbal, Venezuela · **Based in:** Beersheba, Israel · **Languages:** ES · EN · HE
+[Portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · [CV (EN)](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [CV (ES)](https://github.com/LiriothTeltanion/CV/blob/main/CV_ES.md) · [CV (HE)](https://github.com/LiriothTeltanion/CV/blob/main/CV_HE.md) · [Email](mailto:kevincusnir@gmail.com)
 
-[Read in English](./README.md) · [Leer en español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)
+## Featured work
 
-[Websites](#-live-websites) · [Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Global](#-global-communication) · [Contact](#-contact)
+| Project | What it delivers |
+| --- | --- |
+| [IvritSheli](https://github.com/LiriothTeltanion/IvritSheli) | Hebrew learning with spaced practice, multilingual interfaces and a React/FastAPI backend. [Staging demo](https://ivrit-sheli.onrender.com) (may cold-start) |
+| [NovaMusicLab](https://github.com/LiriothTeltanion/NovaMusicLab) | Local-first listening-history exploration with interactive visualizations and browser-based imports. [Demo](https://liriothteltanion.github.io/NovaMusicLab/) |
+| [NovaFit](https://github.com/LiriothTeltanion/NovaFit) | A Python/SQLite desktop wellness tracker with local profiles, explainable analytics and portable backups. [Showcase](https://liriothteltanion.github.io/NovaFit/) |
+| [Fullstack2026](https://github.com/LiriothTeltanion/Fullstack2026) | My evolving coursework archive, with exercises, projects, documentation and CI checks. [Showcase](https://kevincusnir.netlify.app) |
+| [ChristopherRodriguezCVOnline](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline) | A bilingual portfolio for an English teacher with accessible navigation and responsive design. [Demo](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) |
+| [Jetstream89](https://github.com/LiriothTeltanion/Jetstream89) | A retro-inspired bilingual rock-radio prototype and playlist discovery interface. [Demo](https://liriothteltanion.github.io/Jetstream89/) |
 
-</div>
+## Stack
 
----
+- **Languages:** JavaScript, TypeScript, Python, SQL, HTML, CSS
+- **Frontend:** React, Vite, Tailwind CSS, responsive layouts, accessibility, i18n and RTL
+- **Backend and data:** FastAPI, Node.js, Express fundamentals, REST APIs, PostgreSQL, SQLite
+- **QA and automation:** Playwright, Vitest, pytest, unittest, GitHub Actions, Git, Docker
+- **Working practice:** small changes, reproducible checks, documented limitations, privacy-aware demos and code review
 
-## 🌐 Live websites
+## How I work
 
-Three sites you can open right now, each built and deployed by me:
+I prefer projects that are easy to try, inspect and explain. I use automated checks to catch regressions, test real user journeys and keep learning records separate from released products. I communicate in Spanish and English and continue developing my Hebrew.
 
-| Website | What it is | What I did |
-|---|---|---|
-| [Christopher Rodríguez — portfolio](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) | Bilingual EN/ES portfolio site for an English teacher | Design, React + TypeScript + Tailwind build, light/dark themes, accessibility and GitHub Pages delivery |
-| [Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/) | Interactive music-history museum that runs fully in the browser | Product design, React + TypeScript app, data visualizations, EN/ES/HE with right-to-left layout, automated tests |
-| [Jetstream89](https://liriothteltanion.github.io/Jetstream89/) | Retro-futuristic rock radio and music-discovery site | Concept, HTML/CSS/JavaScript build, bilingual interface and static deployment |
+[Read in English](./README.md) · [Leer en español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md) · [Expanded profile](./README_EXPANDED.md)
 
-Full-stack example: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + FastAPI + PostgreSQL). The free demo server may take up to a minute to wake up.
+<details>
+<summary><strong>Project release evidence and engineering detail</strong></summary>
 
-Built with AI-assisted tooling; I reviewed, tested and can explain every change.
-
----
-
-## ⚡ Recruiter snapshot
-
-I’m **Kevin Cusnir**, born in **San Cristóbal, Venezuela** and now based in **Beersheba, Israel**. I build React, TypeScript, Python and SQL products with accessible multilingual UX, data honesty and practical automation.
-
-> **Open to junior frontend, full-stack and creative-technology opportunities.** Best fit: a junior team with mentorship, real users, thoughtful review and room for structured creativity.
+[🎧 Nova Music Lab live](https://liriothteltanion.github.io/NovaMusicLab/) · [א Ivrit Sheli live](https://ivrit-sheli.onrender.com)
 
 | What I can prove publicly | Strongest evidence |
 |---|---|
@@ -56,10 +53,6 @@ I’m **Kevin Cusnir**, born in **San Cristóbal, Venezuela** and now based in *
 | Full-stack, Python and data persistence | Ivrit Sheli v2.13.0 with FastAPI/PostgreSQL; NovaFit v4.2.0 with Python/SQLite |
 | Data, accessibility and multilingual UX | Honest source-aware analytics; EN/ES/HE, RTL, keyboard and reduced-motion work |
 | Delivery discipline | 1530-test full-stack proof, Docker, CI, live deployments, bundle budgets and release checks |
-
-**Review path:** **30 seconds**: Read the snapshot and role positioning · **2 minutes**: Open Nova Music Lab and Ivrit Sheli · **5 minutes**: Inspect tests, CI, security architecture and recent releases · **15 minutes**: Run Ivrit Sheli or NovaFit, or explore the live music museum.
-
----
 
 ## 🚀 Featured projects
 
@@ -299,6 +292,8 @@ Together, these identities make technically sound products easier to understand,
 
 ---
 
+</details>
+
 ## 🤝 Contact
 
 - 💼 [LinkedIn — Kevin Cusnir](https://www.linkedin.com/in/kevin-cusnir-883173b4/)
@@ -318,3 +313,5 @@ Together, these identities make technically sound products easier to understand,
 **Code with purpose. Design with personality. Data with honesty.** 💙
 
 </div>
+
+Built with AI-assisted tooling; I reviewed, tested and can explain every change.
