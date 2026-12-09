@@ -15,7 +15,7 @@ Based in Be'er Sheva, Israel. I build accessible, multilingual applications and 
 
 I'm completing my full-stack training at Developers Institute and looking for junior development, QA and automation opportunities where I can contribute, learn from feedback and grow with a team.
 
-[Portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · [CV (EN)](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [CV (ES)](https://github.com/LiriothTeltanion/CV/blob/main/CV_ES.md) · [CV (HE)](https://github.com/LiriothTeltanion/CV/blob/main/CV_HE.md) · [Email](mailto:kevincusnir@gmail.com)
+[Portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · [CV (EN)](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [CV (ES)](https://github.com/LiriothTeltanion/CV/blob/main/CV_ES.md) · [CV (HE)](https://github.com/LiriothTeltanion/CV/blob/main/CV_HE.md) · [Email](mailto:kevincusnir@gmail.com) · [YouTube](https://www.youtube.com/@KevinCusnir)
 
 ## Featured work
 
@@ -39,6 +39,10 @@ I'm completing my full-stack training at Developers Institute and looking for ju
 ## How I work
 
 I prefer projects that are easy to try, inspect and explain. I use automated checks to catch regressions, test real user journeys and keep learning records separate from released products. I communicate in Spanish and English and continue developing my Hebrew.
+
+## Beyond the code
+
+Lirioth Teltanion is my creative signature for music, data and visual storytelling, from the retro-futuristic Jetstream89 to NovaMusicLab. Demos and creative releases: [YouTube](https://www.youtube.com/@KevinCusnir).
 
 [Read in English](./README.md) · [Leer en español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md) · [Expanded profile](./README_EXPANDED.md)
 
