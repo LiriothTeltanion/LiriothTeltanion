@@ -31,17 +31,8 @@ BANNER_FILES = (
 )
 SOCIAL_FILES = tuple(sorted(SOCIAL_DIR.glob("*-social-preview.svg")))
 
-# Signature v3 ink: soft violet -> cobalt -> azure.  Every stop keeps at least
-# 3.7:1 contrast against both GitHub canvases (#0d1117 dark and #ffffff light),
-# so the default mark reads on either theme without a colour-scheme switch.
-INK_STOPS = ((0.0, "#6d5dfc"), (0.52, "#3d6bff"), (1.0, "#168bd0"))
-# Light ink for dark canvases only (night #071024 or GitHub dark #0d1117).
-LIGHT_INK_STOPS = ((0.0, "#e4dcff"), (0.55, "#ffffff"), (1.0, "#38e2ff"))
-MONO_INK = "#0a6fc2"
-CRYSTAL_CYAN = "#38e2ff"
-SOFT_VIOLET = "#8b7cff"
-SHEEN = "#eafcff"
-LIT_FACET = "#bff4ff"
+INK_STOPS = ((0.0, "#155eef"), (0.52, "#0a6fc2"), (1.0, "#0b82e8"))
+INK_RGB = ((21, 94, 239), (10, 111, 194), (11, 130, 232))
 STAR_CORE = "#eff6ff"
 STAR_MID = "#60a5fa"
 STAR_OUTER = "#2563eb"
@@ -103,15 +94,10 @@ COMPACT_STROKES = (
 )
 
 
-def gradient_markup(
-    identifier: str = "ink",
-    *,
-    compact: bool = False,
-    stops_spec: tuple[tuple[float, str], ...] = INK_STOPS,
-) -> str:
+def gradient_markup(identifier: str = "ink", *, compact: bool = False) -> str:
     stops = "".join(
         f'<stop{f" offset=\"{offset:g}\"" if offset else ""} stop-color="{colour}"/>'
-        for offset, colour in stops_spec
+        for offset, colour in INK_STOPS
     )
     coordinates = (
         ('24', '169', '344', '28') if compact else ('48', '220', '650', '42')
@@ -203,393 +189,67 @@ ANIMATION_CSS = """
 """.strip("\n")
 
 
-# ---------------------------------------------------------------------------
-# Signature v3 (brand files only).
-#
-# The banners and social cards above keep embedding the v2 pen strokes, star
-# and ANIMATION_CSS byte for byte; only assets/brand/ uses the layers below.
-# v3 keeps the eight canonical strokes and the single star, and adds:
-#   * a glossy sheen highlight that sits inside every stroke,
-#   * a small crystal lily that grows from the end of the underline,
-#   * a moving pen nib, a star glint and a lily glint in the animated files.
-# The animation plays once (about 4.5 s, under the 5 s WCAG 2.2.2 threshold)
-# and rests on the same frame as the static master.
-# ---------------------------------------------------------------------------
-
-Point = tuple[float, float]
-
-
-def hex_rgb(colour: str) -> tuple[int, int, int]:
-    """Return the RGB triple of a #rrggbb colour."""
-
-    value = colour.lstrip("#")
-    return (int(value[0:2], 16), int(value[2:4], 16), int(value[4:6], 16))
-
-
-@dataclass(frozen=True)
-class Petal:
-    """One faceted lily petal: a kite rotated clockwise from straight up."""
-
-    angle: float
-    half_width: float
-    shoulder: float
-    length: float
-    fill: str
-
-
-@dataclass(frozen=True)
-class LilySpec:
-    base: Point
-    stem: str
-    petals: tuple[Petal, ...]
-
-
-# The pen flicks out of the underline into a thin stem and three crystal
-# petals.  The lily lives in the free corner right of the T, below its bar, so
-# it never touches the initials; the centre petal is drawn last, on top.
-FULL_LILY = LilySpec(
-    base=(686, 176),
-    stem="M666 207C677 203 685 191 686 176",
-    petals=(
-        Petal(-40, 5, 13, 31, SOFT_VIOLET),
-        Petal(40, 5, 13, 31, SOFT_VIOLET),
-        Petal(0, 7, 17, 40, CRYSTAL_CYAN),
-    ),
-)
-# Each petal is two crystal facets: a lit sheen facet on the left and a
-# coloured facet on the right, so the lily reads as cut glass on both themes.
-LILY_LIT_FACET_OPACITY = 0.72
-LILY_COLOUR_FACET_OPACITY = 0.6
-LILY_RIB_OPACITY = 0.7
-LILY_OUTLINE_WIDTH = 1.8
-LILY_STEM_WIDTH = 3.0
-LILY_RIB_WIDTH = 1.1
-SHEEN_OPACITY = 0.42
-SHEEN_WIDTH_RATIO = 0.17
-
-
-def fmt(value: float) -> str:
-    return f"{round(value, 2):g}"
-
-
-def petal_points(base: Point, petal: Petal) -> list[Point]:
-    """Return base, left shoulder, tip and right shoulder of one petal."""
-
-    radians = math.radians(petal.angle)
-    cos_a, sin_a = math.cos(radians), math.sin(radians)
-    local = (
-        (0.0, 0.0),
-        (-petal.half_width, -petal.shoulder),
-        (0.0, -petal.length),
-        (petal.half_width, -petal.shoulder),
-    )
-    return [
-        (round(base[0] + x * cos_a - y * sin_a, 1), round(base[1] + x * sin_a + y * cos_a, 1))
-        for x, y in local
-    ]
-
-
-def petal_facets(points: list[Point]) -> tuple[list[Point], list[Point]]:
-    """Split a kite petal along its rib into the lit and the coloured facet."""
-
-    base, left, tip, right = points
-    return [base, left, tip], [base, tip, right]
-
-
-def polygon_path(points: list[Point]) -> str:
-    head, *rest = points
-    return (
-        f"M{fmt(head[0])} {fmt(head[1])}"
-        + "".join(f"L{fmt(x)} {fmt(y)}" for x, y in rest)
-        + "Z"
-    )
-
-
-def sheen_offset(stroke_width: float) -> Point:
-    """Light comes from the upper left: the sheen sits up-left inside the ink."""
-
-    return (round(-stroke_width * 0.13, 2), round(-stroke_width * 0.17, 2))
-
-
-def sheen_markup(strokes: tuple[Stroke, ...], stroke_width: float) -> str:
-    dx, dy = sheen_offset(stroke_width)
-    paths = "".join(f'<path d="{stroke.path}"/>' for stroke in strokes)
-    # The offset lives on a wrapper so the animated class never carries a
-    # placement transform (verify-profile.ps1 enforces this for every SVG).
-    return (
-        f'<g transform="translate({fmt(dx)} {fmt(dy)})" aria-hidden="true">'
-        f'<g class="signature-sheen" fill="none" stroke="{SHEEN}" '
-        f'stroke-width="{fmt(stroke_width * SHEEN_WIDTH_RATIO)}" stroke-linecap="round" '
-        f'stroke-linejoin="round" opacity="{SHEEN_OPACITY:g}">{paths}</g></g>'
-    )
-
-
-def lily_markup(spec: LilySpec, *, paint: str, rib_paint: str, filled: bool, animated: bool) -> str:
-    """Render the crystal lily: stem, translucent facets, ribs and outlines."""
-
-    def line(d: str, delay: float, extra: str = "") -> str:
-        motion = (
-            f' class="lily-line" pathLength="1" style="--d:{delay:g}s"' if animated else ""
-        )
-        return f"<path{motion}{extra} d=\"{d}\"/>"
-
-    fills: list[str] = []
-    ribs: list[str] = []
-    outlines: list[str] = []
-    for index, petal in enumerate(spec.petals):
-        points = petal_points(spec.base, petal)
-        outline = polygon_path(points)
-        if filled:
-            lit, coloured = petal_facets(points)
-            fills.append(
-                f'<path d="{polygon_path(lit)}" fill="{LIT_FACET}" '
-                f'fill-opacity="{LILY_LIT_FACET_OPACITY:g}"/>'
-                f'<path d="{polygon_path(coloured)}" fill="{petal.fill}" '
-                f'fill-opacity="{LILY_COLOUR_FACET_OPACITY:g}"/>'
-            )
-        tip = points[2]
-        ribs.append(
-            f'<path d="M{fmt(spec.base[0])} {fmt(spec.base[1])}L{fmt(tip[0])} {fmt(tip[1])}"/>'
-        )
-        outlines.append(line(outline, 2.78 + 0.12 * index))
-    stem = line(spec.stem, 2.5, f' stroke-width="{LILY_STEM_WIDTH:g}"')
-    return (
-        f'<g class="signature-lily" aria-hidden="true" fill="none" stroke="{paint}" '
-        f'stroke-width="{LILY_OUTLINE_WIDTH:g}" stroke-linecap="round" stroke-linejoin="round">'
-        f"{stem}"
-        f'<g class="lily-fill" stroke="none">{"".join(fills)}'
-        f'<g stroke="{rib_paint}" stroke-width="{LILY_RIB_WIDTH:g}" '
-        f'stroke-opacity="{LILY_RIB_OPACITY:g}">{"".join(ribs)}</g></g>'
-        f'{"".join(outlines)}</g>'
-    )
-
-
-def glint_markup(center: Point, size: float, class_name: str) -> str:
-    """A thin four-ray flare that blooms once over a point and fades away."""
-
-    thin = size * 0.06
-    vertical = f"M0 {fmt(-size)}L{fmt(thin)} 0L0 {fmt(size)}L{fmt(-thin)} 0Z"
-    horizontal = (
-        f"M{fmt(-size * 1.25)} 0L0 {fmt(thin)}L{fmt(size * 1.25)} 0L0 {fmt(-thin)}Z"
-    )
-    return (
-        f'<g transform="translate({fmt(center[0])} {fmt(center[1])})" aria-hidden="true">'
-        f'<g class="{class_name}" filter="url(#starGlow)">'
-        f'<path d="{vertical}" fill="url(#glint)"/>'
-        f'<path d="{horizontal}" fill="url(#glint)"/>'
-        f'<path d="{vertical}" fill="url(#glint)" transform="rotate(45) scale(.42)"/>'
-        f'<path d="{vertical}" fill="url(#glint)" transform="rotate(-45) scale(.42)"/>'
-        f'<circle r="{fmt(size * 0.09)}" fill="#fff"/></g></g>'
-    )
-
-
-def smil_time(value: str) -> str:
-    """SMIL clock values need a leading digit: '.24s' becomes '0.24s'."""
-
-    return f"{float(value.removesuffix('s')):g}s"
-
-
-def nib_markup(strokes: tuple[Stroke, ...]) -> str:
-    """A luminous pen nib that rides each stroke while it is being drawn."""
-
-    nibs: list[str] = []
-    for index, stroke in enumerate(strokes, start=1):
-        begin, duration = smil_time(stroke.delay), smil_time(stroke.duration)
-        nibs.append(
-            '<circle r="4.2" opacity="0">'
-            f'<animateMotion begin="{begin}" dur="{duration}" fill="freeze" calcMode="spline" '
-            'keyPoints="0;1" keyTimes="0;1" keySplines=".22 .72 .25 1">'
-            f'<mpath href="#s{index}"/></animateMotion>'
-            f'<animate attributeName="opacity" begin="{begin}" dur="{duration}" '
-            'values="0;1;1;0" keyTimes="0;.12;.8;1" fill="freeze"/></circle>'
-        )
-    return (
-        f'<g class="signature-nibs" aria-hidden="true" fill="{SHEEN}" '
-        f'filter="url(#nibGlow)">{"".join(nibs)}</g>'
-    )
-
-
-INK_GLOW_FILTER = (
-    '<filter id="inkGlow" x="-10%" y="-20%" width="120%" height="140%" '
-    'color-interpolation-filters="sRGB">'
-    '<feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="inkBlur"/>'
-    f'<feFlood flood-color="{CRYSTAL_CYAN}" flood-opacity=".42"/>'
-    '<feComposite in2="inkBlur" operator="in" result="inkHalo"/>'
-    '<feMerge><feMergeNode in="inkHalo"/><feMergeNode in="SourceGraphic"/></feMerge>'
-    "</filter>"
-)
-MOTION_DEFS = (
-    # White core, cyan body and a cobalt fade: visible on dark and light canvases.
-    '<radialGradient id="glint"><stop stop-color="#fff"/>'
-    f'<stop offset=".35" stop-color="{CRYSTAL_CYAN}"/>'
-    f'<stop offset="1" stop-color="{STAR_OUTER}" stop-opacity="0"/></radialGradient>'
-    '<filter id="nibGlow" x="-200%" y="-200%" width="500%" height="500%" '
-    'color-interpolation-filters="sRGB">'
-    '<feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="nibBlur"/>'
-    f'<feFlood flood-color="{CRYSTAL_CYAN}" flood-opacity=".9"/>'
-    '<feComposite in2="nibBlur" operator="in" result="nibHalo"/>'
-    '<feMerge><feMergeNode in="nibHalo"/><feMergeNode in="SourceGraphic"/></feMerge>'
-    "</filter>"
-)
-
-# One timeline: pen strokes 0-2.6 s (the canonical stroke timings), star at the
-# pen lift 1.14 s, sheen and lily 2.5-3.7 s, star glint 3.5-4.3 s, lily glint
-# 3.95-4.55 s.  Every animation fills "both" and ends on the static master.
-V3_ANIMATION_CSS = """
-      .signature-stroke{stroke-dasharray:1 1.1;stroke-dashoffset:1.02;animation:signatureDraw var(--signature-duration) cubic-bezier(.22,.72,.25,1) var(--signature-delay) both}
-      .signature-star{opacity:0;animation:signatureStarReveal .32s ease-out 1.14s both}
-      .signature-sheen{opacity:0;animation:signatureSheen .7s ease-out 2.55s both}
-      .lily-line{stroke-dasharray:1 1.1;stroke-dashoffset:1.02;animation:signatureDraw .42s cubic-bezier(.3,.6,.3,1) var(--d) both}
-      .lily-fill{opacity:0;animation:signatureFadeIn .5s ease-out 3.2s both}
-      .signature-glint{opacity:0;animation:signatureGlint .8s cubic-bezier(.2,.7,.3,1) 3.5s both}
-      .lily-glint{opacity:0;animation:signatureGlint .6s cubic-bezier(.2,.7,.3,1) 3.95s both}
-      @keyframes signatureDraw{to{stroke-dashoffset:0}}
-      @keyframes signatureStarReveal{from{opacity:0}to{opacity:1}}
-      @keyframes signatureSheen{to{opacity:.42}}
-      @keyframes signatureFadeIn{to{opacity:1}}
-      @keyframes signatureGlint{0%{opacity:0;transform:scale(.2) rotate(-24deg)}35%{opacity:1;transform:scale(1) rotate(0deg)}100%{opacity:0;transform:scale(.5) rotate(28deg)}}
-      @media(prefers-reduced-motion:reduce){.signature-stroke,.lily-line{animation:none!important;stroke-dashoffset:0!important}.signature-star{animation:none!important;opacity:1!important}.signature-sheen{animation:none!important;opacity:.42!important}.lily-fill{animation:none!important;opacity:1!important}.signature-glint,.lily-glint,.signature-nibs{display:none!important}}
-""".strip("\n")
-MOTION_END_SECONDS = 4.55
-
-
-@dataclass(frozen=True)
-class Variant:
-    title: str
-    desc: str
-    compact: bool = False
-    animated: bool = False
-    light: bool = False
-    monochrome: bool = False
-
-
-VARIANTS = {
-    "master": Variant(
-        "KC ✦ LT handwritten signature logo",
-        "A transparent KC star LT pen signature in violet, cobalt and azure ink with a glossy "
-        "highlight, clearly separated initials, one lowered glowing four-point star, a low "
-        "underline and a small crystal lily growing from its end.",
-    ),
-    "animated": Variant(
-        "Animated KC ✦ LT handwritten signature logo",
-        "A transparent KC star LT signature that a glowing pen nib draws stroke by stroke, "
-        "reveals its four-point star at the pen lift, grows a small crystal lily from the "
-        "underline, glints once and rests in about four and a half seconds. Reduced-motion "
-        "settings show the finished signature at once.",
-        animated=True,
-    ),
-    "light": Variant(
-        "KC ✦ LT light handwritten signature logo",
-        "A transparent light KC star LT signature for dark backgrounds: pale lavender, white "
-        "and cyan ink with a soft neon halo, one lowered glowing four-point star and a small "
-        "crystal lily at the end of the underline.",
-        light=True,
-    ),
-    "animated-light": Variant(
-        "Animated KC ✦ LT light handwritten signature logo",
-        "A transparent light KC star LT signature for dark backgrounds that a glowing pen nib "
-        "draws stroke by stroke in neon ink, grows a crystal lily, glints once and rests in "
-        "about four and a half seconds. Reduced-motion settings show the finished signature "
-        "at once.",
-        animated=True,
-        light=True,
-    ),
-    "monochrome": Variant(
-        "KC ✦ LT monochrome handwritten signature logo",
-        "A transparent single-blue KC star LT signature for print and restrained layouts, "
-        "with clearly separated initials, one unblurred four-point star and an outlined "
-        "crystal lily.",
-        monochrome=True,
-    ),
-    "compact": Variant(
-        "KC ✦ LT compact handwritten signature mark",
-        "A clear compact KC star LT handwritten mark in violet, cobalt and azure ink with a "
-        "glossy highlight, distinct K, C, L and T initials, a larger luminous four-point star "
-        "lowered like a pen-dot and a low underline.",
-        compact=True,
-    ),
-}
-
-
-def v3_path_markup(strokes: tuple[Stroke, ...], *, animated: bool) -> str:
-    paths: list[str] = []
-    for index, stroke in enumerate(strokes, start=1):
-        attributes = ""
-        if animated:
-            attributes = (
-                f' id="s{index}" class="signature-stroke" pathLength="1" '
-                f'style="--signature-duration:{stroke.duration};--signature-delay:{stroke.delay}"'
-            )
-        paths.append(f'    <path{attributes} d="{stroke.path}"/>')
-    return "\n".join(paths)
-
-
 def svg_document(kind: str) -> str:
-    variant = VARIANTS[kind]
-    if variant.compact:
+    if kind == "compact":
         width, height, strokes, stroke_width = 360, 200, COMPACT_STROKES, 10.5
         star_spec = COMPACT_STAR
+        title = "KC ✦ LT compact handwritten signature mark"
+        desc = "A clear compact blue KC star LT handwritten mark with distinct K, C, L and T initials, a larger luminous four-point star lowered like a pen-dot and a low underline."
+        paint = "url(#ink)"
+        defs = gradient_markup(compact=True) + star_filter_markup("starGlow", star_spec.blur)
+        animated = False
+        monochrome = False
     else:
         width, height, strokes, stroke_width = 720, 260, PRIMARY_STROKES, 14
         star_spec = FULL_STAR
+        animated = kind == "animated"
+        monochrome = kind == "monochrome"
+        titles = {
+            "master": "KC ✦ LT handwritten signature logo",
+            "animated": "Animated KC ✦ LT handwritten signature logo",
+            "light": "KC ✦ LT light handwritten signature logo",
+            "monochrome": "KC ✦ LT monochrome handwritten signature logo",
+        }
+        descriptions = {
+            "master": "A transparent accessible-blue KC star LT pen signature with clearly separated initials, a larger lowered glowing four-point star and a low underline.",
+            "animated": "A transparent accessible-blue KC star LT signature that draws eight pen strokes and reveals one larger lowered glowing four-point star once, with a static reduced-motion fallback.",
+            "light": "A transparent light KC star LT signature for dark backgrounds, with clearly separated handwritten initials and a larger lowered glowing four-point star.",
+            "monochrome": "A transparent single-blue KC star LT signature for print and restrained layouts, with clearly separated initials and one unblurred four-point star.",
+        }
+        title = titles[kind]
+        desc = descriptions[kind]
+        if kind in {"master", "animated"}:
+            paint = "url(#ink)"
+            defs = gradient_markup() + star_filter_markup("starGlow", star_spec.blur)
+        elif kind == "light":
+            paint = "url(#ink)"
+            defs = (
+                '<linearGradient id="ink" x1="48" y1="220" x2="650" y2="42" gradientUnits="userSpaceOnUse">'
+                '<stop stop-color="#dbeafe"/><stop offset=".55" stop-color="#ffffff"/><stop offset="1" stop-color="#67e8f9"/>'
+                "</linearGradient>"
+            ) + star_filter_markup("starGlow", star_spec.blur)
+        else:
+            paint = "#0a6fc2"
+            defs = ""
 
-    defs: list[str] = []
-    if variant.monochrome:
-        paint = MONO_INK
-    else:
-        paint = "url(#ink)"
-        defs.append(
-            gradient_markup(
-                compact=variant.compact,
-                stops_spec=LIGHT_INK_STOPS if variant.light else INK_STOPS,
-            )
-        )
-        defs.append(star_filter_markup("starGlow", star_spec.blur))
-    if variant.light:
-        defs.append(INK_GLOW_FILTER)
-    if variant.animated:
-        defs.append(MOTION_DEFS)
-    style = f"\n    <style>\n{V3_ANIMATION_CSS}\n    </style>" if variant.animated else ""
-    defs_block = f"\n  <defs>\n    {''.join(defs)}{style}\n  </defs>" if defs or style else ""
-
-    ink_filter = ' filter="url(#inkGlow)"' if variant.light else ""
-    layers = [
-        f'<g class="signature-ink" fill="none" stroke="{paint}" stroke-width="{stroke_width:g}" '
-        f'stroke-linecap="round" stroke-linejoin="round"{ink_filter}>\n'
-        f"{v3_path_markup(strokes, animated=variant.animated)}\n  </g>"
-    ]
-    if not (variant.light or variant.monochrome):
-        layers.append(sheen_markup(strokes, stroke_width))
-    if not variant.compact:
-        layers.append(
-            lily_markup(
-                FULL_LILY,
-                paint=paint,
-                rib_paint="#ffffff" if variant.light else paint,
-                filled=not variant.monochrome,
-                animated=variant.animated,
-            )
-        )
-    layers.append(
-        star_markup(
-            star_spec,
-            filter_id=None if variant.monochrome else "starGlow",
-            monochrome=variant.monochrome,
-        )
+    style = f"\n    <style>\n{ANIMATION_CSS}\n    </style>" if animated else ""
+    defs_block = f"\n  <defs>\n    {defs}{style}\n  </defs>" if defs or style else ""
+    paths = path_markup(strokes, animated=animated)
+    star = star_markup(
+        star_spec,
+        filter_id=None if monochrome else "starGlow",
+        monochrome=monochrome,
     )
-    if variant.animated:
-        lily_tip = petal_points(FULL_LILY.base, FULL_LILY.petals[-1])[2]
-        layers.append(glint_markup((star_spec.center_x, star_spec.center_y), 34, "signature-glint"))
-        layers.append(glint_markup(lily_tip, 15, "lily-glint"))
-        layers.append(nib_markup(strokes))
-
-    body = "\n  ".join(layers)
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">\n'
-        f'  <title id="title">{variant.title}</title>\n'
-        f'  <desc id="desc">{variant.desc}</desc>{defs_block}\n'
-        f"  {body}\n"
+        f'  <title id="title">{title}</title>\n'
+        f'  <desc id="desc">{desc}</desc>{defs_block}\n'
+        f'  <g class="signature-ink" fill="none" stroke="{paint}" stroke-width="{stroke_width:g}" '
+        'stroke-linecap="round" stroke-linejoin="round">\n'
+        f'{paths}\n'
+        "  </g>\n"
+        f"  {star}\n"
         "</svg>\n"
     )
 
@@ -804,31 +464,21 @@ def draw_disc(mask: bytearray, width: int, height: int, cx: float, cy: float, ra
                 mask[row + x] = 255
 
 
-def raster_polylines(
+def raster_mask(
     width: int,
     height: int,
-    polylines: list[list[Point]],
+    strokes: tuple[Stroke, ...],
     stroke_width: float,
     supersample: int = 4,
-    *,
-    offset: Point = (0.0, 0.0),
 ) -> bytearray:
-    """Rasterize round-capped polylines into an anti-aliased alpha mask."""
-
     high_width = width * supersample
     high_height = height * supersample
     mask = bytearray(high_width * high_height)
     radius = stroke_width * supersample / 2
     spacing = max(1.0, radius * 0.28)
-    xs: list[float] = []
-    ys: list[float] = []
-    for points in polylines:
-        scaled = [
-            ((x + offset[0]) * supersample, (y + offset[1]) * supersample)
-            for x, y in points
-        ]
-        xs.extend(point[0] for point in scaled)
-        ys.extend(point[1] for point in scaled)
+    for stroke in strokes:
+        points = flatten_path(stroke.path)
+        scaled = [(x * supersample, y * supersample) for x, y in points]
         for start, end in zip(scaled, scaled[1:]):
             delta_x = end[0] - start[0]
             delta_y = end[1] - start[1]
@@ -846,16 +496,9 @@ def raster_polylines(
                 )
 
     alpha = bytearray(width * height)
-    if not xs:
-        return alpha
-    # Only the inked bounding box can hold coverage; skip the empty canvas.
-    left = max(0, math.floor((min(xs) - radius) / supersample) - 1)
-    right = min(width - 1, math.ceil((max(xs) + radius) / supersample) + 1)
-    top = max(0, math.floor((min(ys) - radius) / supersample) - 1)
-    bottom = min(height - 1, math.ceil((max(ys) + radius) / supersample) + 1)
     sample_area = supersample * supersample
-    for y in range(top, bottom + 1):
-        for x in range(left, right + 1):
+    for y in range(height):
+        for x in range(width):
             total = 0
             origin = y * supersample * high_width + x * supersample
             for sample_y in range(supersample):
@@ -865,39 +508,13 @@ def raster_polylines(
     return alpha
 
 
-def raster_mask(
-    width: int,
-    height: int,
-    strokes: tuple[Stroke, ...],
-    stroke_width: float,
-    supersample: int = 4,
-    *,
-    offset: Point = (0.0, 0.0),
-) -> bytearray:
-    return raster_polylines(
-        width,
-        height,
-        [flatten_path(stroke.path) for stroke in strokes],
-        stroke_width,
-        supersample,
-        offset=offset,
-    )
-
-
-def interpolate_ink(
-    x_ratio: float,
-    stops: tuple[tuple[float, str], ...] = INK_STOPS,
-) -> tuple[int, int, int]:
-    """Sample a three-stop ink gradient along the horizontal axis."""
-
-    middle = stops[1][0]
-    rgb = [hex_rgb(colour) for _, colour in stops]
-    if x_ratio <= middle:
-        local = x_ratio / middle
-        start, end = rgb[0], rgb[1]
+def interpolate_ink(x_ratio: float) -> tuple[int, int, int]:
+    if x_ratio <= INK_STOPS[1][0]:
+        local = x_ratio / INK_STOPS[1][0]
+        start, end = INK_RGB[0], INK_RGB[1]
     else:
-        local = (x_ratio - middle) / (1 - middle)
-        start, end = rgb[1], rgb[2]
+        local = (x_ratio - INK_STOPS[1][0]) / (1 - INK_STOPS[1][0])
+        start, end = INK_RGB[1], INK_RGB[2]
     return tuple(round(a + (b - a) * local) for a, b in zip(start, end))
 
 
@@ -990,7 +607,6 @@ def paint_polygon(
     polygon: list[tuple[float, float]],
     colour: tuple[int, int, int],
     supersample: int = 4,
-    opacity: float = 1.0,
 ) -> None:
     """Paint a small anti-aliased polygon onto a transparent RGBA canvas."""
 
@@ -1009,7 +625,7 @@ def paint_polygon(
                         y + (sample_y + 0.5) / supersample,
                     )
                     covered += point_in_polygon(point, polygon)
-            alpha = round(255 * opacity * covered / total_samples)
+            alpha = round(255 * covered / total_samples)
             composite_pixel(pixels, (y * width + x) * 4, colour, alpha)
 
 
@@ -1054,100 +670,23 @@ def png_chunk(chunk_type: bytes, data: bytes) -> bytes:
     )
 
 
-def composite_mask(
-    pixels: bytearray,
-    width: int,
-    alpha: bytearray,
-    colour_at: list[tuple[int, int, int]] | tuple[int, int, int],
-    opacity: float = 1.0,
-) -> None:
-    """Composite a coverage mask with one colour or one colour per column."""
-
-    per_column = isinstance(colour_at, list)
-    for index, coverage in enumerate(alpha):
-        if coverage:
-            x = index % width
-            colour = colour_at[x] if per_column else colour_at
-            composite_pixel(pixels, index * 4, colour, round(coverage * opacity))
-
-
-def lily_polylines(spec: LilySpec) -> tuple[list[Point], list[list[Point]], list[list[Point]]]:
-    """Return the stem, closed petal outlines and ribs as raster polylines."""
-
-    outlines: list[list[Point]] = []
-    ribs: list[list[Point]] = []
-    for petal in spec.petals:
-        points = petal_points(spec.base, petal)
-        outlines.append(points + points[:1])
-        ribs.append([spec.base, points[2]])
-    return flatten_path(spec.stem), outlines, ribs
-
-
 def render_png(
     width: int,
     height: int,
     strokes: tuple[Stroke, ...],
     stroke_width: float,
     star_spec: StarSpec,
-    *,
-    ink_stops: tuple[tuple[float, str], ...] = INK_STOPS,
-    sheen: bool = True,
-    lily: LilySpec | None = None,
-    rib_colour: str | None = None,
 ) -> bytes:
-    """Rasterize a static v3 signature with the same layer order as the SVG."""
-
+    alpha = raster_mask(width, height, strokes, stroke_width)
     pixels = bytearray(width * height * 4)
-    colours = [interpolate_ink(x / max(1, width - 1), ink_stops) for x in range(width)]
-    composite_mask(
-        pixels, width, raster_mask(width, height, strokes, stroke_width), colours
-    )
-    if sheen:
-        composite_mask(
-            pixels,
-            width,
-            raster_mask(
-                width,
-                height,
-                strokes,
-                stroke_width * SHEEN_WIDTH_RATIO,
-                offset=sheen_offset(stroke_width),
-            ),
-            hex_rgb(SHEEN),
-            SHEEN_OPACITY,
-        )
-    if lily is not None:
-        stem, outlines, ribs = lily_polylines(lily)
-        composite_mask(
-            pixels, width, raster_polylines(width, height, [stem], LILY_STEM_WIDTH), colours
-        )
-        for petal in lily.petals:
-            lit, coloured = petal_facets(petal_points(lily.base, petal))
-            paint_polygon(
-                pixels, width, height, lit, hex_rgb(LIT_FACET), opacity=LILY_LIT_FACET_OPACITY
-            )
-            paint_polygon(
-                pixels,
-                width,
-                height,
-                coloured,
-                hex_rgb(petal.fill),
-                opacity=LILY_COLOUR_FACET_OPACITY,
-            )
-        rib_mask = raster_polylines(width, height, ribs, LILY_RIB_WIDTH)
-        composite_mask(
-            pixels,
-            width,
-            rib_mask,
-            hex_rgb(rib_colour) if rib_colour else colours,
-            LILY_RIB_OPACITY,
-        )
-        composite_mask(
-            pixels,
-            width,
-            raster_polylines(width, height, outlines, LILY_OUTLINE_WIDTH),
-            colours,
-        )
+    colours = [interpolate_ink(x / max(1, width - 1)) for x in range(width)]
+    for y in range(height):
+        for x in range(width):
+            pixel_alpha = alpha[y * width + x]
+            offset = (y * width + x) * 4
+            if pixel_alpha:
+                red, green, blue = colours[x]
+                pixels[offset : offset + 4] = bytes((red, green, blue, pixel_alpha))
     paint_star(pixels, width, height, star_spec)
 
     raw = bytearray()
@@ -1165,34 +704,774 @@ def render_png(
     )
 
 
+# ---------------------------------------------------------------------------
+# Signature v3 candidates (new brand files only).
+#
+# The v2 files above stay the README default.  Two bolder alternatives are
+# generated next to them so one can be chosen later:
+#   * v3a "Brush nib": a broad pen nib held at a fixed angle gives heavy
+#     downstrokes and hairline upstrokes, tapered brush entries and exits, a
+#     forward slant, K-C and L-T joins, a glossy sheen and an underline that
+#     ends in a right-angle circuit trace with a solder pad.
+#   * v3b "Engraved": the same skeleton cut into straight facets with chisel
+#     ends and a light bevel, like engraved steel, over a circuit-trace
+#     underline with three nodes.
+# Both keep the eight canonical letter skeletons and the single four-point
+# star at the pen lift.  Each comes as a static and an animated file in three
+# inks: dual-theme (readable on GitHub dark and light), on-dark and on-light.
+# The animation plays once and ends by 4.3 s (under the 5 s of WCAG 2.2.2);
+# prefers-reduced-motion shows the finished signature, and the static file is
+# the reduced-motion source for a <picture> element.
+# ---------------------------------------------------------------------------
+
+Point = tuple[float, float]
+Cubic = tuple[Point, Point, Point, Point]
+
+CYAN = "#38e2ff"
+SHEEN = "#eafcff"
+V3_BASELINE = 200.0
+
+# Ink stops per theme.  Every stop keeps at least 3:1 against its canvases
+# (dual: #0d1117 and #ffffff; on-dark: #0d1117; on-light: #ffffff).  Violet is
+# only the faint first stop.
+V3_INKS: dict[str, tuple[tuple[float, str], ...]] = {
+    "dual": ((0.0, "#5b5cf0"), (0.5, "#3d6bff"), (1.0, "#168bd0")),
+    "on-dark": ((0.0, "#8b8cff"), (0.5, "#5a8dff"), (1.0, CYAN)),
+    "on-light": ((0.0, "#2a2a8f"), (0.5, "#1f45c8"), (1.0, "#0a5fae")),
+}
+# Trace colour, bevel overlay (colour, opacity) and pad core per theme.
+V3_TRACE = {"dual": "#168bd0", "on-dark": CYAN, "on-light": "#0a5fae"}
+V3_BEVEL = {"dual": (CYAN, 0.38), "on-dark": ("#c8f6ff", 0.42), "on-light": ("#9db8ff", 0.4)}
+
+# Pen order: L, T bar, T stem, then the L-T join along the baseline, so the pen lift
+# after the C (star at 1.14 s) and the end of the letters (2.6 s) stay as in v2.
+V3_TIMING = {"T stem": (".3s", "1.9s"), "T bar": (".28s", "1.6s"), "underline": (".44s", "2.16s")}
+V3_LETTERS = tuple(
+    Stroke(stroke.name, stroke.path, *V3_TIMING.get(stroke.name, (stroke.duration, stroke.delay)))
+    for stroke in PRIMARY_STROKES
+)
+V3_JOINS = (
+    Stroke("K-C join", "M198 190C217 203 241 204 262 195", ".14s", ".7s"),
+    Stroke("L-T join", "M447 169C473 158 503 170 526 191", ".2s", "2.25s"),
+)
+
+
+@dataclass(frozen=True)
+class Pad:
+    x: float
+    y: float
+    radius: float
+    delay: str
+
+
+@dataclass(frozen=True)
+class Design:
+    key: str
+    label: str
+    summary: str
+    slant: float
+    nib_angle: float
+    nib_half: float
+    join_scale: float
+    faceted: bool
+    trace: str
+    trace_timing: tuple[str, str]
+    pads: tuple[Pad, ...]
+    star: StarSpec
+
+
+def skew_x(x: float, y: float, slant: float) -> float:
+    return x + (V3_BASELINE - y) * slant
+
+
+# v3a: the underline's own end (skewed 666,207) runs right, turns up at a
+# right angle and stops on a solder pad.
+V3A = Design(
+    key="v3a",
+    label="brush nib",
+    summary=(
+        "heavy broad-nib strokes with thick downstrokes and hairline upstrokes, slanted "
+        "forward, K joined to C and L to T, a glowing four-point star and an underline "
+        "that ends in a circuit trace and solder pad"
+    ),
+    slant=0.176,
+    nib_angle=30.0,
+    nib_half=12.0,
+    join_scale=0.32,
+    faceted=False,
+    trace="M664.8 207H686V176.5",
+    trace_timing=(".34s", "2.58s"),
+    pads=(Pad(686, 169.5, 7.0, "2.88s"),),
+    star=StarSpec(round(skew_x(348, 148, 0.176), 1), 148, 26, 30, 4.0),
+)
+# v3b: the underline itself becomes a circuit trace with 45-degree bends,
+# a start pad, a via and a terminal pad.
+V3B = Design(
+    key="v3b",
+    label="engraved",
+    summary=(
+        "chiselled, angular strokes with sharp cuts and a steel bevel, slanted forward, "
+        "K joined to C and L to T, a glowing four-point star and a circuit-trace "
+        "underline with three nodes"
+    ),
+    slant=0.14,
+    nib_angle=26.0,
+    nib_half=12.5,
+    join_scale=0.34,
+    faceted=True,
+    trace="M70 236H292L304 224H546L558 212H658",
+    trace_timing=(".48s", "2.12s"),
+    pads=(Pad(63, 236, 7.0, "2.1s"), Pad(425, 224, 4.6, "2.38s"), Pad(665, 212, 7.0, "2.6s")),
+    star=StarSpec(round(skew_x(348, 148, 0.14), 1), 148, 26, 30, 4.0),
+)
+V3_DESIGNS = (V3A, V3B)
+V3_THEMES = ("dual", "on-dark", "on-light")
+V3_MOTION_END_SECONDS = 4.3
+
+
+def v3_fmt(value: float) -> str:
+    return f"{round(value, 1):g}"
+
+
+def v3_int(point: Point) -> str:
+    return f"{round(point[0]):g} {round(point[1]):g}"
+
+
+def v3_point(point: Point) -> str:
+    return f"{v3_fmt(point[0])} {v3_fmt(point[1])}"
+
+
+def parse_cubics(path: str) -> list[Cubic]:
+    """Parse an absolute M/C path into its cubic segments."""
+
+    values = [float(token) for token in TOKEN_RE.findall(path) if token not in {"M", "C"}]
+    current = (values[0], values[1])
+    cubics: list[Cubic] = []
+    for index in range(2, len(values), 6):
+        c1 = (values[index], values[index + 1])
+        c2 = (values[index + 2], values[index + 3])
+        end = (values[index + 4], values[index + 5])
+        cubics.append((current, c1, c2, end))
+        current = end
+    return cubics
+
+
+def bezier(cubic: Cubic, t: float) -> Point:
+    mt = 1 - t
+    a, b, c, d = mt**3, 3 * mt * mt * t, 3 * mt * t * t, t**3
+    return (
+        a * cubic[0][0] + b * cubic[1][0] + c * cubic[2][0] + d * cubic[3][0],
+        a * cubic[0][1] + b * cubic[1][1] + c * cubic[2][1] + d * cubic[3][1],
+    )
+
+
+def lerp(a: Point, b: Point, t: float) -> Point:
+    return (a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t)
+
+
+def split_cubic(cubic: Cubic, start: float, end: float) -> Cubic:
+    """Return the part of a cubic between two parameters (de Casteljau)."""
+
+    def split_at(curve: Cubic, t: float) -> tuple[Cubic, Cubic]:
+        p01, p12, p23 = lerp(curve[0], curve[1], t), lerp(curve[1], curve[2], t), lerp(curve[2], curve[3], t)
+        p012, p123 = lerp(p01, p12, t), lerp(p12, p23, t)
+        middle = lerp(p012, p123, t)
+        return (curve[0], p01, p012, middle), (middle, p123, p23, curve[3])
+
+    head = split_at(cubic, end)[0] if end < 1 else cubic
+    if start <= 0:
+        return head
+    return split_at(head, start / end)[1]
+
+
+def skewed_cubics(stroke: Stroke, slant: float) -> list[Cubic]:
+    return [
+        tuple((skew_x(x, y, slant), y) for x, y in cubic)  # type: ignore[misc]
+        for cubic in parse_cubics(stroke.path)
+    ]
+
+
+def cubic_path(cubics: list[Cubic], digits: int = 1) -> str:
+    def point(value: Point) -> str:
+        return f"{round(value[0], digits):g} {round(value[1], digits):g}"
+
+    path = f"M{point(cubics[0][0])}"
+    for _, c1, c2, end in cubics:
+        path += f"C{point(c1)} {point(c2)} {point(end)}"
+    return path
+
+
+def facet_points(cubics: list[Cubic]) -> list[Point]:
+    """Cut each cubic into three straight facets (engraved letterforms)."""
+
+    points = [cubics[0][0]]
+    for cubic in cubics:
+        points.extend(bezier(cubic, step / 3) for step in (1, 2, 3))
+    return points
+
+
+def nib_vector(design: Design, scale: float = 1.0) -> Point:
+    radians = math.radians(design.nib_angle)
+    half = design.nib_half * scale
+    return (math.cos(radians) * half, -math.sin(radians) * half)
+
+
+def taper(fraction: float) -> float:
+    """Brush pressure: a quick entry and a longer flicked exit."""
+
+    entry = 0.6 + 0.4 * min(1.0, fraction / 0.12)
+    exit_ = 0.25 + 0.75 * min(1.0, (1 - fraction) / 0.2)
+    return min(entry, exit_)
+
+
+def taper_breaks(cubic_count: int) -> list[tuple[int, float, float]]:
+    """Split points (cubic index, t0, t1) so the taper stays piecewise linear."""
+
+    fractions = sorted({0.0, 0.12, 0.8, 1.0} | {index / cubic_count for index in range(cubic_count + 1)})
+    pieces = []
+    for start, end in zip(fractions, fractions[1:]):
+        index = min(cubic_count - 1, int(start * cubic_count + 1e-9))
+        t0 = start * cubic_count - index
+        t1 = end * cubic_count - index
+        pieces.append((index, t0, min(1.0, t1)))
+    return pieces
+
+
+def brush_outline(cubics: list[Cubic], nib: Point, tapered: bool) -> str:
+    """Broad-nib outline: each edge is the centre cubic plus a varying nib offset.
+
+    With a constant nib direction and a linear pressure ramp, B(t) + f(t) * n is
+    itself a cubic whose control points are Pk + (f0 + (f1 - f0) k / 3) n, so the
+    outline stays exact and compact.
+    """
+
+    count = len(cubics)
+    pieces = []
+    for index, t0, t1 in taper_breaks(count) if tapered else [(i, 0.0, 1.0) for i in range(count)]:
+        f0 = taper((index + t0) / count) if tapered else 1.0
+        f1 = taper((index + t1) / count) if tapered else 1.0
+        pieces.append((split_cubic(cubics[index], t0, t1), f0, f1))
+
+    def edge(piece: Cubic, f0: float, f1: float, sign: float) -> list[Point]:
+        return [
+            (
+                point[0] + sign * nib[0] * (f0 + (f1 - f0) * k / 3),
+                point[1] + sign * nib[1] * (f0 + (f1 - f0) * k / 3),
+            )
+            for k, point in enumerate(piece)
+        ]
+
+    left = [edge(piece, f0, f1, 1) for piece, f0, f1 in pieces]
+    right = [edge(piece, f0, f1, -1) for piece, f0, f1 in pieces]
+    path = f"M{v3_int(left[0][0])}"
+    for _, c1, c2, end in left:
+        path += f"C{v3_int(c1)} {v3_int(c2)} {v3_int(end)}"
+    path += f"L{v3_int(right[-1][3])}"
+    for start, c1, c2, _ in reversed(right):
+        path += f"C{v3_int(c2)} {v3_int(c1)} {v3_int(start)}"
+    return path + "Z"
+
+
+def ribbon_points(points: list[Point], nib: Point, inner: float = -1.0) -> list[Point]:
+    """Straight broad-nib ribbon between offsets +nib and inner*nib."""
+
+    top = [(x + nib[0], y + nib[1]) for x, y in points]
+    bottom = [(x + nib[0] * inner, y + nib[1] * inner) for x, y in points]
+    return top + bottom[::-1]
+
+
+def polyline_path(points: list[Point], closed: bool = False) -> str:
+    head, *rest = points
+    return f"M{v3_int(head)}" + "".join(f"L{v3_int(point)}" for point in rest) + ("Z" if closed else "")
+
+
+def v3_gradient(stops: tuple[tuple[float, str], ...]) -> str:
+    body = "".join(
+        f'<stop{f" offset=\"{offset:g}\"" if offset else ""} stop-color="{colour}"/>'
+        for offset, colour in stops
+    )
+    return (
+        '<linearGradient id="ink" x1="60" y1="230" x2="690" y2="50" '
+        f'gradientUnits="userSpaceOnUse">{body}</linearGradient>'
+    )
+
+
+V3_FILTERS = (
+    '<filter id="padGlow" x="-50%" y="-50%" width="200%" height="200%">'
+    '<feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="padBlur"/>'
+    f'<feFlood flood-color="{CYAN}" flood-opacity=".75"/>'
+    '<feComposite in2="padBlur" operator="in" result="padHalo"/>'
+    '<feMerge><feMergeNode in="padHalo"/><feMergeNode in="SourceGraphic"/></feMerge>'
+    "</filter>"
+)
+V3_INK_GLOW = (
+    '<filter id="inkGlow" x="-10%" y="-20%" width="120%" height="140%">'
+    '<feGaussianBlur in="SourceAlpha" stdDeviation="3" result="inkBlur"/>'
+    f'<feFlood flood-color="{CYAN}" flood-opacity=".35"/>'
+    '<feComposite in2="inkBlur" operator="in" result="inkHalo"/>'
+    '<feMerge><feMergeNode in="inkHalo"/><feMergeNode in="SourceGraphic"/></feMerge>'
+    "</filter>"
+)
+V3_MOTION_DEFS = (
+    '<radialGradient id="glint"><stop stop-color="#fff"/>'
+    f'<stop offset=".35" stop-color="{CYAN}"/>'
+    f'<stop offset="1" stop-color="{STAR_OUTER}" stop-opacity="0"/></radialGradient>'
+    '<filter id="nibGlow" x="-200%" y="-200%" width="500%" height="500%">'
+    '<feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="nibBlur"/>'
+    f'<feFlood flood-color="{CYAN}" flood-opacity=".9"/>'
+    '<feComposite in2="nibBlur" operator="in" result="nibHalo"/>'
+    '<feMerge><feMergeNode in="nibHalo"/><feMergeNode in="SourceGraphic"/></feMerge>'
+    "</filter>"
+)
+
+# One timeline for both designs: letters 0-2.6 s, star at the pen lift 1.14 s,
+# trace and pads up to 3.3 s, sheen 2.55-3.25 s, pad glint 3.05-3.65 s and the
+# star glint 3.5-4.3 s.  Every animation fills "both" and ends on the static
+# file's frame.
+V3_ANIMATION_CSS = """
+      .signature-stroke{stroke-dasharray:1 1.1;stroke-dashoffset:1.02;animation:signatureDraw var(--sd) linear var(--sl) both}
+      .signature-star{opacity:0;animation:signatureStarReveal .32s ease-out 1.14s both}
+      .signature-sheen{opacity:0;animation:signatureFadeIn .7s ease-out 2.55s both}
+      .trace-line{stroke-dasharray:1 1.1;stroke-dashoffset:1.02;animation:signatureDraw var(--td) linear var(--tb) both}
+      .pad-node{opacity:0;animation:padPop .42s cubic-bezier(.2,.8,.25,1.3) var(--d) both}
+      .signature-glint{opacity:0;animation:signatureGlint .8s cubic-bezier(.2,.7,.3,1) 3.5s both}
+      @keyframes signatureDraw{to{stroke-dashoffset:0}}
+      @keyframes signatureStarReveal{from{opacity:0}to{opacity:1}}
+      @keyframes signatureFadeIn{to{opacity:1}}
+      @keyframes padPop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+      @keyframes signatureGlint{0%{opacity:0;transform:scale(.2) rotate(-24deg)}35%{opacity:1;transform:scale(1) rotate(0deg)}100%{opacity:0;transform:scale(.5) rotate(28deg)}}
+      @media(prefers-reduced-motion:reduce){.signature-stroke,.trace-line{animation:none!important;stroke-dashoffset:0!important}.signature-star{animation:none!important;opacity:1!important}.signature-sheen,.pad-node{animation:none!important;opacity:1!important;transform:none!important}.signature-glint,.signature-nibs{display:none!important}}
+""".strip("\n")
+
+
+def v3_glint(center: Point, size: float, class_name: str) -> str:
+    """A thin four-ray flare that blooms once over a point and fades away."""
+
+    thin = size * 0.06
+    vertical = f"M0 {v3_fmt(-size)}L{v3_fmt(thin)} 0L0 {v3_fmt(size)}L{v3_fmt(-thin)} 0Z"
+    horizontal = f"M{v3_fmt(-size * 1.25)} 0L0 {v3_fmt(thin)}L{v3_fmt(size * 1.25)} 0L0 {v3_fmt(-thin)}Z"
+    return (
+        f'<g transform="translate({v3_point(center)})" aria-hidden="true">'
+        f'<g class="{class_name}" filter="url(#starGlow)" fill="url(#glint)">'
+        f'<path d="{vertical}"/><path d="{horizontal}"/>'
+        f'<path d="{vertical}" transform="rotate(45) scale(.42)"/>'
+        f'<path d="{vertical}" transform="rotate(-45) scale(.42)"/>'
+        f'<circle r="{v3_fmt(size * 0.09)}" fill="#fff"/></g></g>'
+    )
+
+
+def smil_time(value: str) -> str:
+    """SMIL clock values need a leading digit: '.24s' becomes '0.24s'."""
+
+    return f"{float(value.removesuffix('s')):g}s"
+
+
+def v3_nib(path_id: str, delay: str, duration: str) -> str:
+    """A glowing nib: paced motion matches the linear dash reveal of its path."""
+
+    begin, dur = smil_time(delay), smil_time(duration)
+    return (
+        '<circle r="4.2" opacity="0">'
+        f'<animateMotion begin="{begin}" dur="{dur}">'
+        f'<mpath href="#{path_id}"/></animateMotion>'
+        f'<set attributeName="opacity" to="1" begin="{begin}" dur="{dur}"/></circle>'
+    )
+
+
+@dataclass(frozen=True)
+class V3Geometry:
+    centre_paths: tuple[tuple[Stroke, str], ...]
+    ink_paths: tuple[str, ...]
+    sheen_paths: tuple[str, ...]
+    bevel_paths: tuple[str, ...]
+
+
+def v3_geometry(design: Design) -> V3Geometry:
+    """Centre lines (for the reveal mask and nib), ink outlines and highlights."""
+
+    letters = V3_LETTERS if not design.faceted else V3_LETTERS[:-1]
+    centre: list[tuple[Stroke, str]] = []
+    ink: list[str] = []
+    sheen: list[str] = []
+    bevel: list[str] = []
+    for stroke, scale in [(s, 1.0) for s in letters] + [(s, design.join_scale) for s in V3_JOINS]:
+        cubics = skewed_cubics(stroke, design.slant)
+        nib = nib_vector(design, scale)
+        if design.faceted:
+            points = facet_points(cubics)
+            centre.append((stroke, polyline_path(points)))
+            ink.append(polyline_path(ribbon_points(points, nib), closed=True))
+            bevel.append(polyline_path(ribbon_points(points, nib, inner=0.0), closed=True))
+        else:
+            centre.append((stroke, cubic_path(cubics, 0)))
+            ink.append(brush_outline(cubics, nib, tapered=True))
+            if scale == 1.0:
+                offset = [
+                    tuple((x + nib[0] * 0.5, y + nib[1] * 0.5) for x, y in cubic)
+                    for cubic in cubics
+                ]
+                sheen.append(cubic_path(offset, 0))  # type: ignore[arg-type]
+    return V3Geometry(tuple(centre), tuple(ink), tuple(sheen), tuple(bevel))
+
+
+def v3_title(design: Design, theme: str, animated: bool) -> tuple[str, str]:
+    motion = "Animated " if animated else ""
+    title = f"{motion}KC ✦ LT {design.label} signature logo"
+    canvas = {
+        "dual": "readable on dark and light backgrounds",
+        "on-dark": "in bright cobalt and cyan ink for dark backgrounds",
+        "on-light": "in deep night-cobalt ink for light backgrounds",
+    }[theme]
+    desc = f"KC star LT signature {canvas}: {design.summary}."
+    if animated:
+        desc += " A glowing nib writes it once in about four seconds; reduced motion shows it finished."
+    return title, desc
+
+
+def v3_document(design: Design, theme: str, animated: bool) -> str:
+    geometry = v3_geometry(design)
+    stops = V3_INKS[theme]
+    defs = [v3_gradient(stops), star_filter_markup("starGlow", design.star.blur), V3_FILTERS]
+    if theme == "on-dark":
+        defs.append(V3_INK_GLOW)
+    if geometry.sheen_paths:
+        defs.append(
+            '<clipPath id="inkClip">'
+            + "".join(f'<use href="#s{i}"/>' for i in range(1, len(geometry.ink_paths) + 1))
+            + "</clipPath>"
+        )
+    trace_begin, trace_duration = design.trace_timing[1], design.trace_timing[0]
+    if animated:
+        lines = "".join(
+            f'<path id="c{index}" class="signature-stroke" pathLength="1" '
+            f'style="--sd:{stroke.duration};--sl:{stroke.delay}" '
+            f'd="{path}"/>'
+            for index, (stroke, path) in enumerate(geometry.centre_paths, start=1)
+        )
+        defs.append(
+            V3_MOTION_DEFS
+            + '<mask id="reveal" maskUnits="userSpaceOnUse" x="0" y="0" width="720" height="260">'
+            '<g fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round" '
+            f'stroke-linejoin="round">{lines}</g></mask>'
+        )
+        # The underline gets its own mask as well, so the wide reveal of the
+        # letters above it never uncovers it before its own stroke starts.
+        for stroke, path in geometry.centre_paths:
+            if stroke.name == "underline":
+                defs.append(
+                    '<mask id="revealU" maskUnits="userSpaceOnUse" x="0" y="0" width="720" height="260">'
+                    f'<path class="signature-stroke" pathLength="1" style="--sd:{stroke.duration};'
+                    f'--sl:{stroke.delay}" d="{path}" fill="none" stroke="#fff" stroke-width="28" '
+                    'stroke-linecap="round"/></mask>'
+                )
+    style = f"\n    <style>\n{V3_ANIMATION_CSS}\n    </style>" if animated else ""
+    mask = ' mask="url(#reveal)"' if animated else ""
+
+    join = "round" if not design.faceted else "miter"
+    underline = next(
+        (i for i, (stroke, _) in enumerate(geometry.centre_paths, start=1) if stroke.name == "underline"),
+        0,
+    )
+    underline_mask = ' mask="url(#revealU)"'
+    shapes = "\n".join(
+        f'    <path id="s{index}"{underline_mask if animated and index == underline else ""} d="{path}"/>'
+        for index, path in enumerate(geometry.ink_paths, start=1)
+    )
+    ink = (
+        f'<g class="signature-ink" fill="url(#ink)" stroke="url(#ink)" stroke-width="2" '
+        f'stroke-linejoin="{join}"{mask}>\n{shapes}\n  </g>'
+    )
+    if theme == "on-dark":
+        ink = f'<g filter="url(#inkGlow)">\n  {ink}\n  </g>'
+    layers = [ink]
+    if geometry.sheen_paths:
+        sheen = "".join(f'<path d="{path}"/>' for path in geometry.sheen_paths)
+        layers.append(
+            '<g clip-path="url(#inkClip)" opacity=".45" aria-hidden="true">'
+            f'<g class="signature-sheen" fill="none" stroke="{SHEEN}" stroke-width="1.8" '
+            f'stroke-linecap="round">{sheen}</g></g>'
+        )
+    if geometry.bevel_paths:
+        colour, opacity = V3_BEVEL[theme]
+        bevel = "".join(f'<path d="{path}"/>' for path in geometry.bevel_paths)
+        layers.append(
+            f'<g class="signature-bevel" aria-hidden="true" fill="{colour}" '
+            f'fill-opacity="{opacity:g}"{mask}>{bevel}</g>'
+        )
+    trace_colour = V3_TRACE[theme]
+    trace_motion = (
+        f' id="trace" class="trace-line" pathLength="1" style="--tb:{trace_begin};--td:{trace_duration}"'
+        if animated
+        else ""
+    )
+    pads = "".join(
+        f'<g transform="translate({v3_fmt(pad.x)} {v3_fmt(pad.y)})">'
+        f'<g class="pad-node"{f" style=\"--d:{pad.delay}\"" if animated else ""}>'
+        f'<circle r="{v3_fmt(pad.radius)}" fill="none" stroke="{trace_colour}" stroke-width="2.6"/>'
+        f'<circle r="{v3_fmt(pad.radius * 0.45)}" fill="{CYAN}" stroke="{trace_colour}" '
+        'stroke-width=".8"/></g></g>'
+        for pad in design.pads
+    )
+    layers.append(
+        '<g class="signature-trace" aria-hidden="true" filter="url(#padGlow)">'
+        f'<path{trace_motion} d="{design.trace}" fill="none" stroke="{trace_colour}" '
+        'stroke-width="4" stroke-linecap="round" stroke-linejoin="miter"/>'
+        f"{pads}</g>"
+    )
+    layers.append(star_markup(design.star, filter_id="starGlow"))
+    if animated:
+        layers.append(v3_glint((design.star.center_x, design.star.center_y), 36, "signature-glint"))
+        nibs = "".join(
+            v3_nib(f"c{index}", stroke.delay, stroke.duration)
+            for index, (stroke, _) in enumerate(geometry.centre_paths, start=1)
+        )
+        nibs += v3_nib("trace", trace_begin, trace_duration)
+        layers.append(
+            f'<g class="signature-nibs" aria-hidden="true" fill="{SHEEN}" '
+            f'filter="url(#nibGlow)">{nibs}</g>'
+        )
+
+    title, desc = v3_title(design, theme, animated)
+    body = "\n  ".join(layers)
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" '
+        'viewBox="0 0 720 260" role="img" aria-labelledby="title desc">\n'
+        f'  <title id="title">{title}</title>\n'
+        f'  <desc id="desc">{desc}</desc>\n'
+        f"  <defs>\n    {''.join(defs)}{style}\n  </defs>\n"
+        f"  {body}\n"
+        "</svg>\n"
+    )
+
+
+def v3_file_name(design: Design, theme: str, animated: bool) -> str:
+    parts = ["kc-lt-signature", design.key]
+    if theme != "dual":
+        parts.append(theme)
+    if animated:
+        parts.append("animated")
+    return "-".join(parts) + ".svg"
+
+
+# --- v3 raster fallback ------------------------------------------------------
+
+
+def fill_convex(mask: bytearray, width: int, height: int, polygon: list[Point]) -> None:
+    """Fill a convex polygon into a binary mask (sample at pixel centres)."""
+
+    ys = [point[1] for point in polygon]
+    top = max(0, math.floor(min(ys)))
+    bottom = min(height - 1, math.ceil(max(ys)))
+    edges = list(zip(polygon, polygon[1:] + polygon[:1]))
+    for y in range(top, bottom + 1):
+        sample_y = y + 0.5
+        crossings = []
+        for (x1, y1), (x2, y2) in edges:
+            if (y1 <= sample_y < y2) or (y2 <= sample_y < y1):
+                crossings.append(x1 + (sample_y - y1) * (x2 - x1) / (y2 - y1))
+        if len(crossings) < 2:
+            continue
+        left = max(0, math.ceil(min(crossings) - 0.5))
+        right = min(width - 1, math.floor(max(crossings) - 0.5))
+        if right >= left:
+            row = y * width
+            mask[row + left : row + right + 1] = b"\xff" * (right - left + 1)
+
+
+class HiMask:
+    """A supersampled binary coverage mask that downsamples to alpha."""
+
+    def __init__(self, width: int, height: int, supersample: int = 4) -> None:
+        self.width, self.height, self.ss = width, height, supersample
+        self.hw, self.hh = width * supersample, height * supersample
+        self.data = bytearray(self.hw * self.hh)
+
+    def polygon(self, points: list[Point]) -> None:
+        fill_convex(self.data, self.hw, self.hh, [(x * self.ss, y * self.ss) for x, y in points])
+
+    def polyline(self, points: list[Point], stroke_width: float) -> None:
+        radius = stroke_width * self.ss / 2
+        spacing = max(1.0, radius * 0.3)
+        scaled = [(x * self.ss, y * self.ss) for x, y in points]
+        if len(scaled) == 1:
+            scaled = scaled * 2
+        for start, end in zip(scaled, scaled[1:]):
+            steps = max(1, math.ceil(math.dist(start, end) / spacing))
+            for step in range(steps + 1):
+                point = lerp(start, end, step / steps)
+                draw_disc(self.data, self.hw, self.hh, point[0], point[1], radius)
+
+    def alpha(self) -> bytearray:
+        out = bytearray(self.width * self.height)
+        ss, hw = self.ss, self.hw
+        area = ss * ss
+        for y in range(self.height):
+            base = y * ss * hw
+            rows = [self.data[base + r * hw : base + (r + 1) * hw] for r in range(ss)]
+            if not any(any(row) for row in rows):
+                continue
+            for x in range(self.width):
+                start = x * ss
+                total = sum(sum(row[start : start + ss]) for row in rows)
+                if total:
+                    out[y * self.width + x] = round(total / area)
+        return out
+
+
+def v3_ink_colour(stops: tuple[tuple[float, str], ...], x_ratio: float) -> tuple[int, int, int]:
+    def rgb(colour: str) -> tuple[int, int, int]:
+        value = colour.lstrip("#")
+        return (int(value[0:2], 16), int(value[2:4], 16), int(value[4:6], 16))
+
+    for (o1, c1), (o2, c2) in zip(stops, stops[1:]):
+        if x_ratio <= o2 or (o2 == stops[-1][0]):
+            local = max(0.0, min(1.0, (x_ratio - o1) / (o2 - o1)))
+            return tuple(round(a + (b - a) * local) for a, b in zip(rgb(c1), rgb(c2)))  # type: ignore[return-value]
+    raise ValueError("unreachable")
+
+
+def v3_composite(
+    pixels: bytearray,
+    width: int,
+    alpha: bytearray,
+    colour: list[tuple[int, int, int]] | tuple[int, int, int],
+    opacity: float = 1.0,
+) -> None:
+    per_column = isinstance(colour, list)
+    for index, coverage in enumerate(alpha):
+        if coverage:
+            paint = colour[index % width] if per_column else colour
+            composite_pixel(pixels, index * 4, paint, round(coverage * opacity))
+
+
+def v3_centre_points(design: Design, stroke: Stroke) -> list[Point]:
+    cubics = skewed_cubics(stroke, design.slant)
+    if design.faceted:
+        return facet_points(cubics)
+    points = [cubics[0][0]]
+    for cubic in cubics:
+        points.extend(bezier(cubic, step / 24) for step in range(1, 25))
+    return points
+
+
+def render_v3_png(design: Design, theme: str = "dual") -> bytes:
+    """Rasterize the static dual-theme v3 signature with the SVG's layer order."""
+
+    width, height = 720, 260
+    pixels = bytearray(width * height * 4)
+    letters = V3_LETTERS if not design.faceted else V3_LETTERS[:-1]
+    ink = HiMask(width, height)
+    highlight = HiMask(width, height)
+    for stroke, scale in [(s, 1.0) for s in letters] + [(s, design.join_scale) for s in V3_JOINS]:
+        points = v3_centre_points(design, stroke)
+        nib = nib_vector(design, scale)
+        count = len(points) - 1
+        for index, (a, b) in enumerate(zip(points, points[1:])):
+            fa = taper(index / count) if not design.faceted else 1.0
+            fb = taper((index + 1) / count) if not design.faceted else 1.0
+            ink.polygon(
+                [
+                    (a[0] + nib[0] * fa, a[1] + nib[1] * fa),
+                    (b[0] + nib[0] * fb, b[1] + nib[1] * fb),
+                    (b[0] - nib[0] * fb, b[1] - nib[1] * fb),
+                    (a[0] - nib[0] * fa, a[1] - nib[1] * fa),
+                ]
+            )
+            if design.faceted:
+                highlight.polygon([(a[0] + nib[0], a[1] + nib[1]), (b[0] + nib[0], b[1] + nib[1]), b, a])
+        ink.polyline(points, 2.0)
+        if not design.faceted and scale == 1.0:
+            highlight.polyline([(x + nib[0] * 0.5, y + nib[1] * 0.5) for x, y in points], 1.8)
+    stops = V3_INKS[theme]
+    colours = [v3_ink_colour(stops, x / (width - 1)) for x in range(width)]
+    ink_alpha = ink.alpha()
+    v3_composite(pixels, width, ink_alpha, colours)
+    high_alpha = highlight.alpha()
+    if design.faceted:
+        colour, opacity = V3_BEVEL[theme]
+        v3_composite(pixels, width, high_alpha, v3_ink_colour(((0, colour), (1, colour)), 0), opacity)
+    else:
+        clipped = bytearray(min(a, b) for a, b in zip(high_alpha, ink_alpha))
+        v3_composite(pixels, width, clipped, (234, 252, 255), 0.45)
+
+    trace_colour = v3_ink_colour(((0, V3_TRACE[theme]), (1, V3_TRACE[theme])), 0)
+    trace = HiMask(width, height)
+    trace.polyline(polyline_from_trace(design.trace), 4.0)
+    for pad in design.pads:
+        ring = [
+            (pad.x + pad.radius * math.cos(step * math.pi / 18), pad.y + pad.radius * math.sin(step * math.pi / 18))
+            for step in range(37)
+        ]
+        trace.polyline(ring, 2.6)
+    v3_composite(pixels, width, trace.alpha(), trace_colour)
+    core = HiMask(width, height)
+    for pad in design.pads:
+        core.polyline([(pad.x, pad.y)], pad.radius * 0.9)
+    v3_composite(pixels, width, core.alpha(), (56, 226, 255))
+    paint_star(pixels, width, height, design.star)
+
+    raw = bytearray()
+    row_width = width * 4
+    for y in range(height):
+        raw.append(0)
+        raw.extend(pixels[y * row_width : (y + 1) * row_width])
+    header = struct.pack(">IIBBBBB", width, height, 8, 6, 0, 0, 0)
+    return (
+        b"\x89PNG\r\n\x1a\n"
+        + png_chunk(b"IHDR", header)
+        + png_chunk(b"IDAT", zlib.compress(bytes(raw), level=9))
+        + png_chunk(b"IEND", b"")
+    )
+
+
+def polyline_from_trace(path: str) -> list[Point]:
+    """Parse the M/H/V/L trace paths used by the v3 designs."""
+
+    tokens = re.findall(r"[MHVL]|-?\d+(?:\.\d+)?", path)
+    points: list[Point] = []
+    index = 0
+    while index < len(tokens):
+        command = tokens[index]
+        if command in {"M", "L"}:
+            points.append((float(tokens[index + 1]), float(tokens[index + 2])))
+            index += 3
+        elif command == "H":
+            points.append((float(tokens[index + 1]), points[-1][1]))
+            index += 2
+        elif command == "V":
+            points.append((points[-1][0], float(tokens[index + 1])))
+            index += 2
+        else:
+            raise ValueError(f"Unsupported trace token {command!r} in {path}")
+    return points
+
+
+def v3_outputs() -> dict[Path, bytes]:
+    outputs: dict[Path, bytes] = {}
+    for design in V3_DESIGNS:
+        for theme in V3_THEMES:
+            for animated in (False, True):
+                name = v3_file_name(design, theme, animated)
+                outputs[BRAND_DIR / name] = v3_document(design, theme, animated).encode()
+        outputs[BRAND_DIR / f"kc-lt-signature-{design.key}.png"] = render_v3_png(design)
+    return outputs
+
+
 def expected_outputs() -> dict[Path, bytes]:
     outputs: dict[Path, bytes] = {
         BRAND_DIR / "kc-lt-signature.svg": svg_document("master").encode(),
         BRAND_DIR / "kc-lt-signature-animated.svg": svg_document("animated").encode(),
-        BRAND_DIR / "kc-lt-signature-animated-light.svg": svg_document(
-            "animated-light"
-        ).encode(),
         BRAND_DIR / "kc-lt-signature-compact.svg": svg_document("compact").encode(),
         BRAND_DIR / "kc-lt-signature-light.svg": svg_document("light").encode(),
         BRAND_DIR / "kc-lt-signature-monochrome.svg": svg_document("monochrome").encode(),
         BRAND_DIR / "kc-lt-signature.png": render_png(
-            720, 260, PRIMARY_STROKES, 14, FULL_STAR, lily=FULL_LILY
-        ),
-        BRAND_DIR / "kc-lt-signature-light.png": render_png(
-            720,
-            260,
-            PRIMARY_STROKES,
-            14,
-            FULL_STAR,
-            ink_stops=LIGHT_INK_STOPS,
-            sheen=False,
-            lily=FULL_LILY,
-            rib_colour="#ffffff",
+            720, 260, PRIMARY_STROKES, 14, FULL_STAR
         ),
         BRAND_DIR / "kc-lt-signature-compact.png": render_png(
             360, 200, COMPACT_STROKES, 10.5, COMPACT_STAR
         ),
     }
+    outputs.update(v3_outputs())
     for path in BANNER_FILES:
         source = path.read_text(encoding="utf-8-sig")
         outputs[path] = update_banner_source(path, source).encode()
