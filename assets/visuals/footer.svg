@@ -1,85 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-  width="1400" height="480" viewBox="0 0 1400 480"
-  role="img" aria-label="Professional contact footer for Kevin Cusnir">
-  <title>Professional contact footer for Kevin Cusnir</title>
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050b16"/>
-      <stop offset="55%" stop-color="#09182c"/>
-      <stop offset="100%" stop-color="#18113a"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="48%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#c084fc"/>
-    </linearGradient>
-    <linearGradient id="greenAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#34d399"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
-    </linearGradient>
-    <linearGradient id="warmAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#fb7185"/>
-    </linearGradient>
-    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
-      <path d="M56 0H0V56" fill="none" stroke="#7dd3fc"
-            stroke-opacity=".035" stroke-width="1"/>
-    </pattern>
-    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="shadow" x="-35%" y="-35%" width="170%" height="170%">
-      <feDropShadow dx="0" dy="10" stdDeviation="12"
-        flood-color="#000000" flood-opacity=".48"/>
-    </filter>
-    
-  </defs>
-  <rect width="1400" height="480" rx="32" fill="url(#bg)"/>
-  <rect width="1400" height="480" rx="32" fill="url(#grid)"/>
-  <rect x="2" y="2" width="1396" height="476" rx="30"
-        fill="none" stroke="url(#accent)" stroke-opacity=".48" stroke-width="2"/>
-  
-  <circle cx="1240" cy="90" r="190" fill="#8b5cf6" opacity=".10">
-    <animate attributeName="opacity" values=".05;.16;.05"
-             dur="7s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="150" cy="280" r="165" fill="#38bdf8" opacity=".08">
-    <animate attributeName="opacity" values=".04;.13;.04"
-             dur="9s" repeatCount="indefinite"/>
-  </circle>
-
-  <text x="700" y="94" fill="#f7faff" fill-opacity="1.0" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="900" text-anchor="middle" letter-spacing="0.8">LET'S BUILD SOMETHING MEANINGFUL</text>
-  <text x="700" y="139" fill="#c5d6e8" fill-opacity="1.0" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" text-anchor="middle" letter-spacing="0">Useful software · thoughtful interfaces · honest data · memorable identity</text>
-
-  <line x1="250" y1="175" x2="1150" y2="175"
-        stroke="url(#accent)" stroke-width="3" opacity=".58"/>
-
-  <rect x="145" y="218" width="1110" height="105" rx="30"
-        fill="#06101d" stroke="url(#accent)" stroke-opacity=".50"/>
-
-  <text x="210" y="260" fill="#38bdf8" fill-opacity="1.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="850" text-anchor="start" letter-spacing="1">EMAIL</text>
-  <text x="210" y="299" fill="#f7faff" fill-opacity="1.0" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="800" text-anchor="start" letter-spacing="0">kevincusnir@gmail.com</text>
-
-  <text x="730" y="260" fill="#8b5cf6" fill-opacity="1.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="850" text-anchor="start" letter-spacing="1">GITHUB</text>
-  <text x="730" y="299" fill="#f7faff" fill-opacity="1.0" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" text-anchor="start" letter-spacing="0">@LiriothTeltanion</text>
-
-  <text x="700" y="375" fill="#38bdf8" fill-opacity="1.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="850" text-anchor="middle" letter-spacing="1.1">Kevin Cusnir · Lirioth Teltanion</text>
-  <text x="700" y="411" fill="#f7faff" fill-opacity="1.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="650" text-anchor="middle" letter-spacing="0">Keep building. Keep learning. Keep creating.</text>
-  <text x="700" y="444" fill="#c5d6e8" fill-opacity="1.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="550" text-anchor="middle" letter-spacing="0">Beersheba, Israel · English · Spanish · Hebrew</text>
-
-  <g>
-    <circle cx="1180" cy="290" r="6" fill="#22d3ee" filter="url(#glow)"/>
-    <animateTransform attributeName="transform" type="rotate"
-      from="0 700 275" to="360 700 275"
-      dur="16s" repeatCount="indefinite"/>
-  </g>
-
-  <g>
-    <circle cx="245" cy="180" r="5" fill="#c084fc" filter="url(#glow)"/>
-    <animateTransform attributeName="transform" type="rotate"
-      from="360 700 275" to="0 700 275"
-      dur="21s" repeatCount="indefinite"/>
-  </g>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="480" viewBox="0 0 1400 480" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">Professional contact footer for Kevin Cusnir</title>
+  <desc id="footer-desc">Contact footer in the circuit style: an invitation to build something meaningful, Kevin's email and GitHub handle, his location and languages, and his engraved KC star LT signature on a circuit-board underline.</desc>
+  <defs><linearGradient id="ls-night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071024"/><stop offset=".6" stop-color="#0a1734"/><stop offset="1" stop-color="#0c1d4a"/></linearGradient><radialGradient id="ls-cobalt" cx="1" cy="1" r=".85"><stop stop-color="#2a4fd6" stop-opacity=".2"/><stop offset="1" stop-color="#071024" stop-opacity="0"/></radialGradient><linearGradient id="ls-signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38e2ff"/><stop offset="1" stop-color="#5b7cff"/></linearGradient><pattern id="ls-scan" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 .5H6" stroke="#f2f7ff" stroke-opacity=".03"/></pattern><clipPath id="ls-canvas-clip"><rect width="1400" height="480" rx="16"/></clipPath><linearGradient id="signatureInk" x1="60" y1="230" x2="690" y2="50" gradientUnits="userSpaceOnUse"><stop stop-color="#8b8cff"/><stop offset="0.5" stop-color="#5a8dff"/><stop offset="1" stop-color="#38e2ff"/></linearGradient>
+    <!-- KC_LT_STAR_FILTER_START --><filter id="signatureStarGlow" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="4" result="starBlur"/><feFlood flood-color="#3b82f6" flood-opacity="0.38" result="starColour"/><feComposite in="starColour" in2="starBlur" operator="in" result="starGlow"/><feMerge><feMergeNode in="starGlow"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="signaturePadGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="padBlur"/><feFlood flood-color="#38e2ff" flood-opacity=".75"/><feComposite in2="padBlur" operator="in" result="padHalo"/><feMerge><feMergeNode in="padHalo"/><feMergeNode in="SourceGraphic"/></feMerge></filter><!-- KC_LT_STAR_FILTER_END --><style>.t-display{font:800 54px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif}.t-title{font:800 29px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif}.t-lead{font:700 22px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif}.t-eyebrow{font:800 13px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif;letter-spacing:3px}.t-heading{font:800 15px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif;letter-spacing:0.6px}.t-body{font:500 16px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif}.t-small{font:500 14px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif}.t-caption{font:800 12px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif;letter-spacing:1.6px}.t-mono{font:500 15px 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace}.m-twinkle{animation:ls-twinkle 6s cubic-bezier(.45,0,.55,1) infinite}.m-breathe{animation:ls-breathe 8s cubic-bezier(.45,0,.55,1) infinite}.m-flow{animation:ls-flow 16s linear infinite}.m-orbit{animation:ls-orbit 24s linear infinite}.m-shimmer{animation:ls-shimmer 10s cubic-bezier(.45,0,.55,1) infinite}@keyframes ls-twinkle{0%,100%{opacity:.35}50%{opacity:.95}}@keyframes ls-breathe{0%,100%{opacity:.55}50%{opacity:1}}@keyframes ls-flow{to{stroke-dashoffset:-200}}@keyframes ls-orbit{to{stroke-dashoffset:-100}}@keyframes ls-shimmer{0%,100%{opacity:.7}50%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none !important}}</style></defs>
+  <rect width="1400" height="480" rx="16" fill="url(#ls-night)"/><rect width="1400" height="480" rx="16" fill="url(#ls-cobalt)"/><rect width="1400" height="480" rx="16" fill="url(#ls-scan)"/><rect x="1" y="1" width="1398" height="478" rx="15" fill="none" stroke="#5b7cff" stroke-opacity=".7" stroke-width="2"/>
+  <g clip-path="url(#ls-canvas-clip)" opacity=".45"><path d="M0 386.25H1400M0 405H1400M0 436.25H1400M0 480H1400M700 380L-700 480M700 380L-600 480M700 380L-500 480M700 380L-400 480M700 380L-300 480M700 380L-200 480M700 380L-100 480M700 380L0 480M700 380L100 480M700 380L200 480M700 380L300 480M700 380L400 480M700 380L500 480M700 380L600 480M700 380L700 480M700 380L800 480M700 380L900 480M700 380L1000 480M700 380L1100 480M700 380L1200 480M700 380L1300 480M700 380L1400 480M700 380L1500 480M700 380L1600 480M700 380L1700 480M700 380L1800 480M700 380L1900 480M700 380L2000 480M700 380L2100 480" fill="none" stroke="url(#ls-horizon)" stroke-width="1" clip-path="url(#ls-horizon-clip)"/></g>
+  <text x="700" y="94" class="t-title" fill="#f2f7ff" text-anchor="middle">LET'S BUILD SOMETHING MEANINGFUL</text>
+  <text x="700" y="134" class="t-body" fill="#b8c5e0" text-anchor="middle">Useful software · thoughtful interfaces · honest data · memorable identity</text>
+  <path d="M250 172L560 172L576 156L824 156L840 172L1150 172" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/><path d="M250 172L560 172L576 156L824 156L840 172L1150 172" fill="none" pathLength="100" stroke="#38e2ff" stroke-width="2.6" stroke-dasharray="6 94" stroke-linecap="square" class="m-orbit" style="animation-delay:-0s"/><circle cx="250" cy="172" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="250" cy="172" r="2.02" fill="#38e2ff"/><circle cx="1150" cy="172" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="1150" cy="172" r="2.02" fill="#38e2ff"/>
+  <circle cx="700" cy="156" r="3.2" fill="none" stroke="#5b7cff" stroke-width="1.6"/>
+  <path class="card" d="M145 210H1237L1255 228V320H163L145 302Z" fill="#0d1c40" stroke="#5b7cff" stroke-width="2.5" stroke-linejoin="miter"/>
+  <path d="M700 226V304" stroke="#5b7cff" stroke-width="2"/>
+  <rect x="188" y="239" width="52" height="52" rx="4" fill="#13264f" stroke="#38e2ff" stroke-width="2"/><path transform="translate(199 250) scale(1.25)" d="M3 6h18v12H3ZM3 6l9 7 9-7" fill="none" stroke="#38e2ff" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <text x="262" y="252" class="t-caption" fill="#93a3c6">EMAIL</text>
+  <text x="262" y="286" class="t-lead" fill="#a8f2ff">kevincusnir@gmail.com</text>
+  <rect x="744" y="239" width="52" height="52" rx="4" fill="#13264f" stroke="#b3c3ff" stroke-width="2"/><path transform="translate(755 250) scale(1.25)" d="M6 3v12M6 15a3 3 0 1 0 0 6a3 3 0 1 0 0-6ZM18 3a3 3 0 1 0 0 6a3 3 0 1 0 0-6ZM18 9v1c0 3-2 5-5 5H6" fill="none" stroke="#b3c3ff" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <text x="818" y="252" class="t-caption" fill="#93a3c6">GITHUB</text>
+  <text x="818" y="286" class="t-lead" fill="#b3c3ff">@LiriothTeltanion</text>
+  <path d="M145 265L60 265L40 285L40 360" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/><path d="M145 265L60 265L40 285L40 360" fill="none" pathLength="100" stroke="#38e2ff" stroke-width="2.6" stroke-dasharray="6 94" stroke-linecap="square" class="m-orbit" style="animation-delay:-6s"/><circle cx="145" cy="265" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="145" cy="265" r="2.02" fill="#38e2ff"/><circle cx="40" cy="360" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="40" cy="360" r="2.02" fill="#38e2ff"/>
+  <path d="M1255 265L1340 265L1360 285L1360 340" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/><path d="M1255 265L1340 265L1360 285L1360 340" fill="none" pathLength="100" stroke="#38e2ff" stroke-width="2.6" stroke-dasharray="6 94" stroke-linecap="square" class="m-orbit" style="animation-delay:-12s"/><circle cx="1255" cy="265" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="1255" cy="265" r="2.02" fill="#38e2ff"/><circle cx="1360" cy="340" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="1360" cy="340" r="2.02" fill="#38e2ff"/>
+  <text x="560" y="384" class="t-heading" fill="#f2f7ff" text-anchor="middle">Kevin Cusnir · Lirioth Teltanion</text>
+  <text x="560" y="414" class="t-body" fill="#b8c5e0" text-anchor="middle">Keep building. Keep learning. Keep creating.</text>
+  <text x="560" y="444" class="t-small" fill="#93a3c6" text-anchor="middle">Beersheba, Israel · English · Spanish · Hebrew</text>
+  <path d="M80 443V445M87.41 443V445M94.81 442.9V445.1M102.22 442.02V445.98M109.63 441.21V446.79M117.04 442.79V445.21M124.44 440.98V447.02M131.85 441.64V446.36M139.26 441.27V446.73M146.67 440.14V447.86M154.07 441.39V446.61M161.48 440.03V447.97M168.89 440.52V447.48M176.3 441.04V446.96M183.7 440.72V447.28M191.11 440.17V447.83M198.52 440.66V447.34M205.93 440.13V447.87M213.33 440.78V447.22M220.74 442.03V445.97M228.15 440.54V447.46M235.56 442.2V445.8M242.96 441.15V446.85M250.37 441.2V446.8M257.78 443V445M265.19 442.45V445.55M272.59 443V445M280 443V445" fill="none" stroke="#5b7cff" stroke-width="2" stroke-linecap="round" class="m-shimmer"/>
+  <!-- KC_LT_SIGNATURE_START --><g transform="translate(1010.29 337.22) scale(.448)" aria-hidden="true"><g class="signature-ink" fill="url(#signatureInk)" stroke="url(#signatureInk)" stroke-width="2" stroke-linejoin="miter"><path d="M156 35L137 94L119 151L102 203L80 213L96 162L115 105L133 45Z"/><path d="M133 111L166 87L199 61L233 34L210 44L177 72L144 98L111 121Z"/><path d="M134 114L158 139L183 163L211 185L188 195L161 174L135 150L111 124Z"/><path d="M352 71L326 50L292 51L259 74L238 113L236 151L253 180L283 187L316 176L344 150L321 160L293 187L261 198L231 190L213 162L215 124L237 84L269 62L303 61L329 81Z"/><path d="M430 37L412 91L394 140L378 182L405 181L433 175L463 164L440 174L411 186L382 192L356 192L372 151L389 102L408 47Z"/><path d="M591 54L573 98L555 142L538 186L516 196L533 153L550 108L569 64Z"/><path d="M506 65L564 52L622 51L679 61L657 71L600 62L541 63L484 75Z"/><path d="M203 188L222 197L244 199L267 193L259 197L236 202L215 201L196 192Z"/></g><g class="signature-bevel" fill="#c8f6ff" fill-opacity="0.42"><path d="M156 35L137 94L119 151L102 203L91 208L108 157L126 99L144 40Z"/><path d="M133 111L166 87L199 61L233 34L222 39L188 67L155 92L122 116Z"/><path d="M134 114L158 139L183 163L211 185L199 190L172 169L147 145L122 119Z"/><path d="M352 71L326 50L292 51L259 74L238 113L236 151L253 180L283 187L316 176L344 150L332 155L304 181L272 193L242 185L225 157L227 118L248 79L280 57L314 56L340 76Z"/><path d="M430 37L412 91L394 140L378 182L405 181L433 175L463 164L451 169L422 181L394 187L367 187L383 146L401 96L419 42Z"/><path d="M591 54L573 98L555 142L538 186L527 191L544 148L562 103L580 59Z"/><path d="M506 65L564 52L622 51L679 61L668 66L611 57L552 58L495 70Z"/><path d="M203 188L222 197L244 199L267 193L263 195L240 201L218 199L199 190Z"/></g><g class="signature-trace" aria-hidden="true" filter="url(#signaturePadGlow)" fill="none" stroke="#38e2ff" stroke-width="2.6"><g fill="none" stroke-linecap="round" stroke-linejoin="miter"><path d="M70 236H292L304 224H546L558 212H658" stroke-width="4"/><path d="M63 229V220L52 209" stroke-width="2.2"/><path d="M180 236L194 250H300" stroke-width="2.6"/><path d="M425 224L451 250H480" stroke-width="2.4"/><path d="M500 224L514 238H601" stroke-width="2.6"/><path d="M672 212H683L692 203V190" stroke-width="2.6"/><path d="M692 150V126L680 114" stroke-width="2.2"/></g><g transform="translate(63 236)"><g class="pad-node"><circle r="7"/><circle r="3.1" fill="#38e2ff" stroke="none"/></g></g><g transform="translate(180 236)"><g class="pad-node"><circle r="3.4" stroke-width="1.8"/><circle r="1.5" fill="#38e2ff" stroke="none"/></g></g><g transform="translate(425 224)"><g class="pad-node"><circle r="4.6"/><circle r="2.1" fill="#38e2ff" stroke="none"/></g></g><g transform="translate(500 224)"><g class="pad-node"><circle r="3.4" stroke-width="1.8"/><circle r="1.5" fill="#38e2ff" stroke="none"/></g></g><g transform="translate(665 212)"><g class="pad-node"><circle r="7"/><circle r="3.1" fill="#38e2ff" stroke="none"/></g></g><g transform="translate(49.6 206.6)"><g class="pad-node"><circle r="3.4" stroke-width="1.8"/><circle r="1.5" fill="#38e2ff" stroke="none"/></g></g><g transform="translate(303.4 250)"><g class="pad-node"><circle r="3.4" stroke-width="1.8"/><circle r="1.5" fill="#38e2ff" stroke="none"/></g></g><g transform="translate(677.6 111.6)"><g class="pad-node"><circle r="3.4" stroke-width="1.8"/><circle r="1.5" fill="#38e2ff" stroke="none"/></g></g><g transform="translate(483.4 250)"><g class="pad-node"><circle r="3.4" stroke-width="1.8"/><circle r="1.5" fill="#38e2ff" stroke="none"/></g></g><g transform="translate(604 238)"><g class="pad-node"><rect x="-3" y="-4.5" width="6" height="9" fill="#38e2ff" stroke="none"/></g></g><g transform="translate(613 238)"><g class="pad-node"><rect x="-3" y="-4.5" width="6" height="9" fill="#38e2ff" stroke="none"/></g></g><g transform="translate(622 238)"><g class="pad-node"><rect x="-3" y="-4.5" width="6" height="9" fill="#38e2ff" stroke="none"/></g></g><g transform="translate(692 170)"><g class="pad-node"><path d="M-20 -7H-13M13 -7H20M-7 13V20M-20 0H-13M13 0H20M0 13V20M-20 7H-13M13 7H20M7 13V20M0 -13V-20" stroke-width="2"/><rect x="-13" y="-13" width="26" height="26" rx="2.5" fill="#38e2ff" fill-opacity=".14" stroke-width="2.4"/><rect x="-6" y="-6" width="12" height="12" fill="#38e2ff" fill-opacity=".45" stroke="none"/><circle cx="-8" cy="-8" r="1.8" fill="#38e2ff" stroke="none"/></g></g></g><g class="signature-star-placement" transform="translate(355.3 148)"><g class="signature-star" aria-hidden="true" filter="url(#signatureStarGlow)"><path d="M0 -15L3.64 -4.2L13 0L3.64 4.2L0 15L-3.64 4.2L-13 0L-3.64 -4.2Z" fill="#2563eb"/><path d="M0 -15L3.64 -4.2L13 0L3.64 4.2L0 15L-3.64 4.2L-13 0L-3.64 -4.2Z" fill="#60a5fa" transform="scale(.64)"/><path d="M0 -15L3.64 -4.2L13 0L3.64 4.2L0 15L-3.64 4.2L-13 0L-3.64 -4.2Z" fill="#eff6ff" transform="scale(.28)"/></g></g></g><!-- KC_LT_SIGNATURE_END -->
 </svg>

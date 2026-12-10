@@ -1,4 +1,4 @@
-<!-- profile-version: 2.12.0; release-tag: v2.12.0; release-title: Profile 2.12.0 — Live Websites Edition -->
+<!-- profile-version: 2.13.0; release-tag: v2.13.0; release-title: Profile 2.13.0 — Cyborg Edition -->
 
 <a id="top"></a>
 <div align="center">
@@ -302,8 +302,12 @@ Together, these identities make technically sound products easier to understand,
 <div align="center">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/brand/kc-lt-signature.svg" />
-  <img src="./assets/brand/kc-lt-signature-animated.svg" width="360" alt="KC star LT handwritten blue signature, the personal mark of Kevin Cusnir and Lirioth Teltanion" />
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/brand/kc-lt-signature-v3b-on-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/kc-lt-signature-v3b-on-dark-animated.svg" />
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/brand/kc-lt-signature-v3b-on-light.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/brand/kc-lt-signature-v3b-on-light-animated.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/brand/kc-lt-signature-v3b.svg" />
+  <img src="./assets/brand/kc-lt-signature-v3b-animated.svg" width="360" alt="KC star LT engraved blue signature on a circuit-board underline, the personal mark of Kevin Cusnir and Lirioth Teltanion" />
 </picture>
 
 **Code with purpose. Design with personality. Data with honesty.** 💙
