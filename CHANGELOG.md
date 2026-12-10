@@ -5,6 +5,43 @@ The profile follows Semantic Versioning: major for a structural identity or
 presentation generation, minor for a contained feature or visual upgrade, and
 patch for a narrow correction.
 
+## [2.13.0] — 2026-12-10 · Cyborg Edition — release candidate
+
+### Changed
+
+- **The engraved signature is the default mark.** The README now shows the v3b
+  "engraved" KC ✦ LT signature: chiselled, angular strokes with a steel bevel and
+  a four-point star in the pen lift. A `<picture>` picks a bright ink on GitHub
+  dark, a deep ink on GitHub light and a two-theme ink elsewhere, with a still
+  image for reduced motion. Every ink stop and trace colour keeps at least 3:1
+  against its background (checked by the signature tests).
+- **The signature stands on a circuit board.** Its underline is a PCB trace with
+  45-degree bends, vias, three 45-degree branch traces, a row of SMD pads and a
+  small chip with a test point. The animated version writes the letters once,
+  then draws the board and pops its parts, ending before five seconds.
+- **The banners carry the same mark.** The clipped handwritten "KC.LT" under the
+  portrait is replaced by the engraved signature on both desktop banners and both
+  mobile banners; on mobile the text block moves down 12 px to make room. The
+  contact footer places the same mark in its signature slot.
+- **Circuit illustration system.** Banners, engineering orbit, learning roadmap,
+  NovaFit trust art and the footer are generated from one token set
+  (`tools/profile/visual_system.py`, `tools/profile/generate_section_art.py`):
+  PCB traces routed at 45 and 90 degrees, solder pads, vias, IC packages and
+  chamfered panels. The words on every piece are unchanged.
+- `assets/visuals/about-me.svg` shrinks from 429,470 to 31,492 bytes and its SMIL
+  motion becomes CSS with a reduced-motion rule.
+
+### Fixed
+
+- **"KCLJT".** In both v3 signature drafts the L foot curved into the foot of the
+  T, which read as a J. L and T are now separate letters; only K and C stay joined.
+
+### Kept
+
+- The v3a "brush nib" signature, the v2 handwritten files and the social preview
+  cards stay in the repository; v3a is an alternative, not the default. Six
+  empty raster slots in `assets/illustrations/` wait for art Kevin has reviewed.
+
 ## [2.12.0] — 2026-11-11 · Live Websites Edition — release candidate
 
 ### Added

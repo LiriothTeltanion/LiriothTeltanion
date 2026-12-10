@@ -67,7 +67,9 @@ class SignatureCandidateTests(unittest.TestCase):
         for name, _, _ in candidate_files():
             path = BRAND / name
             source = path.read_text(encoding="utf-8")
-            self.assertLess(path.stat().st_size, 12 * 1024, name)
+            # v3b carries a whole circuit board (traces, vias, SMD pads, a chip):
+            # 14 KiB still keeps every README signature request trivially small.
+            self.assertLess(path.stat().st_size, 14 * 1024, name)
             body = source.replace('xmlns="http://www.w3.org/2000/svg"', "")
             for forbidden in ("<text", "<script", "<image", "font-family", "http:", "https:", "@import"):
                 self.assertNotIn(forbidden, body, name)
@@ -84,13 +86,16 @@ class SignatureCandidateTests(unittest.TestCase):
             source = (BRAND / name).read_text(encoding="utf-8")
             root = ET.parse(BRAND / name).getroot()
             ink = root.find(f'.//{NS}g[@class="signature-ink"]')
-            # v3a: eight letter strokes plus two joins; v3b draws the underline as a trace.
-            self.assertEqual(len(ink.findall(f".//{NS}path")), 10 if key == "v3a" else 9, name)
+            # v3a: eight letter strokes plus the K-C join; v3b draws the underline as a
+            # trace.  There is no L-T join: it turned the T into a J ("KCLJT").
+            self.assertEqual(len(ink.findall(f".//{NS}path")), 9 if key == "v3a" else 8, name)
             pads = root.findall(f'.//{NS}g[@class="pad-node"]')
-            self.assertEqual(len(pads), 1 if key == "v3a" else 3, name)
-            trace = root.find(f'.//{NS}g[@class="signature-trace"]/{NS}path')
-            self.assertIsNotNone(trace, name)
-            self.assertRegex(trace.get("d"), r"^M[\d. ]+(?:[HVL][\d. ]+)+$", name)
+            # v3b: 9 vias and pads, 3 SMD pads and the chip.
+            self.assertEqual(len(pads), 1 if key == "v3a" else 13, name)
+            traces = root.findall(f'.//{NS}g[@class="signature-trace"]/{NS}g/{NS}path')
+            self.assertEqual(len(traces), 1 if key == "v3a" else 7, name)
+            for trace in traces:
+                self.assertRegex(trace.get("d"), r"^M[\d. ]+(?:[HVL][\d. ]+)+$", name)
             self.assertNotIn("lily", source, name)
             highlight = "signature-sheen" if key == "v3a" else "signature-bevel"
             self.assertIn(f'class="{highlight}"', source, name)
@@ -126,7 +131,7 @@ class SignatureCandidateTests(unittest.TestCase):
             ]
             ends += [float(delay) + 0.42 for delay in re.findall(r"--d:([\d.]+)s", source)]
             smil = re.findall(r'begin="([\d.]+)s" dur="([\d.]+)s"', source)
-            self.assertGreaterEqual(len(smil), 20, name)
+            self.assertGreaterEqual(len(smil), 18, name)
             ends += [float(begin) + float(duration) for begin, duration in smil]
             self.assertGreaterEqual(len(ends), 30, name)
             self.assertLessEqual(max(ends), signature.V3_MOTION_END_SECONDS + 1e-9, name)
@@ -157,7 +162,7 @@ class SignatureCandidateTests(unittest.TestCase):
             root = ET.parse(BRAND / name).getroot()
             ids = {element.get("id") for element in root.iter() if element.get("id")}
             targets = re.findall(r'<mpath href="#([^"]+)"/>', source)
-            self.assertGreaterEqual(len(targets), 10, name)
+            self.assertGreaterEqual(len(targets), 9, name)
             for target in targets:
                 self.assertIn(target, ids, f"{name} #{target}")
             for clock in re.findall(r'(?:begin|dur)="([^"]+)"', source):
@@ -175,13 +180,35 @@ class SignatureCandidateTests(unittest.TestCase):
             self.assertEqual(png[:8], b"\x89PNG\r\n\x1a\n", design.key)
             self.assertEqual(struct.unpack(">II", png[16:24]), (720, 260), design.key)
 
-    def test_readme_default_signature_and_embeddings_stay_v2(self) -> None:
-        markers = ("signature-trace", "pad-node", "signature-sheen", "signature-bevel", "revealU")
-        paths = [BRAND / "kc-lt-signature.svg", BRAND / "kc-lt-signature-animated.svg"]
-        paths += [*signature.BANNER_FILES, *signature.SOCIAL_FILES]
-        for path in paths:
+    def test_l_and_t_stay_separate_letters(self) -> None:
+        joins = [stroke.name for stroke in signature.V3_JOINS]
+        self.assertEqual(joins, ["K-C join"])
+        self.assertIs(signature.V3_DEFAULT, signature.V3B)
+
+    def test_readme_and_banners_use_v3b_and_social_cards_stay_v2(self) -> None:
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        for name in (
+            "kc-lt-signature-v3b.svg",
+            "kc-lt-signature-v3b-animated.svg",
+            "kc-lt-signature-v3b-on-dark.svg",
+            "kc-lt-signature-v3b-on-dark-animated.svg",
+            "kc-lt-signature-v3b-on-light.svg",
+            "kc-lt-signature-v3b-on-light-animated.svg",
+        ):
+            self.assertIn(f"./assets/brand/{name}", readme, name)
+        self.assertIn('media="(prefers-reduced-motion: reduce)"', readme)
+        for path in signature.BANNER_FILES:
             source = path.read_text(encoding="utf-8")
-            for marker in markers:
+            self.assertEqual(source.count("<!-- KC_LT_SIGNATURE_START -->"), 1, path.name)
+            for marker in ("signature-trace", "pad-node", "signature-bevel"):
+                self.assertIn(marker, source, path.name)
+            self.assertNotIn("<animate", source, path.name)
+            self.assertEqual(
+                signature.update_banner_source(path, source), source, f"{path.name} is idempotent"
+            )
+        for path in signature.SOCIAL_FILES:
+            source = path.read_text(encoding="utf-8")
+            for marker in ("signature-trace", "pad-node", "signature-bevel", "revealU"):
                 self.assertNotIn(marker, source, path.name)
 
 

@@ -133,6 +133,11 @@ The KC star LT mark is owned by `tools/profile/generate_signature_assets.py` and
 portrait (desktop `translate(94 196)`, mobile `translate(260 195)`). The footer keeps an empty
 slot at x 1030, y 352, 300 × 100 for the same mark. Do not route traces through these areas.
 
+Since 2.13.0 the banners carry the engraved v3b mark with its circuit-board underline
+(`banner_signature` in the signature generator: desktop `translate(22 211) scale(.36)`, mobile
+`translate(238.7 215.4) scale(.32)`), and the footer shows the same mark, static, in its slot.
+The placements above are the v2 history.
+
 ## Regenerating and checking
 
 ```bash

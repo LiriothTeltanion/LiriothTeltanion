@@ -308,51 +308,6 @@ SIGNATURE_CSS_RE = re.compile(
 )
 
 
-def update_banner_source(path: Path, source: str) -> str:
-    mobile = "mobile" in path.name
-    animated = "animated" in path.name
-    source = STAR_EMBED_RE.sub("", source)
-    source = STAR_FILTER_EMBED_RE.sub("", source)
-    gradient = (
-        '<linearGradient id="signatureInk" x1="0" y1="1" x2="1" y2="0">'
-        '<stop stop-color="#155eef"/><stop offset=".52" stop-color="#0a6fc2"/>'
-        '<stop offset="1" stop-color="#0b82e8"/></linearGradient>'
-    )
-    source, gradient_count = SIGNATURE_GRADIENT_RE.subn(gradient, source, count=1)
-    if gradient_count != 1:
-        raise ValueError(f"Could not find one signature gradient in {path.name}")
-    source = source.replace(
-        gradient,
-        gradient + embedded_star_filter_block(),
-        1,
-    )
-    transform = "translate(260 195) scale(.54)" if mobile else "translate(94 196) scale(.42)"
-    replacement = banner_group(mobile=mobile, animated=animated) + embedded_star_block(transform)
-    source, group_count = SIGNATURE_GROUP_RE.subn(
-        replacement, source, count=1
-    )
-    if group_count != 1:
-        raise ValueError(f"Could not find one signature group in {path.name}")
-
-    source = SIGNATURE_CSS_RE.sub("", source)
-    if animated:
-        block = (
-            "\n      /* KC_LT_SIGNATURE_ANIMATION_START */\n"
-            f"{ANIMATION_CSS}\n"
-            "      /* KC_LT_SIGNATURE_ANIMATION_END */\n"
-        )
-        source, style_count = re.subn(
-            r"[ \t]*</style>", f"{block}    </style>", source, count=1
-        )
-        if style_count != 1:
-            raise ValueError(f"Could not find the banner style block in {path.name}")
-    source = source.replace(
-        "a blue KC LT handwritten signature",
-        "a blue KC star LT handwritten signature",
-    )
-    return source
-
-
 SOCIAL_SIGNATURE_GROUP_RE = re.compile(
     r'<g (?P<attributes>[^>]*)>\s*<path d="'
     + re.escape(COMPACT_STROKES[0].path)
@@ -743,17 +698,17 @@ V3_INKS: dict[str, tuple[tuple[float, str], ...]] = {
 V3_TRACE = {"dual": "#168bd0", "on-dark": CYAN, "on-light": "#0a5fae"}
 V3_BEVEL = {"dual": (CYAN, 0.38), "on-dark": ("#c8f6ff", 0.42), "on-light": ("#9db8ff", 0.4)}
 
-# Pen order: L, T bar, T stem, then the L-T join along the baseline, so the pen lift
-# after the C (star at 1.14 s) and the end of the letters (2.6 s) stay as in v2.
+# Pen order: L, T bar, then T stem, so the pen lift after the C (star at 1.14 s)
+# and the end of the letters (2.2 s) stay as in v2.
 V3_TIMING = {"T stem": (".3s", "1.9s"), "T bar": (".28s", "1.6s"), "underline": (".44s", "2.16s")}
 V3_LETTERS = tuple(
     Stroke(stroke.name, stroke.path, *V3_TIMING.get(stroke.name, (stroke.duration, stroke.delay)))
     for stroke in PRIMARY_STROKES
 )
-V3_JOINS = (
-    Stroke("K-C join", "M198 190C217 203 241 204 262 195", ".14s", ".7s"),
-    Stroke("L-T join", "M447 169C473 158 503 170 526 191", ".2s", "2.25s"),
-)
+# Only K and C are joined.  An earlier L-T join curved up from the L foot into the
+# foot of the T stem, and that hook turned the T into a J: the mark read "KCLJT".
+# L and T now stay separate letters, so "KC ✦ LT" reads at a glance.
+V3_JOINS = (Stroke("K-C join", "M198 190C217 203 241 204 262 195", ".14s", ".7s"),)
 
 
 @dataclass(frozen=True)
@@ -761,6 +716,26 @@ class Pad:
     x: float
     y: float
     radius: float
+    delay: str
+
+
+@dataclass(frozen=True)
+class Branch:
+    """A thinner PCB trace that leaves the main underline trace."""
+
+    path: str
+    width: float
+    duration: str
+    delay: str
+
+
+@dataclass(frozen=True)
+class Chip:
+    """A small IC package fed by the trace: body, pins, die and pin-1 dot."""
+
+    x: float
+    y: float
+    size: float
     delay: str
 
 
@@ -778,6 +753,9 @@ class Design:
     trace_timing: tuple[str, str]
     pads: tuple[Pad, ...]
     star: StarSpec
+    branches: tuple[Branch, ...] = ()
+    smd_pads: tuple[Pad, ...] = ()
+    chip: Chip | None = None
 
 
 def skew_x(x: float, y: float, slant: float) -> float:
@@ -791,7 +769,7 @@ V3A = Design(
     label="brush nib",
     summary=(
         "heavy broad-nib strokes with thick downstrokes and hairline upstrokes, slanted "
-        "forward, K joined to C and L to T, a glowing four-point star and an underline "
+        "forward, K joined to C, a glowing four-point star and an underline "
         "that ends in a circuit trace and solder pad"
     ),
     slant=0.176,
@@ -804,15 +782,20 @@ V3A = Design(
     pads=(Pad(686, 169.5, 7.0, "2.88s"),),
     star=StarSpec(round(skew_x(348, 148, 0.176), 1), 148, 26, 30, 4.0),
 )
-# v3b: the underline itself becomes a circuit trace with 45-degree bends,
-# a start pad, a via and a terminal pad.
+# v3b "Cyborg Edition": the underline itself becomes a circuit trace with
+# 45-degree bends, and a small PCB grows around it: vias on the main trace, a
+# lead-in from the start pad, three 45-degree branch buses (two end on vias,
+# one on a row of SMD pads) and an IC package fed from the terminal pad with a
+# test point above it.  Everything stays below the letters or right of the T, so
+# the initials keep their full space.
 V3B = Design(
     key="v3b",
     label="engraved",
     summary=(
         "chiselled, angular strokes with sharp cuts and a steel bevel, slanted forward, "
-        "K joined to C and L to T, a glowing four-point star and a circuit-trace "
-        "underline with three nodes"
+        "K joined to C and L standing apart from T, a glowing four-point star and a "
+        "circuit-board underline with vias, 45-degree branch traces, a row of SMD "
+        "pads and a small chip"
     ),
     slant=0.14,
     nib_angle=26.0,
@@ -821,10 +804,32 @@ V3B = Design(
     faceted=True,
     trace="M70 236H292L304 224H546L558 212H658",
     trace_timing=(".48s", "2.12s"),
-    pads=(Pad(63, 236, 7.0, "2.1s"), Pad(425, 224, 4.6, "2.38s"), Pad(665, 212, 7.0, "2.6s")),
+    pads=(
+        Pad(63, 236, 7.0, "2.1s"),
+        Pad(180, 236, 3.4, "2.2s"),
+        Pad(425, 224, 4.6, "2.38s"),
+        Pad(500, 224, 3.4, "2.44s"),
+        Pad(665, 212, 7.0, "2.6s"),
+        Pad(49.6, 206.6, 3.4, "2.34s"),
+        Pad(303.4, 250, 3.4, "2.56s"),
+        Pad(677.6, 111.6, 3.4, "3.2s"),
+        Pad(483.4, 250, 3.4, "2.62s"),
+    ),
     star=StarSpec(round(skew_x(348, 148, 0.14), 1), 148, 26, 30, 4.0),
+    branches=(
+        Branch("M63 229V220L52 209", 2.2, ".16s", "2.16s"),
+        Branch("M180 236L194 250H300", 2.6, ".26s", "2.28s"),
+        Branch("M425 224L451 250H480", 2.4, ".22s", "2.4s"),
+        Branch("M500 224L514 238H601", 2.6, ".24s", "2.48s"),
+        Branch("M672 212H683L692 203V190", 2.6, ".22s", "2.66s"),
+        Branch("M692 150V126L680 114", 2.2, ".18s", "3.02s"),
+    ),
+    smd_pads=(Pad(604, 238, 3.0, "2.72s"), Pad(613, 238, 3.0, "2.78s"), Pad(622, 238, 3.0, "2.84s")),
+    chip=Chip(692, 170, 26, "2.86s"),
 )
 V3_DESIGNS = (V3A, V3B)
+#: The default mark of the profile since 2.13.0 (Cyborg Edition); v3a stays as an alternative.
+V3_DEFAULT = V3B
 V3_THEMES = ("dual", "on-dark", "on-light")
 V3_MOTION_END_SECONDS = 4.3
 
@@ -1128,6 +1133,93 @@ def v3_title(design: Design, theme: str, animated: bool) -> tuple[str, str]:
     return title, desc
 
 
+def v3_pad_node(x: float, y: float, delay: str, animated: bool, shapes: str) -> str:
+    """Place a pad-like part; the pop animation lives on an untransformed wrapper."""
+
+    style = f' style="--d:{delay}"' if animated else ""
+    return (
+        f'<g transform="translate({v3_fmt(x)} {v3_fmt(y)})">'
+        f'<g class="pad-node"{style}>{shapes}</g></g>'
+    )
+
+
+def v3_chip_shapes(chip: Chip, colour: str) -> str:
+    """A small IC: three pins left and right, one on top, three below, a die and pin 1."""
+
+    half, reach = chip.size / 2, chip.size / 2 + 7
+    pins = "".join(
+        f"M{v3_fmt(-reach)} {offset}H{v3_fmt(-half)}M{v3_fmt(half)} {offset}H{v3_fmt(reach)}"
+        f"M{offset} {v3_fmt(half)}V{v3_fmt(reach)}"
+        for offset in (-7, 0, 7)
+    ) + f"M0 {v3_fmt(-half)}V{v3_fmt(-reach)}"
+    return (
+        f'<path d="{pins}" stroke-width="2"/>'
+        f'<rect x="{v3_fmt(-half)}" y="{v3_fmt(-half)}" width="{v3_fmt(chip.size)}" '
+        f'height="{v3_fmt(chip.size)}" rx="2.5" fill="{colour}" fill-opacity=".14" stroke-width="2.4"/>'
+        f'<rect x="-6" y="-6" width="12" height="12" fill="{colour}" fill-opacity=".45" stroke="none"/>'
+        f'<circle cx="{v3_fmt(-half + 5)}" cy="{v3_fmt(-half + 5)}" r="1.8" fill="{CYAN}" stroke="none"/>'
+    )
+
+
+def v3_circuit(design: Design, theme: str, animated: bool, *, ids: bool = True) -> str:
+    """The underline trace with its branches, vias, SMD pads and chip.
+
+    ``ids`` keeps the ``trace`` id that the animated nib follows; embeddings in
+    larger documents turn it off so they never collide with the host's ids.
+    """
+
+    colour = V3_TRACE[theme]
+    begin, duration = design.trace_timing[1], design.trace_timing[0]
+    trace_id = ' id="trace"' if ids else ""
+    motion = (
+        f'{trace_id} class="trace-line" pathLength="1" style="--tb:{begin};--td:{duration}"'
+        if animated
+        else ""
+    )
+    traces = [f'<path{motion} d="{design.trace}" stroke-width="4"/>']
+    for branch in design.branches:
+        branch_motion = (
+            f' class="trace-line" pathLength="1" style="--tb:{branch.delay};--td:{branch.duration}"'
+            if animated
+            else ""
+        )
+        traces.append(f'<path{branch_motion} d="{branch.path}" stroke-width="{v3_fmt(branch.width)}"/>')
+    parts = [
+        f'<g fill="none" stroke-linecap="round" stroke-linejoin="miter">{"".join(traces)}</g>'
+    ]
+    for pad in design.pads:
+        ring = "" if pad.radius >= 4 else ' stroke-width="1.8"'
+        parts.append(
+            v3_pad_node(
+                pad.x,
+                pad.y,
+                pad.delay,
+                animated,
+                f'<circle r="{v3_fmt(pad.radius)}"{ring}/>'
+                f'<circle r="{v3_fmt(pad.radius * 0.45)}" fill="{CYAN}" stroke="none"/>',
+            )
+        )
+    for pad in design.smd_pads:
+        parts.append(
+            v3_pad_node(
+                pad.x,
+                pad.y,
+                pad.delay,
+                animated,
+                f'<rect x="{v3_fmt(-pad.radius)}" y="{v3_fmt(-pad.radius * 1.5)}" '
+                f'width="{v3_fmt(pad.radius * 2)}" height="{v3_fmt(pad.radius * 3)}" '
+                f'fill="{colour}" stroke="none"/>',
+            )
+        )
+    if design.chip is not None:
+        chip = design.chip
+        parts.append(v3_pad_node(chip.x, chip.y, chip.delay, animated, v3_chip_shapes(chip, colour)))
+    return (
+        f'<g class="signature-trace" aria-hidden="true" filter="url(#padGlow)" fill="none" '
+        f'stroke="{colour}" stroke-width="2.6">{"".join(parts)}</g>'
+    )
+
+
 def v3_document(design: Design, theme: str, animated: bool) -> str:
     geometry = v3_geometry(design)
     stops = V3_INKS[theme]
@@ -1198,26 +1290,7 @@ def v3_document(design: Design, theme: str, animated: bool) -> str:
             f'<g class="signature-bevel" aria-hidden="true" fill="{colour}" '
             f'fill-opacity="{opacity:g}"{mask}>{bevel}</g>'
         )
-    trace_colour = V3_TRACE[theme]
-    trace_motion = (
-        f' id="trace" class="trace-line" pathLength="1" style="--tb:{trace_begin};--td:{trace_duration}"'
-        if animated
-        else ""
-    )
-    pads = "".join(
-        f'<g transform="translate({v3_fmt(pad.x)} {v3_fmt(pad.y)})">'
-        f'<g class="pad-node"{f" style=\"--d:{pad.delay}\"" if animated else ""}>'
-        f'<circle r="{v3_fmt(pad.radius)}" fill="none" stroke="{trace_colour}" stroke-width="2.6"/>'
-        f'<circle r="{v3_fmt(pad.radius * 0.45)}" fill="{CYAN}" stroke="{trace_colour}" '
-        'stroke-width=".8"/></g></g>'
-        for pad in design.pads
-    )
-    layers.append(
-        '<g class="signature-trace" aria-hidden="true" filter="url(#padGlow)">'
-        f'<path{trace_motion} d="{design.trace}" fill="none" stroke="{trace_colour}" '
-        'stroke-width="4" stroke-linecap="round" stroke-linejoin="miter"/>'
-        f"{pads}</g>"
-    )
+    layers.append(v3_circuit(design, theme, animated))
     layers.append(star_markup(design.star, filter_id="starGlow"))
     if animated:
         layers.append(v3_glint((design.star.center_x, design.star.center_y), 36, "signature-glint"))
@@ -1397,16 +1470,43 @@ def render_v3_png(design: Design, theme: str = "dual") -> bytes:
     trace_colour = v3_ink_colour(((0, V3_TRACE[theme]), (1, V3_TRACE[theme])), 0)
     trace = HiMask(width, height)
     trace.polyline(polyline_from_trace(design.trace), 4.0)
+    for branch in design.branches:
+        trace.polyline(polyline_from_trace(branch.path), branch.width)
     for pad in design.pads:
         ring = [
             (pad.x + pad.radius * math.cos(step * math.pi / 18), pad.y + pad.radius * math.sin(step * math.pi / 18))
             for step in range(37)
         ]
-        trace.polyline(ring, 2.6)
+        trace.polyline(ring, 2.6 if pad.radius >= 4 else 1.8)
+    for pad in design.smd_pads:
+        trace.polygon(
+            [
+                (pad.x - pad.radius, pad.y - pad.radius * 1.5),
+                (pad.x + pad.radius, pad.y - pad.radius * 1.5),
+                (pad.x + pad.radius, pad.y + pad.radius * 1.5),
+                (pad.x - pad.radius, pad.y + pad.radius * 1.5),
+            ]
+        )
+    die = HiMask(width, height)
+    if design.chip is not None:
+        chip = design.chip
+        half, reach = chip.size / 2, chip.size / 2 + 7
+        cx, cy = chip.x, chip.y
+        body = [(cx - half, cy - half), (cx + half, cy - half), (cx + half, cy + half), (cx - half, cy + half)]
+        trace.polyline(body + body[:1], 2.4)
+        for offset in (-7, 0, 7):
+            trace.polyline([(cx - reach, cy + offset), (cx - half, cy + offset)], 2.0)
+            trace.polyline([(cx + half, cy + offset), (cx + reach, cy + offset)], 2.0)
+            trace.polyline([(cx + offset, cy + half), (cx + offset, cy + reach)], 2.0)
+        trace.polyline([(cx, cy - half), (cx, cy - reach)], 2.0)
+        die.polygon([(cx - 6, cy - 6), (cx + 6, cy - 6), (cx + 6, cy + 6), (cx - 6, cy + 6)])
+    v3_composite(pixels, width, die.alpha(), trace_colour, 0.45)
     v3_composite(pixels, width, trace.alpha(), trace_colour)
     core = HiMask(width, height)
     for pad in design.pads:
         core.polyline([(pad.x, pad.y)], pad.radius * 0.9)
+    if design.chip is not None:
+        core.polyline([(design.chip.x - design.chip.size / 2 + 5, design.chip.y - design.chip.size / 2 + 5)], 3.6)
     v3_composite(pixels, width, core.alpha(), (56, 226, 255))
     paint_star(pixels, width, height, design.star)
 
@@ -1444,6 +1544,124 @@ def polyline_from_trace(path: str) -> list[Point]:
         else:
             raise ValueError(f"Unsupported trace token {command!r} in {path}")
     return points
+
+
+# --- v3 mark inside the profile banners ---------------------------------------
+
+BANNER_SIGNATURE_RE = re.compile(
+    r"<!-- KC_LT_SIGNATURE_START -->.*?<!-- KC_LT_SIGNATURE_END -->", re.DOTALL
+)
+# Placement of the v3b mark (x 44-714, y 33-256 in its own 720 x 260 space)
+# under each banner portrait: centred on the portrait, clear of the text column.
+BANNER_SIGNATURE_TRANSFORMS = {
+    False: "translate(22 211) scale(.36)",
+    True: "translate(238.7 215.4) scale(.32)",
+}
+# Banner timeline: letters write in pen order (0-2.2 s), the star lands in the
+# pen lift (1.14 s), the PCB draws and its parts pop until 3.62 s.  It plays
+# once; reduced motion shows the finished mark (the banner's global
+# "animation:none" rule would otherwise leave hidden parts hidden).
+BANNER_SIGNATURE_CSS = """
+      .kcs-l{opacity:0;animation:kcsWrite var(--sd) ease-out var(--sl) both}
+      .signature-star{opacity:0;animation:signatureStarReveal .32s ease-out 1.14s both}
+      .trace-line{stroke-dasharray:1 1.1;stroke-dashoffset:1.02;animation:signatureDraw var(--td) linear var(--tb) both}
+      .pad-node{opacity:0;animation:padPop .42s cubic-bezier(.2,.8,.25,1.3) var(--d) both}
+      @keyframes kcsWrite{to{opacity:1}}
+      @keyframes signatureDraw{to{stroke-dashoffset:0}}
+      @keyframes signatureStarReveal{from{opacity:0}to{opacity:1}}
+      @keyframes padPop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+      @media(prefers-reduced-motion:reduce){.kcs-l,.signature-star,.pad-node{animation:none!important;opacity:1!important;transform:none!important}.trace-line{animation:none!important;stroke-dashoffset:0!important}}
+""".strip("\n")
+
+
+def banner_signature_defs(design: Design = V3_DEFAULT, theme: str = "on-dark") -> str:
+    """Ink gradient, pad glow and star glow for the embedded v3 mark."""
+
+    stops = "".join(
+        f'<stop{f" offset=\"{offset:g}\"" if offset else ""} stop-color="{colour}"/>'
+        for offset, colour in V3_INKS[theme]
+    )
+    return (
+        '<linearGradient id="signatureInk" x1="60" y1="230" x2="690" y2="50" '
+        f'gradientUnits="userSpaceOnUse">{stops}</linearGradient>'
+        "\n    <!-- KC_LT_STAR_FILTER_START -->"
+        + star_filter_markup("signatureStarGlow", design.star.blur)
+        + V3_FILTERS.replace('id="padGlow"', 'id="signaturePadGlow"')
+        + "<!-- KC_LT_STAR_FILTER_END -->"
+    )
+
+
+def banner_signature(
+    transform: str, *, animated: bool, design: Design = V3_DEFAULT, theme: str = "on-dark"
+) -> str:
+    """The default KC star LT mark (v3b, engraved) as one positioned banner group.
+
+    Letters are written in pen order by fading each stroke in; the circuit uses
+    the same trace and pad classes as the stand-alone signature.  No SMIL, no
+    ids that could collide with the host document.
+    """
+
+    geometry = v3_geometry(design)
+    strokes = [stroke for stroke, _ in geometry.centre_paths]
+
+    def motion(stroke: Stroke) -> str:
+        return (
+            f' class="kcs-l" style="--sd:{stroke.duration};--sl:{stroke.delay}"' if animated else ""
+        )
+
+    ink = "".join(
+        f'<path{motion(stroke)} d="{path}"/>' for stroke, path in zip(strokes, geometry.ink_paths)
+    )
+    colour, opacity = V3_BEVEL[theme]
+    bevel = "".join(
+        f'<path{motion(stroke)} d="{path}"/>' for stroke, path in zip(strokes, geometry.bevel_paths)
+    )
+    circuit = v3_circuit(design, theme, animated, ids=False).replace(
+        "url(#padGlow)", "url(#signaturePadGlow)"
+    )
+    return (
+        "<!-- KC_LT_SIGNATURE_START -->"
+        f'<g transform="{transform}" aria-hidden="true">'
+        f'<g class="signature-ink" fill="url(#signatureInk)" stroke="url(#signatureInk)" '
+        f'stroke-width="2" stroke-linejoin="miter">{ink}</g>'
+        f'<g class="signature-bevel" fill="{colour}" fill-opacity="{opacity:g}">{bevel}</g>'
+        f"{circuit}"
+        f'{star_markup(design.star, filter_id="signatureStarGlow")}'
+        "</g><!-- KC_LT_SIGNATURE_END -->"
+    )
+
+
+def update_banner_source(path: Path, source: str) -> str:
+    """Insert the default v3b mark into a banner skeleton or a previous banner."""
+
+    mobile = "mobile" in path.name
+    animated = "animated" in path.name
+    source = STAR_EMBED_RE.sub("", source)
+    source = STAR_FILTER_EMBED_RE.sub("", source)
+    gradient = banner_signature_defs()
+    source, gradient_count = SIGNATURE_GRADIENT_RE.subn(lambda _: gradient, source, count=1)
+    if gradient_count != 1:
+        raise ValueError(f"Could not find one signature gradient in {path.name}")
+    replacement = banner_signature(BANNER_SIGNATURE_TRANSFORMS[mobile], animated=animated)
+    source, group_count = BANNER_SIGNATURE_RE.subn(lambda _: replacement, source, count=1)
+    if group_count == 0:
+        source, group_count = SIGNATURE_GROUP_RE.subn(lambda _: replacement, source, count=1)
+    if group_count != 1:
+        raise ValueError(f"Could not find one signature group in {path.name}")
+
+    source = SIGNATURE_CSS_RE.sub("", source)
+    if animated:
+        block = (
+            "\n      /* KC_LT_SIGNATURE_ANIMATION_START */\n"
+            f"{BANNER_SIGNATURE_CSS}\n"
+            "      /* KC_LT_SIGNATURE_ANIMATION_END */\n"
+        )
+        source, style_count = re.subn(
+            r"[ \t]*</style>", lambda _: f"{block}    </style>", source, count=1
+        )
+        if style_count != 1:
+            raise ValueError(f"Could not find the banner style block in {path.name}")
+    return source
 
 
 def v3_outputs() -> dict[Path, bytes]:

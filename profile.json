@@ -1,16 +1,16 @@
 {
-  "profile_version": "2.12.0",
+  "profile_version": "2.13.0",
   "release": {
-    "title": "Profile 2.12.0 — Live Websites Edition",
-    "tag": "v2.12.0",
+    "title": "Profile 2.13.0 — Cyborg Edition",
+    "tag": "v2.13.0",
     "status": "release-candidate",
-    "prepared_on": "2026-11-11",
-    "baseline": "Profile 2.11.1 — Ivrit Sheli Release Edition",
-    "summary": "A contained feature. The profile opens with a short Live websites section so a visitor who needs a website can open three deployed sites in one click, with what each is and what Kevin did on it.",
+    "prepared_on": "2026-12-10",
+    "baseline": "Profile 2.12.0 — Live Websites Edition",
+    "summary": "A visual upgrade. The engraved KC ✦ LT signature becomes the default mark, now standing on a circuit-board underline, and the banners, section art and footer move to one Circuit illustration system generated from shared tokens.",
     "focus": [
-      "A Live websites table sits above the recruiter snapshot: Christopher Rodríguez portfolio, Nova Music Lab and Jetstream89",
-      "Ivrit Sheli is named as the full-stack example, with an honest note that the free demo server can take up to a minute to wake",
-      "The AI-assisted tooling disclosure line now appears in the profile itself"
+      "The engraved v3b signature is the README default, with dark and light inks chosen through prefers-color-scheme and a still image for reduced motion",
+      "The L and T of the mark are separate letters again, so it reads KC ✦ LT instead of a joined J shape",
+      "Banners, engineering orbit, learning roadmap, NovaFit trust art and the footer are generated from one Circuit token set, and the about-me portrait shrinks from 429 KB to 31 KB"
     ],
     "public_data_boundary": "Only public repository facts, deterministic or synthetic demonstration visuals and reviewed sanitized live captures are included; no private learning history, wellness history, runtime database record, secret, provider credential or personal export is published."
   },

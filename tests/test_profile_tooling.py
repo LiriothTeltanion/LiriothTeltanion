@@ -411,8 +411,10 @@ class GeneratedProfileContractTests(unittest.TestCase):
             "world-globe-mobile.svg",
             "world-globe-mobile-static.svg",
             "learning-roadmap-mobile.svg",
-            "kc-lt-signature.svg",
-            "kc-lt-signature-animated.svg",
+            "kc-lt-signature-v3b.svg",
+            "kc-lt-signature-v3b-animated.svg",
+            "kc-lt-signature-v3b-on-dark-animated.svg",
+            "kc-lt-signature-v3b-on-light-animated.svg",
             "seeded demonstration records",
             "clearly labeled seeded demo profiles",
             "deterministic synthetic records",
@@ -874,7 +876,9 @@ class SignatureAssetTests(unittest.TestCase):
         self.assertAlmostEqual(pen_end, 2.6)
         self.assertLessEqual(1.14 + 0.32, pen_end)
 
-    def test_banner_embeddings_keep_one_compact_star_and_accessible_description(self) -> None:
+    def test_banner_embeddings_keep_one_v3b_star_and_accessible_description(self) -> None:
+        # Since 2.13.0 the banners embed the default engraved v3b mark: seven letter
+        # strokes plus the K-C join, and its star sits in the v3b pen lift.
         for path in generate_signature_assets.BANNER_FILES:
             root = ET.parse(path).getroot()
             ink_groups = root.findall(
@@ -892,8 +896,11 @@ class SignatureAssetTests(unittest.TestCase):
             )
             self.assertEqual(len(stars), 1, path.name)
             self.assertEqual(len(placements), 1, path.name)
+            star = generate_signature_assets.V3_DEFAULT.star
             self.assertEqual(
-                placements[0].get("transform"), "translate(180 120)", path.name
+                placements[0].get("transform"),
+                f"translate({star.center_x:g} {star.center_y:g})",
+                path.name,
             )
             self.assertIsNone(stars[0].get("transform"), path.name)
             self.assertEqual(stars[0].get("aria-hidden"), "true", path.name)

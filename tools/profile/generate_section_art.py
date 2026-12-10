@@ -12,7 +12,7 @@ The KC star LT signature inside the four banners is not drawn here. The banner
 skeleton carries a placeholder and the signature generator's own
 ``update_banner_source`` inserts the canonical strokes, star and animation, so
 ``generate_signature_assets.py --check`` stays the authority for the mark. The
-footer keeps an empty slot for the same mark.
+footer places the same mark, static, in its signature slot.
 
 Usage::
 
@@ -227,8 +227,8 @@ def banner_desktop(animated: bool) -> str:
         desc=(
             ("Animated" if animated else "Static")
             + " night-blue developer banner with Kevin's illustrated portrait mounted like a"
-            " circuit component, a blue KC star LT handwritten signature, PCB traces with"
-            " solder pads, a waveform divider and frontend, full-stack, accessibility and"
+            " circuit component, the engraved KC star LT signature on a circuit-board underline"
+            " with a small chip, PCB traces with solder pads, a waveform divider and frontend, full-stack, accessibility and"
             " data themes."
         ),
         body=body,
@@ -273,12 +273,12 @@ def banner_mobile(animated: bool) -> str:
             "  " + portrait_component(360, 126, 84, 168, animated),
             "  " + SIGNATURE_GROUP_PLACEHOLDER,
             '  <g text-anchor="middle">'
-            + '<text x="360" y="337" class="t-display" fill="url(#ls-name)">Kevin Cusnir</text>'
-            + f'<text x="360" y="391" class="t-title" fill="{color("cobalt-200")}">Lirioth Teltanion ✦</text>'
-            + f'<text x="360" y="444" class="b-role" fill="{color("lily-50")}">Junior Frontend &amp; Full-Stack Developer</text>'
-            + f'<text x="360" y="485" class="t-body" fill="{color("mist-300")}">Creative technologist · product-minded builder</text>'
-            + f'<text x="360" y="529" class="t-body" fill="{color("cyan-200")}">React · TypeScript · Python · SQL</text>'
-            + f'<text x="360" y="562" class="t-body" fill="{color("cyan-200")}">Accessible multilingual UX · honest data</text>'
+            + '<text x="360" y="349" class="t-display" fill="url(#ls-name)">Kevin Cusnir</text>'
+            + f'<text x="360" y="401" class="t-title" fill="{color("cobalt-200")}">Lirioth Teltanion ✦</text>'
+            + f'<text x="360" y="452" class="b-role" fill="{color("lily-50")}">Junior Frontend &amp; Full-Stack Developer</text>'
+            + f'<text x="360" y="491" class="t-body" fill="{color("mist-300")}">Creative technologist · product-minded builder</text>'
+            + f'<text x="360" y="533" class="t-body" fill="{color("cyan-200")}">React · TypeScript · Python · SQL</text>'
+            + f'<text x="360" y="565" class="t-body" fill="{color("cyan-200")}">Accessible multilingual UX · honest data</text>'
             + "</g>",
             "  " + vs.panel(58, 604, 290, 80, "cyan-400", chamfer=14)
             + vs.text(203, 635, "BASED IN", "caption", color("mist-400"), anchor="middle")
@@ -303,8 +303,8 @@ def banner_mobile(animated: bool) -> str:
         desc=(
             ("Animated" if animated else "Static")
             + " mobile developer banner with Kevin's illustrated portrait mounted like a"
-            " circuit component, a blue KC star LT handwritten signature, PCB traces, a"
-            " waveform and his junior frontend and full-stack role."
+            " circuit component, the engraved KC star LT signature on a circuit-board underline,"
+            " PCB traces, a waveform and his junior frontend and full-stack role."
         ),
         body=body,
         kind="mobile",
@@ -649,7 +649,7 @@ def trust_mobile() -> str:
 # Footer (retained library piece, rebuilt in the Circuit direction)
 # ---------------------------------------------------------------------------
 
-#: Empty slot kept free for the KC star LT signature (x, y, width, height).
+#: Slot of the KC star LT signature in the footer (x, y, width, height).
 FOOTER_SIGNATURE_SLOT = (1030, 352, 300, 100)
 
 
@@ -678,7 +678,11 @@ def footer() -> str:
         vs.text(560, 414, "Keep building. Keep learning. Keep creating.", "body", color("mist-300"), anchor="middle"),
         vs.text(560, 444, "Beersheba, Israel · English · Spanish · Hebrew", "small", color("mist-400"), anchor="middle"),
         vs.waveform(80, 444, 200, 6, bars=28, stroke=color("cobalt-400"), stroke_width=2, css="m-shimmer"),
-        f"<!-- signature slot: x {sx} y {sy} width {sw} height {sh}, kept empty for the KC star LT mark -->",
+        # The default KC star LT mark (v3b) fills its slot: x 44-714 and y 33-256
+        # of the mark's own space map onto the 300 x 100 slot at scale .448.
+        signature.banner_signature(
+            f"translate({fmt(sx - 44 * 0.448)} {fmt(sy - 33 * 0.448)}) scale(.448)", animated=False
+        ),
     ]
     return vs.document(
         width=width,
@@ -687,12 +691,13 @@ def footer() -> str:
         title="Professional contact footer for Kevin Cusnir",
         desc=(
             "Contact footer in the circuit style: an invitation to build something meaningful,"
-            " Kevin's email and GitHub handle, his location and languages, and an empty slot"
-            " reserved for his signature."
+            " Kevin's email and GitHub handle, his location and languages, and his engraved"
+            " KC star LT signature on a circuit-board underline."
         ),
         body="  " + "\n  ".join(parts),
         kind="desktop",
         animated=animated,
+        extra_defs=signature.banner_signature_defs(),
     )
 
 
