@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" role="img" aria-labelledby="title desc">
   <title id="title">KC ✦ LT monochrome handwritten signature logo</title>
-  <desc id="desc">A transparent single-blue KC star LT signature for print and restrained layouts, with clearly separated initials and one unblurred four-point star.</desc>
+  <desc id="desc">A transparent single-blue KC star LT signature for print and restrained layouts, with clearly separated initials, one unblurred four-point star and an outlined crystal lily.</desc>
   <g class="signature-ink" fill="none" stroke="#0a6fc2" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
     <path d="M122 40C112 99 101 161 92 208"/>
     <path d="M110 116C141 94 169 67 199 39"/>
@@ -11,5 +11,6 @@
     <path d="M477 70C530 52 592 52 649 66"/>
     <path d="M66 232C185 214 314 216 430 223C520 229 602 225 666 207"/>
   </g>
+  <g class="signature-lily" aria-hidden="true" fill="none" stroke="#0a6fc2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="3" d="M666 207C677 203 685 191 686 176"/><g class="lily-fill" stroke="none"><g stroke="#0a6fc2" stroke-width="1.1" stroke-opacity="0.7"><path d="M686 176L666.1 152.3"/><path d="M686 176L705.9 152.3"/><path d="M686 176L686 136"/></g></g><path d="M686 176L673.8 169.3L666.1 152.3L681.5 162.8Z"/><path d="M686 176L690.5 162.8L705.9 152.3L698.2 169.3Z"/><path d="M686 176L679 159L686 136L693 159Z"/></g>
   <g class="signature-star-placement" transform="translate(348 148)"><g class="signature-star" aria-hidden="true"><path d="M0 -14L3.36 -3.92L12 0L3.36 3.92L0 14L-3.36 3.92L-12 0L-3.36 -3.92Z" fill="#0a6fc2"/></g></g>
 </svg>
