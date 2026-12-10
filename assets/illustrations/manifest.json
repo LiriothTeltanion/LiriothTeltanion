@@ -1,0 +1,127 @@
+{
+  "schema": "lirioth-illustration-slots/1",
+  "direction": "Circuit",
+  "spec": "docs/profile-maintenance/ILLUSTRATION_SYSTEM.md",
+  "rules": [
+    "A slot stays empty until reviewed art exists; never fill it with a placeholder image.",
+    "Set status to 'review' when a candidate file is added and to 'approved' only after Kevin approves it.",
+    "Record the generating tool, prompt and date in 'source' and write real alt text before referencing the file.",
+    "Images of Kevin may only derive from the approved portrait in assets/brand/."
+  ],
+  "slots": [
+    {
+      "id": "hero-desktop",
+      "status": "empty",
+      "file": null,
+      "project": null,
+      "purpose": "Wide hero art behind or beside the profile banner",
+      "size_px": [
+        1600,
+        520
+      ],
+      "format": "webp or png, under 300 KiB",
+      "brief": "A night circuit board that resolves into a horizon at the right, one bright signal path crossing it. Circuit direction: night-cobalt #071024 board, cyan #38E2FF signal traces routed at 45 and 90 degrees, solder pads, sharp geometry, low scanline horizon, optional waveform. Violet only as a subtle accent. No text, no logos of other brands, no invented metrics or interface numbers.",
+      "alt_text": null,
+      "source": null,
+      "review": {
+        "approved_by_kevin": false,
+        "date": null
+      }
+    },
+    {
+      "id": "hero-mobile",
+      "status": "empty",
+      "file": null,
+      "project": null,
+      "purpose": "Tall hero art for narrow screens",
+      "size_px": [
+        720,
+        960
+      ],
+      "format": "webp or png, under 300 KiB",
+      "brief": "The same board seen vertically, the signal path rising from the bottom toward the portrait area. Circuit direction: night-cobalt #071024 board, cyan #38E2FF signal traces routed at 45 and 90 degrees, solder pads, sharp geometry, low scanline horizon, optional waveform. Violet only as a subtle accent. No text, no logos of other brands, no invented metrics or interface numbers.",
+      "alt_text": null,
+      "source": null,
+      "review": {
+        "approved_by_kevin": false,
+        "date": null
+      }
+    },
+    {
+      "id": "project-nova-music-lab",
+      "status": "empty",
+      "file": null,
+      "project": "Nova Music Lab",
+      "purpose": "Cover art for the Nova Music Lab project card",
+      "size_px": [
+        1200,
+        630
+      ],
+      "format": "webp or png, under 300 KiB",
+      "brief": "A listening-history museum as a circuit: waveforms flowing into an archive of lit nodes. Circuit direction: night-cobalt #071024 board, cyan #38E2FF signal traces routed at 45 and 90 degrees, solder pads, sharp geometry, low scanline horizon, optional waveform. Violet only as a subtle accent. No text, no logos of other brands, no invented metrics or interface numbers.",
+      "alt_text": null,
+      "source": null,
+      "review": {
+        "approved_by_kevin": false,
+        "date": null
+      }
+    },
+    {
+      "id": "project-novafit",
+      "status": "empty",
+      "file": null,
+      "project": "NovaFit",
+      "purpose": "Cover art for the NovaFit project card",
+      "size_px": [
+        1200,
+        630
+      ],
+      "format": "webp or png, under 300 KiB",
+      "brief": "A training plan drawn as a verified signal path through checkpoints, calm and trustworthy. Circuit direction: night-cobalt #071024 board, cyan #38E2FF signal traces routed at 45 and 90 degrees, solder pads, sharp geometry, low scanline horizon, optional waveform. Violet only as a subtle accent. No text, no logos of other brands, no invented metrics or interface numbers.",
+      "alt_text": null,
+      "source": null,
+      "review": {
+        "approved_by_kevin": false,
+        "date": null
+      }
+    },
+    {
+      "id": "project-ivrit-sheli",
+      "status": "empty",
+      "file": null,
+      "project": "Ivrit Sheli",
+      "purpose": "Cover art for the Ivrit Sheli project card",
+      "size_px": [
+        1200,
+        630
+      ],
+      "format": "webp or png, under 300 KiB",
+      "brief": "A language-learning path where right-to-left and left-to-right traces meet at one hub. Circuit direction: night-cobalt #071024 board, cyan #38E2FF signal traces routed at 45 and 90 degrees, solder pads, sharp geometry, low scanline horizon, optional waveform. Violet only as a subtle accent. No text, no logos of other brands, no invented metrics or interface numbers.",
+      "alt_text": null,
+      "source": null,
+      "review": {
+        "approved_by_kevin": false,
+        "date": null
+      }
+    },
+    {
+      "id": "project-fullstack2026",
+      "status": "empty",
+      "file": null,
+      "project": "Fullstack 2026",
+      "purpose": "Cover art for the Fullstack 2026 project card",
+      "size_px": [
+        1200,
+        630
+      ],
+      "format": "webp or png, under 300 KiB",
+      "brief": "Layered boards for frontend, API and database joined by vias, one layer still dashed as planned. Circuit direction: night-cobalt #071024 board, cyan #38E2FF signal traces routed at 45 and 90 degrees, solder pads, sharp geometry, low scanline horizon, optional waveform. Violet only as a subtle accent. No text, no logos of other brands, no invented metrics or interface numbers.",
+      "alt_text": null,
+      "source": null,
+      "review": {
+        "approved_by_kevin": false,
+        "date": null
+      }
+    }
+  ]
+}
