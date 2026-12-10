@@ -1,58 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1040" viewBox="0 0 720 1040" role="img" aria-labelledby="title desc">
-  <title id="title">Kevin Cusnir mobile engineering orbit</title>
-  <desc id="desc">A mobile-readable engineering map connecting React, TypeScript, Python, SQLite, accessibility, internationalization, testing, delivery, data and privacy around product engineering.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050c18"/><stop offset=".55" stop-color="#0c2033"/><stop offset="1" stop-color="#21113f"/></linearGradient>
-    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#34d399"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
-    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <style>
-      .heading{font:800 34px system-ui,"Segoe UI",sans-serif;fill:#e8f5ff}.sub{font:600 22px system-ui,"Segoe UI",sans-serif;fill:#9fb4c7}.label{font:800 27px system-ui,"Segoe UI",sans-serif;fill:#e8f5ff}.detail{font:600 23px system-ui,"Segoe UI",sans-serif;fill:#aac0d0}.connector{fill:none;stroke-width:3;stroke-dasharray:8 11;animation:flow 4.5s linear infinite}.corePulse{animation:breathe 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.card{animation:float 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.card.delay1{animation-delay:.7s}.card.delay2{animation-delay:1.4s}.card.delay3{animation-delay:2.1s}.chip{animation:glint 4.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.chip.delay{animation-delay:1.2s}
-      @keyframes flow{to{stroke-dashoffset:-76}}@keyframes breathe{50%{transform:scale(1.025);filter:drop-shadow(0 0 13px #22d3ee)}}@keyframes float{50%{transform:translateY(-5px)}}@keyframes glint{50%{filter:drop-shadow(0 0 9px #38bdf8)}}
-      @media(prefers-reduced-motion:reduce){.connector,.corePulse,.card,.chip{animation:none!important}}
-    </style>
-  </defs>
-  <rect width="720" height="1040" rx="34" fill="url(#bg)"/>
-  <rect x="1.5" y="1.5" width="717" height="1037" rx="32.5" fill="none" stroke="#9ce8f5" stroke-opacity=".22" stroke-width="3"/>
-  <text x="360" y="54" text-anchor="middle" class="heading">Engineering orbit</text>
-  <text x="360" y="88" text-anchor="middle" class="sub">Products before isolated demos</text>
-
-  <path d="M360 322V372M360 472V497M360 597V622M360 722V747M360 847V890" class="connector" stroke="#22d3ee" opacity=".6"/>
-
-  <g transform="translate(60 118)"><g class="corePulse">
-    <rect width="600" height="204" rx="38" fill="#0b1828" stroke="url(#core)" stroke-width="3"/>
-    <circle cx="300" cy="72" r="43" fill="none" stroke="#22d3ee" stroke-width="7" filter="url(#glow)"/>
-    <path d="M282 72h13l6-18 11 37 9-27 7 13h14" fill="none" stroke="url(#core)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="300" y="139" text-anchor="middle" class="label">PRODUCT ENGINEERING</text>
-    <text x="300" y="174" text-anchor="middle" class="detail">Build · verify · explain · ship</text>
-  </g></g>
-
-  <g transform="translate(60 372)"><g class="card">
-    <rect width="600" height="100" rx="24" fill="#0b1828" stroke="#22d3ee" stroke-width="2"/>
-    <circle cx="52" cy="50" r="26" fill="#123047" stroke="#22d3ee"/><path d="M40 50h24M52 38v24" stroke="#67e8f9" stroke-width="4" stroke-linecap="round"/>
-    <text x="98" y="43" class="label">REACT · TYPESCRIPT</text><text x="98" y="75" class="detail">Accessible, responsive interfaces</text>
-  </g></g>
-  <g transform="translate(60 497)"><g class="card delay1">
-    <rect width="600" height="100" rx="24" fill="#0b1828" stroke="#34d399" stroke-width="2"/>
-    <circle cx="52" cy="50" r="26" fill="#123529" stroke="#34d399"/><path d="M39 42c9-9 19-9 27 0-8 5-17 5-27 0Zm0 16c9-5 18-5 27 0-8 9-18 9-27 0Z" fill="none" stroke="#6ee7b7" stroke-width="3"/>
-    <text x="98" y="43" class="label">PYTHON · SQLITE</text><text x="98" y="75" class="detail">Local tools and honest analytics</text>
-  </g></g>
-  <g transform="translate(60 622)"><g class="card delay2">
-    <rect width="600" height="100" rx="24" fill="#0b1828" stroke="#a78bfa" stroke-width="2"/>
-    <circle cx="52" cy="50" r="26" fill="#251d44" stroke="#a78bfa"/><path d="M40 39h24M40 50h18M40 61h21" stroke="#d8caff" stroke-width="4" stroke-linecap="round"/>
-    <text x="98" y="43" class="label">ACCESSIBILITY · I18N</text><text x="98" y="75" class="detail">English · Spanish · Hebrew · RTL</text>
-  </g></g>
-  <g transform="translate(60 747)"><g class="card delay3">
-    <rect width="600" height="100" rx="24" fill="#0b1828" stroke="#fbbf24" stroke-width="2"/>
-    <circle cx="52" cy="50" r="26" fill="#362c15" stroke="#fbbf24"/><path d="m39 51 9 9 18-22" fill="none" stroke="#fde68a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="98" y="43" class="label">TESTS · CI · DELIVERY</text><text x="98" y="75" class="detail">Reproducible engineering evidence</text>
-  </g></g>
-
-  <g transform="translate(60 890)"><g class="chip">
-    <rect width="285" height="96" rx="24" fill="#0b1828" stroke="#38bdf8" stroke-width="2"/>
-    <text x="142.5" y="40" text-anchor="middle" class="label">DATA</text><text x="142.5" y="72" text-anchor="middle" class="detail">Integrity first</text>
-  </g></g>
-  <g transform="translate(375 890)"><g class="chip delay">
-    <rect width="285" height="96" rx="24" fill="#0b1828" stroke="#fb7185" stroke-width="2"/>
-    <text x="142.5" y="40" text-anchor="middle" class="label">PRIVACY</text><text x="142.5" y="72" text-anchor="middle" class="detail">Local-first care</text>
-  </g></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1040" viewBox="0 0 720 1040" role="img" aria-labelledby="orbit-mobile-title orbit-mobile-desc">
+  <title id="orbit-mobile-title">Kevin Cusnir mobile engineering orbit</title>
+  <desc id="orbit-mobile-desc">A mobile-readable engineering map whose circuit buses connect React, TypeScript, Python, SQLite, accessibility, internationalization, testing, delivery, data and privacy to a product engineering core.</desc>
+  <defs><linearGradient id="ls-night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071024"/><stop offset=".6" stop-color="#0a1734"/><stop offset="1" stop-color="#0c1d4a"/></linearGradient><radialGradient id="ls-cobalt" cx="1" cy="1" r=".85"><stop stop-color="#2a4fd6" stop-opacity=".2"/><stop offset="1" stop-color="#071024" stop-opacity="0"/></radialGradient><linearGradient id="ls-signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38e2ff"/><stop offset="1" stop-color="#5b7cff"/></linearGradient><pattern id="ls-scan" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 .5H6" stroke="#f2f7ff" stroke-opacity=".03"/></pattern><clipPath id="ls-canvas-clip"><rect width="720" height="1040" rx="16"/></clipPath><style>.t-display{font:800 58px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif}.t-title{font:800 35px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif}.t-lead{font:700 32px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif}.t-eyebrow{font:800 18px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif;letter-spacing:3px}.t-heading{font:800 25px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif;letter-spacing:1px}.t-body{font:500 23px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif}.t-small{font:500 21px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif}.t-caption{font:800 17px 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans Hebrew', sans-serif;letter-spacing:1.5px}.t-mono{font:500 22px 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace}.m-twinkle{animation:ls-twinkle 6s cubic-bezier(.45,0,.55,1) infinite}.m-breathe{animation:ls-breathe 8s cubic-bezier(.45,0,.55,1) infinite}.m-flow{animation:ls-flow 16s linear infinite}.m-orbit{animation:ls-orbit 24s linear infinite}.m-shimmer{animation:ls-shimmer 10s cubic-bezier(.45,0,.55,1) infinite}@keyframes ls-twinkle{0%,100%{opacity:.35}50%{opacity:.95}}@keyframes ls-breathe{0%,100%{opacity:.55}50%{opacity:1}}@keyframes ls-flow{to{stroke-dashoffset:-200}}@keyframes ls-orbit{to{stroke-dashoffset:-100}}@keyframes ls-shimmer{0%,100%{opacity:.7}50%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none !important}}</style></defs>
+  <rect width="720" height="1040" rx="20" fill="url(#ls-night)"/><rect width="720" height="1040" rx="20" fill="url(#ls-cobalt)"/><rect width="720" height="1040" rx="20" fill="url(#ls-scan)"/><rect x="1" y="1" width="718" height="1038" rx="19" fill="none" stroke="#5b7cff" stroke-opacity=".7" stroke-width="2"/>
+  <text x="360" y="58" class="t-title" fill="#f2f7ff" text-anchor="middle">Engineering orbit</text>
+  <text x="360" y="92" class="t-body" fill="#b8c5e0" text-anchor="middle">Products before isolated demos</text>
+  <path d="M71 218L36 218L36 938L60 938" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/><path d="M71 218L36 218L36 938L60 938" fill="none" pathLength="100" stroke="#38e2ff" stroke-width="2.6" stroke-dasharray="6 94" stroke-linecap="square" class="m-orbit" style="animation-delay:-0s"/>
+  <path d="M649 218L684 218L684 938L660 938" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/><path d="M649 218L684 218L684 938L660 938" fill="none" pathLength="100" stroke="#38e2ff" stroke-width="2.6" stroke-dasharray="6 94" stroke-linecap="square" class="m-orbit" style="animation-delay:-8s"/>
+  <path d="M36 422L60 422" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/>
+  <circle cx="36" cy="422" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="36" cy="422" r="2.02" fill="#38e2ff"/>
+  <path d="M684 422L660 422" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/>
+  <circle cx="684" cy="422" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="684" cy="422" r="2.02" fill="#38e2ff"/>
+  <path d="M36 547L60 547" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/>
+  <circle cx="36" cy="547" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="36" cy="547" r="2.02" fill="#38e2ff"/>
+  <path d="M684 547L660 547" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/>
+  <circle cx="684" cy="547" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="684" cy="547" r="2.02" fill="#38e2ff"/>
+  <path d="M36 672L60 672" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/>
+  <circle cx="36" cy="672" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="36" cy="672" r="2.02" fill="#38e2ff"/>
+  <path d="M684 672L660 672" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/>
+  <circle cx="684" cy="672" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="684" cy="672" r="2.02" fill="#38e2ff"/>
+  <path d="M36 797L60 797" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/>
+  <circle cx="36" cy="797" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="36" cy="797" r="2.02" fill="#38e2ff"/>
+  <path d="M684 797L660 797" fill="none" stroke="#5b7cff" stroke-opacity="0.85" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"/>
+  <circle cx="684" cy="797" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="684" cy="797" r="2.02" fill="#38e2ff"/>
+  <circle cx="36" cy="938" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="36" cy="938" r="2.02" fill="#38e2ff"/>
+  <circle cx="684" cy="938" r="4.5" fill="#071024" stroke="#38e2ff" stroke-width="1.71"/><circle cx="684" cy="938" r="2.02" fill="#38e2ff"/>
+  <path d="M192 121V130M192 306V315M71 165.2H80M640 165.2H649M304 121V130M304 306V315M71 200.4H80M640 200.4H649M416 121V130M416 306V315M71 235.6H80M640 235.6H649M528 121V130M528 306V315M71 270.8H80M640 270.8H649" stroke="#b3c3ff" stroke-width="2.4" stroke-linecap="square"/><rect x="80" y="130" width="560" height="176" rx="4" fill="#13264f" stroke="#38e2ff" stroke-width="2.5"/><circle cx="92" cy="142" r="3.5" fill="#38e2ff"/>
+  <path d="M220 195V197M227.18 193.94V198.06M234.36 193.34V198.66M241.54 191.2V200.8M248.72 189.22V202.78M255.9 193.04V198.96M263.08 188.53V203.47M270.26 190.11V201.89M277.44 189.11V202.89M284.62 186.13V205.87M291.79 189.23V202.77M298.97 185.52V206.48M306.15 186.64V205.36M313.33 187.85V204.15M320.51 186.73V205.27M327.69 184.87V207.13M334.87 185.97V206.03M342.05 183.92V208.08M349.23 185.52V206.48M356.41 189.26V202.74M363.59 183.42V208.58M370.77 189.01V202.99M377.95 183.9V208.1M385.13 182.72V209.28M392.31 191.12V200.88M399.49 185.43V206.57M406.67 191.54V200.46M413.85 186.95V205.05M421.03 181.85V210.15M428.21 191.17V200.83M435.38 189.15V202.85M442.56 191.57V200.43M449.74 191.31V200.69M456.92 184.93V207.07M464.1 190.97V201.03M471.28 192.52V199.48M478.46 193.8V198.2M485.64 194.3V197.7M492.82 192.48V199.52M500 195V197" fill="none" stroke="#38e2ff" stroke-width="3.4" stroke-linecap="round" class="m-shimmer"/>
+  <text x="360" y="258" class="t-heading" fill="#f2f7ff" text-anchor="middle">PRODUCT ENGINEERING</text>
+  <text x="360" y="290" class="t-body" fill="#b8c5e0" text-anchor="middle">Build · verify · explain · ship</text>
+  <path class="card" d="M60 372H642L660 390V472H78L60 454Z" fill="#0d1c40" stroke="#38e2ff" stroke-width="2.5" stroke-linejoin="miter"/>
+  <rect x="84" y="394" width="56" height="56" rx="4" fill="#13264f" stroke="#38e2ff" stroke-width="2"/><path transform="translate(97 407) scale(1.25)" d="M8 7 3 12l5 5M16 7l5 5-5 5M14 5l-4 14" fill="none" stroke="#38e2ff" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <text x="158" y="415" class="t-heading" fill="#f2f7ff">REACT · TYPESCRIPT</text>
+  <text x="158" y="448" class="t-small" fill="#b8c5e0">Accessible, responsive interfaces</text>
+  <path class="card" d="M60 497H642L660 515V597H78L60 579Z" fill="#0d1c40" stroke="#5b7cff" stroke-width="2.5" stroke-linejoin="miter"/>
+  <rect x="84" y="519" width="56" height="56" rx="4" fill="#13264f" stroke="#5b7cff" stroke-width="2"/><path transform="translate(97 532) scale(1.25)" d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3ZM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="#5b7cff" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <text x="158" y="540" class="t-heading" fill="#f2f7ff">PYTHON · SQLITE</text>
+  <text x="158" y="573" class="t-small" fill="#b8c5e0">Local tools and honest analytics</text>
+  <path class="card" d="M60 622H642L660 640V722H78L60 704Z" fill="#0d1c40" stroke="#b3c3ff" stroke-width="2.5" stroke-linejoin="miter"/>
+  <rect x="84" y="644" width="56" height="56" rx="4" fill="#13264f" stroke="#b3c3ff" stroke-width="2"/><path transform="translate(97 657) scale(1.25)" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18ZM3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="#b3c3ff" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <text x="158" y="665" class="t-heading" fill="#f2f7ff">ACCESSIBILITY · I18N</text>
+  <text x="158" y="698" class="t-small" fill="#b8c5e0">English · Spanish · Hebrew · RTL</text>
+  <path class="card" d="M60 747H642L660 765V847H78L60 829Z" fill="#0d1c40" stroke="#a8f2ff" stroke-width="2.5" stroke-linejoin="miter"/>
+  <rect x="84" y="769" width="56" height="56" rx="4" fill="#13264f" stroke="#a8f2ff" stroke-width="2"/><path transform="translate(97 782) scale(1.25)" d="M4 4h16v16H4ZM7.5 12.5l3 3 6-7" fill="none" stroke="#a8f2ff" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <text x="158" y="790" class="t-heading" fill="#f2f7ff">TESTS · CI · DELIVERY</text>
+  <text x="158" y="823" class="t-small" fill="#b8c5e0">Reproducible engineering evidence</text>
+  <path class="card" d="M60 890H327L345 908V986H78L60 968Z" fill="#0d1c40" stroke="#38e2ff" stroke-width="2.5" stroke-linejoin="miter"/>
+  <path transform="translate(86 914) scale(1.25)" d="M3 20h18M6 17v-6M10 17V6M14 17v-8M18 17v-5" fill="none" stroke="#38e2ff" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <text x="134" y="928" class="t-heading" fill="#f2f7ff">DATA</text>
+  <text x="134" y="962" class="t-small" fill="#b8c5e0">Integrity first</text>
+  <path class="card" d="M375 890H642L660 908V986H393L375 968Z" fill="#0d1c40" stroke="#ffb4cb" stroke-width="2.5" stroke-linejoin="miter"/>
+  <path transform="translate(401 914) scale(1.25)" d="M6 11h12v9H6ZM8.5 11V8a3.5 3.5 0 0 1 7 0v3M12 14.5v2" fill="none" stroke="#ffb4cb" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <text x="449" y="928" class="t-heading" fill="#f2f7ff">PRIVACY</text>
+  <text x="449" y="962" class="t-small" fill="#b8c5e0">Local-first care</text>
 </svg>
