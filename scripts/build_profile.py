@@ -1247,7 +1247,44 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             "</div>",
         ]
     )
+    if mode == "compact" and "recruiter_frontpage" in data:
+        return _render_recruiter_frontpage(data, lines)
     return "\n".join(lines).rstrip() + "\n"
+
+
+def _render_recruiter_frontpage(data: Mapping[str, Any], evidence_lines: list[str]) -> str:
+    """Keep the short recruiter view visible and preserve generated evidence."""
+    declaration = "Built with AI-assisted tooling; I reviewed, tested and can explain every change."
+    frontpage = _require_text(data["recruiter_frontpage"], "profile.recruiter_frontpage")
+    if not frontpage.rstrip().endswith(declaration):
+        raise ValueError("Recruiter frontpage must end with the AI-assisted tooling declaration.")
+    frontpage = frontpage.rstrip().removesuffix(declaration).rstrip()
+    start = evidence_lines.index("## 🚀 Featured projects")
+    contact = evidence_lines.index("## 🤝 Contact")
+    projects = data["projects"]
+    ivrit = next(project for project in projects if project["name"] == "Ivrit Sheli")
+    ivrit_url = ivrit.get("demo") or ivrit["source"]
+    ivrit_label = "א Ivrit Sheli live" if ivrit.get("demo") else "א Ivrit Sheli"
+    # The generated proof table carries live release facts (for example the synced NovaFit
+    # version), so it stays inside the evidence block instead of being dropped.
+    proof_table: list[str] = []
+    proof_start = next(
+        (index for index, line in enumerate(evidence_lines[:start]) if line.startswith("| What I can prove publicly")),
+        None,
+    )
+    if proof_start is not None:
+        proof_end = proof_start
+        while proof_end < start and evidence_lines[proof_end].startswith("|"):
+            proof_end += 1
+        proof_table = [*evidence_lines[proof_start:proof_end], ""]
+    parts = [
+        evidence_lines[0], "", '<a id="top"></a>', "", frontpage, "",
+        "[Read in English](./README.md) · [Leer en español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md) · [Expanded profile](./README_EXPANDED.md)",
+        "", "<details>", "<summary><strong>Project release evidence and engineering detail</strong></summary>", "",
+        f"[🎧 Nova Music Lab live]({projects[0]['demo']}) · [{ivrit_label}]({ivrit_url})",
+        "", *proof_table, *evidence_lines[start:contact], "</details>", "", *evidence_lines[contact:], "", declaration,
+    ]
+    return "\n".join(parts).rstrip() + "\n"
 
 
 def write_profile(data_path: Path, output_path: Path, mode: str) -> Path:
