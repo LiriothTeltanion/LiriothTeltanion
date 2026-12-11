@@ -296,6 +296,7 @@ def validate_localized_profiles(
     )
 
     stable_urls = {
+        _text(links.get("portfolio"), "profile.links.portfolio"),
         _text(links.get("github"), "profile.links.github"),
         _text(links.get("linkedin"), "profile.links.linkedin"),
         _text(links.get("email"), "profile.links.email"),

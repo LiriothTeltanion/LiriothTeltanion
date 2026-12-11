@@ -4,6 +4,8 @@
 
 [English](./README.md) · [Español](./PROFILE_ES.md) · **עברית**
 
+[🌐 תיק העבודות של Kevin Cusnir](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
+
 ## מפתח Frontend ו־Full-Stack ג׳וניור · טכנולוג יצירתי
 
 נולדתי ב**סן קריסטובל, ונצואלה**, וכיום אני מתגורר ב**באר שבע, ישראל**. אני מפתח עם ניסיון מעשי ב־React, TypeScript, JavaScript, Python, FastAPI, SQL, PostgreSQL, SQLite, המחשת נתונים, בדיקות אוטומטיות, נגישות וממשקים רב־לשוניים.

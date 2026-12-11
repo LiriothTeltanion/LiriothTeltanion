@@ -44,7 +44,7 @@ IDENTITY_FIELDS = (
     "name",
     "positioning",
 )
-LINK_FIELDS = ("cv_en", "cv_es", "cv_he", "email", "github", "linkedin")
+LINK_FIELDS = ("cv_en", "cv_es", "cv_he", "email", "github", "linkedin", "portfolio")
 PROJECT_FIELDS = (
     "demo",
     "evidence",
@@ -1036,7 +1036,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         "",
         f"**{identity['positioning']}**",
         "",
-        f"[💼 LinkedIn]({links['linkedin']}) · [📄 CV EN]({links['cv_en']}) · [CV ES]({links['cv_es']}) · [CV HE]({links['cv_he']}) · [✉️ Email]({links['email']}) · [🎧 Nova Music Lab live]({projects[0]['demo']}) · [{ivrit_header_label}]({ivrit_header_url})",
+        f"[🌐 Portfolio]({links['portfolio']}) · [💼 LinkedIn]({links['linkedin']}) · [📄 CV EN]({links['cv_en']}) · [CV ES]({links['cv_es']}) · [CV HE]({links['cv_he']}) · [✉️ Email]({links['email']}) · [🎧 Nova Music Lab live]({projects[0]['demo']}) · [{ivrit_header_label}]({ivrit_header_url})",
         "",
         f"**Open to:** Junior Frontend & Full-Stack roles · **Born in:** {identity['birthplace']} · **Based in:** {identity['location']} · **Languages:** ES · EN · HE",
         "",
@@ -1224,6 +1224,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             "",
             "## 🤝 Contact",
             "",
+            f"- 🌐 [Portfolio — {identity['name']}]({links['portfolio']})",
             f"- 💼 [LinkedIn — {identity['name']}]({links['linkedin']})",
             f"- 📄 [English CV]({links['cv_en']}) · [Currículum en español]({links['cv_es']}) · [קורות חיים בעברית]({links['cv_he']})",
             f"- 🐙 [GitHub — {identity['alias']}]({links['github']})",
