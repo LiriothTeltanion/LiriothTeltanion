@@ -4,6 +4,8 @@
 
 [English](./README.md) · **Español** · [עברית](./PROFILE_HE.md)
 
+[🌐 Portfolio de Kevin Cusnir](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
+
 ## Desarrollador Frontend y Full-Stack Junior · Tecnólogo Creativo
 
 Nací en **San Cristóbal, Venezuela**, y actualmente vivo en **Beersheba, Israel**. Soy desarrollador con evidencia práctica en React, TypeScript, JavaScript, Python, FastAPI, SQL, PostgreSQL, SQLite, visualización de datos, pruebas automatizadas, accesibilidad y experiencias multilingües.
