@@ -18,6 +18,16 @@ patch for a narrow correction.
   and dark theme in `PROFILE_ES.md`, and the Hebrew right-to-left portfolio in
   `PROFILE_HE.md`. The five images live in `assets/live-websites/2026-12-16/`
   and are 960 px wide JPEGs.
+- **Online portfolio banner.** The live websites section opens with a wide
+  banner that links to the online portfolio. It animates gently and falls
+  back to a still version when the visitor prefers reduced motion.
+- **Work gallery.** A new gallery under the live websites shows eight more
+  works: Nova Music Lab, Ivrit Sheli, NovaFit, Jetstream89, two Fullstack2026
+  bootcamp apps (Herolo Weather and Collaborative stories), the Crystal Signal
+  3D sculpture from the online portfolio and the Estudio Nova 3D office in
+  visit mode. Each image links to its live site where one exists. Estudio
+  Nova runs only on my PC, so its image has no link. The images live in
+  `assets/gallery/2026-12-17/`.
 
 ### Changed
 
@@ -25,7 +35,9 @@ patch for a narrow correction.
   program finder for its online bootcamps and its one URL per language. The
   Spanish and Hebrew profiles also say that the finder covers four bootcamps and
   that each language URL carries hreflang links.
-- The English README stays within the 1,900-word recruiter budget (1,899 words).
+- The English README stays within the 1,900-word recruiter budget (1,897 words).
+  In the English READMEs the gallery replaces the one-line capture date under
+  the screenshots, and the capture dates live in each image's alt text.
 
 ### Not changed
 

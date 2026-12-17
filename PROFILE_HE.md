@@ -16,6 +16,11 @@
 
 ארבעה אתרים שבניתי ופרסמתי:
 
+<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
+  <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="תיק העבודות שלי באינטרנט, שנבנה עם OpenAI Codex: אפליקציות, סרטון של 27 שניות וקורות חיים בספרדית, באנגלית ובעברית" />
+</picture></a>
+
 | אתר | מה זה | מה עשיתי |
 |---|---|---|
 | [תיק העבודות שלי באינטרנט](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/) | דף נחיתה תלת־לשוני (ספרדית/אנגלית/עברית) עם האפליקציות שלי, סרטון קצר וקורות החיים שלי | קונספט ותוכן, נבנה עם OpenAI Codex, עברית מימין לשמאל, ערכות נושא כהה/בהירה והורדת קורות חיים |
@@ -28,6 +33,23 @@
 | [<img src="./assets/live-websites/2026-12-16/portfolio-he-light.jpg" alt="תיק העבודות שלי באינטרנט בעברית, מימין לשמאל: השם, סיפור קצר, כפתורי הפרויקטים והורדת קורות החיים ותצוגה מקדימה של Ivrit Sheli" />](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/) | [<img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" alt="תיק העבודות של כריסטופר רודריגס באנגלית: הכותרת הראשית, כפתור לבחירת תוכנית וכרטיס המקומות שבהם הוא מלמד היום" />](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) |
 
 הצילומים נלקחו מהאתרים החיים ב־2026-12-16.
+
+### 🖼️ גלריה
+
+<p align="center">
+  <a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-17/nova-music-lab.jpg" width="32%" alt="דף הבית של Nova Music Lab: היסטוריה מוזיקלית אישית שהפכה למוזיאון, עם השמעות, אמנים ושיר נבחר" /></a>
+  <a href="https://ivrit-sheli.onrender.com"><img src="./assets/gallery/2026-12-17/ivrit-sheli.jpg" width="32%" alt="דף הבית של Ivrit Sheli, עם כניסה באמצעות Google וכרטיס תרגול בעברית" /></a>
+  <a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-17/novafit.jpg" width="32%" alt="דף הנחיתה של NovaFit, עם תצוגה מקדימה של לוח בקרה מקומי לרווחה אישית" /></a>
+  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-17/jetstream89.jpg" width="32%" alt="דף הבית של רדיו הרוק Jetstream89, עם כפתורים לפלייליסטים ולמסלולים" /></a>
+  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-17/herolo-weather.jpg" width="32%" alt="Herolo Weather, אפליקציה מהבוטקמפ ב־Fullstack2026: תחזית לחמישה ימים בתל אביב עם כפתור מועדפים" /></a>
+  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-17/storytelling.jpg" width="32%" alt="סיפורים משותפים, אפליקציה מהבוטקמפ ב־Fullstack2026: דף כניסה עם מעבר בין ערכת נושא בהירה לכהה" /></a>
+</p>
+<p align="center">
+  <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, פסל דיגיטלי בתלת־ממד של Lirioth Teltanion בתוך תיק העבודות שלי: שושן מזכוכית מעל הים בלילה" /></a>
+  <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, המשרד הווירטואלי בתלת־ממד של סוכני ה־AI שלי, שפועל מקומית במחשב שלי, במצב ביקור עם שולחנות, צמחים ומרפסת" />
+</p>
+
+הצילומים מ־2026-12-15, וצילום Crystal Signal מ־2026-12-17.
 
 דוגמת Full-Stack: ‏[Ivrit Sheli](https://ivrit-sheli.onrender.com) ‏(React + FastAPI + PostgreSQL). ייתכן שיידרש לשרת ההדגמה החינמי כדקה כדי לעלות.
 
