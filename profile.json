@@ -1,16 +1,16 @@
 {
-  "profile_version": "2.13.0",
+  "profile_version": "2.14.0",
   "release": {
-    "title": "Profile 2.13.0 — Cyborg Edition",
-    "tag": "v2.13.0",
+    "title": "Profile 2.14.0 — Live Showcase Edition",
+    "tag": "v2.14.0",
     "status": "release-candidate",
-    "prepared_on": "2026-12-10",
-    "baseline": "Profile 2.12.0 — Live Websites Edition",
-    "summary": "A visual upgrade. The engraved KC ✦ LT signature becomes the default mark, now standing on a circuit-board underline, and the banners, section art and footer move to one Circuit illustration system generated from shared tokens.",
+    "prepared_on": "2026-12-17",
+    "baseline": "Profile 2.13.0 — Cyborg Edition",
+    "summary": "A content refresh. The live websites section adds Kevin's online portfolio and shows fresh screenshots of it and of the Christopher Rodríguez portfolio, and the Christopher entry describes its 1.4.0 release.",
     "focus": [
-      "The engraved v3b signature is the README default, with dark and light inks chosen through prefers-color-scheme and a still image for reduced motion",
-      "The L and T of the mark are separate letters again, so it reads KC ✦ LT instead of a joined J shape",
-      "Banners, engineering orbit, learning roadmap, NovaFit trust art and the footer are generated from one Circuit token set, and the about-me portrait shrinks from 429 KB to 31 KB"
+      "The online portfolio joins the live websites table, which now lists four sites",
+      "New screenshots of the online portfolio and the Christopher Rodríguez portfolio, captured from the live sites on 2026-12-16, in the English, Spanish and Hebrew profiles",
+      "The Christopher Rodríguez entry names its program finder and its one URL per language"
     ],
     "public_data_boundary": "Only public repository facts, deterministic or synthetic demonstration visuals and reviewed sanitized live captures are included; no private learning history, wellness history, runtime database record, secret, provider credential or personal export is published."
   },
@@ -227,15 +227,16 @@
       "icon": "👨‍🏫",
       "status": "Client/collaboration case study",
       "problem": "A real educator needed a maintainable bilingual professional presence.",
-      "solution": "An accessible React and TypeScript portfolio with structured content, verification states, persistent themes and GitHub Pages delivery.",
+      "solution": "An accessible React and TypeScript portfolio with structured EN/ES content, a program finder, persistent themes and GitHub Pages delivery.",
       "stack": "React · TypeScript · Vite · Tailwind CSS · Framer Motion",
-      "evidence": "EN/ES content architecture, keyboard UX, reduced motion, SEO and automated deployment",
+      "evidence": "EN/ES content architecture, one URL per language, keyboard UX, reduced motion, SEO and automated deployment",
       "source": "https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline",
       "demo": "https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/",
       "role_signal": "Client communication · accessible frontend · maintainable content architecture",
       "highlights": [
         "Content separated from presentation",
-        "Bilingual EN/ES experience and persistent preferences",
+        "Bilingual EN/ES experience with its own URL per language and persistent preferences",
+        "Goal-based program finder for four online bootcamps",
         "Verification states for professional claims"
       ]
     },

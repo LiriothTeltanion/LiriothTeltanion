@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.13.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.2.0 -->
+<!-- canonical-project-facts: profile=2.14.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.2.0 -->
 
 [English](./README.md) · **Español** · [עברית](./PROFILE_HE.md)
 
@@ -14,13 +14,20 @@ Nací en **San Cristóbal, Venezuela**, y actualmente vivo en **Beersheba, Israe
 
 ## Sitios web en vivo
 
-Tres sitios que puedes abrir ahora mismo, construidos y publicados por mí:
+Cuatro sitios que puedes abrir ahora mismo, construidos y publicados por mí:
 
 | Sitio | Qué es | Qué hice |
 |---|---|---|
-| [Portafolio de Christopher Rodríguez](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) | Sitio bilingüe EN/ES para un profesor de inglés | Diseño, desarrollo con React + TypeScript + Tailwind, temas claro/oscuro, accesibilidad y publicación en GitHub Pages |
+| [Mi portafolio en línea](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) | Página trilingüe ES/EN/HE con mis aplicaciones, un video corto y mis CV | Concepto y contenido, construido con OpenAI Codex, hebreo de derecha a izquierda, temas claro/oscuro y descarga de CV |
+| [Portafolio de Christopher Rodríguez](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) | Sitio bilingüe EN/ES para un profesor de inglés, con un buscador de programas para cuatro bootcamps en línea | Diseño, desarrollo con React + TypeScript + Tailwind, una URL por idioma, temas claro/oscuro, accesibilidad y publicación en GitHub Pages |
 | [Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/) | Museo interactivo de historia musical que funciona entero en el navegador | Diseño de producto, app en React + TypeScript, visualizaciones de datos, EN/ES/HE con diseño de derecha a izquierda y pruebas automatizadas |
 | [Jetstream89](https://liriothteltanion.github.io/Jetstream89/) | Radio de rock retrofuturista y sitio para descubrir música | Concepto, desarrollo en HTML/CSS/JavaScript, interfaz bilingüe y publicación estática |
+
+| Mi portafolio en línea | Portafolio de Christopher Rodríguez 1.4.0 |
+|---|---|
+| [<img src="./assets/live-websites/2026-12-16/portfolio-es-dark.jpg" alt="Mi portafolio en línea en español y tema oscuro: nombre, historia breve, botones Ver proyectos y Descargar CV, y una vista previa de Ivrit Sheli" />](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) | [<img src="./assets/live-websites/2026-12-16/christopher-es-dark.jpg" alt="Portafolio de Christopher Rodríguez en español y tema oscuro: titular principal, botón para encontrar programa y tarjeta de dónde enseña hoy" />](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/?lang=es) |
+
+Capturas tomadas de los sitios publicados el 2026-12-16.
 
 Ejemplo full-stack: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + FastAPI + PostgreSQL). El servidor gratuito de la demo puede tardar hasta un minuto en despertar.
 
@@ -53,7 +60,7 @@ NovaFit 4.2 es una aplicación local de escritorio y terminal con Python, Tkinte
 
 ### 👨‍🏫 Portafolio de Christopher Rodríguez
 
-Caso de colaboración real: portafolio bilingüe React/TypeScript para un educador, con contenido estructurado, accesibilidad por teclado, reduced motion, temas persistentes, estados de verificación y despliegue público mediante GitHub Actions y GitHub Pages.
+Caso de colaboración real: portafolio bilingüe React/TypeScript para un educador, ahora en su versión 1.4.0, con contenido estructurado, una URL propia por idioma con enlaces hreflang, un buscador de programas para cuatro bootcamps en línea, accesibilidad por teclado, reduced motion, temas persistentes, estados de verificación y despliegue público mediante GitHub Actions y GitHub Pages.
 
 - [Demo pública](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)
 - [Código fuente](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline)

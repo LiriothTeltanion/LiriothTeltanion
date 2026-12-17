@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.13.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.2.0 -->
+<!-- canonical-project-facts: profile=2.14.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.2.0 -->
 
 [English](./README.md) · [Español](./PROFILE_ES.md) · **עברית**
 
@@ -14,13 +14,20 @@
 
 ## אתרים שאפשר לפתוח עכשיו
 
-שלושה אתרים שבניתי ופרסמתי:
+ארבעה אתרים שבניתי ופרסמתי:
 
 | אתר | מה זה | מה עשיתי |
 |---|---|---|
-| [תיק העבודות של כריסטופר רודריגס](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) | אתר דו־לשוני (אנגלית/ספרדית) למורה לאנגלית | עיצוב, פיתוח ב־React + TypeScript + Tailwind, ערכות נושא בהירה/כהה, נגישות ופרסום ב־GitHub Pages |
+| [תיק העבודות שלי באינטרנט](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/) | דף נחיתה תלת־לשוני (ספרדית/אנגלית/עברית) עם האפליקציות שלי, סרטון קצר וקורות החיים שלי | קונספט ותוכן, נבנה עם OpenAI Codex, עברית מימין לשמאל, ערכות נושא כהה/בהירה והורדת קורות חיים |
+| [תיק העבודות של כריסטופר רודריגס](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) | אתר דו־לשוני (אנגלית/ספרדית) למורה לאנגלית, עם כלי לבחירת תוכנית מתוך ארבעה קורסים אינטנסיביים מקוונים | עיצוב, פיתוח ב־React + TypeScript + Tailwind, כתובת URL נפרדת לכל שפה, ערכות נושא בהירה/כהה, נגישות ופרסום ב־GitHub Pages |
 | [Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/) | מוזיאון אינטראקטיבי להיסטוריה מוזיקלית שפועל כולו בדפדפן | עיצוב מוצר, אפליקציית React + TypeScript, המחשת נתונים, אנגלית/ספרדית/עברית עם תצוגה מימין לשמאל ובדיקות אוטומטיות |
 | [Jetstream89](https://liriothteltanion.github.io/Jetstream89/) | רדיו רוק רטרו־עתידני ואתר לגילוי מוזיקה | קונספט, פיתוח ב־HTML/CSS/JavaScript, ממשק דו־לשוני ופרסום סטטי |
+
+| תיק העבודות שלי באינטרנט | תיק העבודות של כריסטופר רודריגס 1.4.0 |
+|---|---|
+| [<img src="./assets/live-websites/2026-12-16/portfolio-he-light.jpg" alt="תיק העבודות שלי באינטרנט בעברית, מימין לשמאל: השם, סיפור קצר, כפתורי הפרויקטים והורדת קורות החיים ותצוגה מקדימה של Ivrit Sheli" />](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/) | [<img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" alt="תיק העבודות של כריסטופר רודריגס באנגלית: הכותרת הראשית, כפתור לבחירת תוכנית וכרטיס המקומות שבהם הוא מלמד היום" />](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) |
+
+הצילומים נלקחו מהאתרים החיים ב־2026-12-16.
 
 דוגמת Full-Stack: ‏[Ivrit Sheli](https://ivrit-sheli.onrender.com) ‏(React + FastAPI + PostgreSQL). ייתכן שיידרש לשרת ההדגמה החינמי כדקה כדי לעלות.
 
@@ -53,7 +60,7 @@ NovaFit 4.2 היא אפליקציה מקומית לשולחן העבודה ול�
 
 ### 👨‍🏫 Christopher Rodríguez Portfolio
 
-פרויקט שיתוף פעולה אמיתי: פורטפוליו דו־לשוני ב־React ו־TypeScript עבור איש חינוך, עם תוכן מובנה, נגישות מקלדת, תמיכה ב־reduced motion, ערכות נושא, מצבי אימות ופריסה ציבורית דרך GitHub Actions ו־GitHub Pages.
+פרויקט שיתוף פעולה אמיתי: פורטפוליו דו־לשוני ב־React ו־TypeScript עבור איש חינוך, כעת בגרסה 1.4.0, עם תוכן מובנה, כתובת URL נפרדת לכל שפה עם קישורי hreflang, כלי לבחירת תוכנית מתוך ארבעה קורסים אינטנסיביים מקוונים, נגישות מקלדת, תמיכה ב־reduced motion, ערכות נושא, מצבי אימות ופריסה ציבורית דרך GitHub Actions ו־GitHub Pages.
 
 - [דמו ציבורי](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)
 - [קוד מקור](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline)

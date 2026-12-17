@@ -15,6 +15,7 @@ The following families are referenced by both `README.md` and
 | Identity banner | `profile-banner-animated.svg`, `profile-banner-static.svg`, `profile-banner-mobile-animated.svg`, `profile-banner-mobile-static.svg` |
 | Personal signature (default since 2.13.0) | `brand/kc-lt-signature-v3b-animated.svg`, `brand/kc-lt-signature-v3b.svg`, `-on-dark` and `-on-light` variants |
 | Personal signature (v2 handwritten, kept) | `brand/kc-lt-signature-animated.svg`, `brand/kc-lt-signature.svg` |
+| Live websites screenshots (since 2.14.0) | `live-websites/2026-12-16/portfolio-en-light.jpg` and `christopher-en-light.jpg` in both README modes; `portfolio-es-dark.jpg` and `christopher-es-dark.jpg` in `PROFILE_ES.md`; `portfolio-he-light.jpg` and `christopher-en-light.jpg` in `PROFILE_HE.md` |
 | Nova Music Lab live preview | `nova-music-live-preview.jpg`, `nova-music-live-preview-mobile.jpg` |
 | Nova Music Lab 1.6.0 release tour | `nova-music-product-tour.gif`, `nova-music-product-tour-static.jpg` |
 | Ivrit Sheli archived 2.2.0 interface history | `ivrit-sheli-product-tour.gif`, `ivrit-sheli-2-dashboard.png`, `ivrit-sheli-2-mobile.png`, `ivrit-sheli-2-hebrew-rtl.png` |

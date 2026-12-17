@@ -5,6 +5,33 @@ The profile follows Semantic Versioning: major for a structural identity or
 presentation generation, minor for a contained feature or visual upgrade, and
 patch for a narrow correction.
 
+## [2.14.0] — 2026-12-17 · Live Showcase Edition — release candidate
+
+### Added
+
+- **My online portfolio is a live website.** The live websites table now lists
+  four sites. The new first row is the trilingual ES/EN/HE landing page with my
+  applications, a short reel and my CVs, built with OpenAI Codex.
+- **Fresh screenshots.** The live websites section shows the online portfolio
+  and the Christopher Rodríguez portfolio as they looked on 2026-12-16, in each
+  profile's language: English and light theme in both English READMEs, Spanish
+  and dark theme in `PROFILE_ES.md`, and the Hebrew right-to-left portfolio in
+  `PROFILE_HE.md`. The five images live in `assets/live-websites/2026-12-16/`
+  and are 960 px wide JPEGs.
+
+### Changed
+
+- **Christopher Rodríguez portfolio 1.4.0.** Its row and project entry name the
+  program finder for its online bootcamps and its one URL per language. The
+  Spanish and Hebrew profiles also say that the finder covers four bootcamps and
+  that each language URL carries hreflang links.
+- The English README stays within the 1,900-word recruiter budget (1,899 words).
+
+### Not changed
+
+- Nova Music Lab, Ivrit Sheli and NovaFit facts stay as synchronized. Nova Music
+  Lab's deployment evidence is refreshed only by `scripts/sync_nova_music_lab.py`.
+
 ## [2.13.0] — 2026-12-10 · Cyborg Edition — release candidate
 
 ### Changed
