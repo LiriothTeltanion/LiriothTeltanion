@@ -1,4 +1,4 @@
-<!-- profile-version: 2.13.0; release-tag: v2.13.0; release-title: Profile 2.13.0 — Cyborg Edition -->
+<!-- profile-version: 2.14.0; release-tag: v2.14.0; release-title: Profile 2.14.0 — Live Showcase Edition -->
 
 <a id="top"></a>
 <div align="center">
@@ -30,13 +30,21 @@
 
 ## 🌐 Live websites
 
-Three sites you can open right now, each built and deployed by me:
+Four sites you can open right now, each built and deployed by me:
 
 | Website | What it is | What I did |
 |---|---|---|
-| [Christopher Rodríguez — portfolio](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) | Bilingual EN/ES portfolio site for an English teacher | Design, React + TypeScript + Tailwind build, light/dark themes, accessibility and GitHub Pages delivery |
+| [My online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) | Trilingual ES/EN/HE landing page with my apps, reel and CVs | Concept and content, built with OpenAI Codex, Hebrew RTL, dark/light themes |
+| [Christopher Rodríguez — portfolio](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) | Bilingual EN/ES site for an English teacher, with a bootcamp finder | Design, React + TypeScript + Tailwind build, light/dark themes, accessibility and GitHub Pages delivery |
 | [Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/) | Interactive music-history museum that runs fully in the browser | Product design, React + TypeScript app, data visualizations, EN/ES/HE with right-to-left layout, automated tests |
 | [Jetstream89](https://liriothteltanion.github.io/Jetstream89/) | Retro-futuristic rock radio and music-discovery site | Concept, HTML/CSS/JavaScript build, bilingual interface and static deployment |
+
+<p align="center">
+  <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>
+  <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a>
+</p>
+
+Live captures, 2026-12-16.
 
 Full-stack example: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + FastAPI + PostgreSQL). The free demo server may take up to a minute to wake up.
 
@@ -179,8 +187,8 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 ### 👨‍🏫 Christopher Rodríguez Portfolio
 
 **Status:** Client/collaboration case study · **Stack:** React · TypeScript · Vite · Tailwind CSS · Framer Motion<br>
-**Problem → solution:** A real educator needed a maintainable bilingual professional presence. An accessible React and TypeScript portfolio with structured content, verification states, persistent themes and GitHub Pages delivery.<br>
-**Evidence:** EN/ES content architecture, keyboard UX, reduced motion, SEO and automated deployment · **Role signal:** Client communication · accessible frontend · maintainable content architecture<br>
+**Problem → solution:** A real educator needed a maintainable bilingual professional presence. An accessible React and TypeScript portfolio with structured EN/ES content, a program finder, persistent themes and GitHub Pages delivery.<br>
+**Evidence:** EN/ES content architecture, one URL per language, keyboard UX, reduced motion, SEO and automated deployment · **Role signal:** Client communication · accessible frontend · maintainable content architecture<br>
 [Open Christopher Rodríguez Portfolio live demo](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) · [Christopher Rodríguez Portfolio source](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline)
 
 ### 📚 Fullstack2026
