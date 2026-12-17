@@ -32,10 +32,12 @@
 
 Four sites you can open right now, each built and deployed by me:
 
-<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
-  <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="Open my online portfolio: applications, a 27-second reel and CVs in Spanish, English and Hebrew, built with OpenAI Codex" />
-</picture></a>
+<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
+    <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="Open my online portfolio: applications, a 27-second reel and CVs in Spanish, English and Hebrew, built with OpenAI Codex" />
+  </picture>
+</a>
 
 | Website | What it is | What I did |
 |---|---|---|

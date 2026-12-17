@@ -16,10 +16,12 @@
 
 ארבעה אתרים שבניתי ופרסמתי:
 
-<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
-  <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="תיק העבודות שלי באינטרנט, שנבנה עם OpenAI Codex: אפליקציות, סרטון של 27 שניות וקורות חיים בספרדית, באנגלית ובעברית" />
-</picture></a>
+<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
+    <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="תיק העבודות שלי באינטרנט, שנבנה עם OpenAI Codex: אפליקציות, סרטון של 27 שניות וקורות חיים בספרדית, באנגלית ובעברית" />
+  </picture>
+</a>
 
 | אתר | מה זה | מה עשיתי |
 |---|---|---|

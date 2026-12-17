@@ -16,10 +16,12 @@ Nací en **San Cristóbal, Venezuela**, y actualmente vivo en **Beersheba, Israe
 
 Cuatro sitios que puedes abrir ahora mismo, construidos y publicados por mí:
 
-<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
-  <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="Abre mi portafolio en línea: aplicaciones, un video de 27 segundos y mis CV en español, inglés y hebreo, construido con OpenAI Codex" />
-</picture></a>
+<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
+    <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="Abre mi portafolio en línea: aplicaciones, un video de 27 segundos y mis CV en español, inglés y hebreo, construido con OpenAI Codex" />
+  </picture>
+</a>
 
 | Sitio | Qué es | Qué hice |
 |---|---|---|
