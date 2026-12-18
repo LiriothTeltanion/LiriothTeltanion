@@ -16,6 +16,13 @@ Nací en **San Cristóbal, Venezuela**, y actualmente vivo en **Beersheba, Israe
 
 Cuatro sitios que puedes abrir ahora mismo, construidos y publicados por mí:
 
+<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
+    <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="Abre mi portafolio en línea: aplicaciones, un video de 27 segundos y mis CV en español, inglés y hebreo, construido con OpenAI Codex" />
+  </picture>
+</a>
+
 | Sitio | Qué es | Qué hice |
 |---|---|---|
 | [Mi portafolio en línea](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) | Página trilingüe ES/EN/HE con mis aplicaciones, un video corto y mis CV | Concepto y contenido, construido con OpenAI Codex, hebreo de derecha a izquierda, temas claro/oscuro y descarga de CV |
@@ -28,6 +35,23 @@ Cuatro sitios que puedes abrir ahora mismo, construidos y publicados por mí:
 | [<img src="./assets/live-websites/2026-12-16/portfolio-es-dark.jpg" alt="Mi portafolio en línea en español y tema oscuro: nombre, historia breve, botones Ver proyectos y Descargar CV, y una vista previa de Ivrit Sheli" />](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) | [<img src="./assets/live-websites/2026-12-16/christopher-es-dark.jpg" alt="Portafolio de Christopher Rodríguez en español y tema oscuro: titular principal, botón para encontrar programa y tarjeta de dónde enseña hoy" />](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/?lang=es) |
 
 Capturas tomadas de los sitios publicados el 2026-12-16.
+
+### 🖼️ Galería
+
+<p align="center">
+  <a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-17/nova-music-lab.jpg" width="32%" alt="Página principal de Nova Music Lab: una historia musical personal convertida en museo, con reproducciones, artistas y una canción destacada" /></a>
+  <a href="https://ivrit-sheli.onrender.com"><img src="./assets/gallery/2026-12-17/ivrit-sheli.jpg" width="32%" alt="Página principal de Ivrit Sheli: Your Hebrew. Your progress. Your space., con inicio de sesión de Google y una tarjeta de práctica de hebreo" /></a>
+  <a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-17/novafit.jpg" width="32%" alt="Página de NovaFit: Your signals. Your system. Your device., con una vista previa de su panel local de bienestar" /></a>
+  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-17/jetstream89.jpg" width="32%" alt="Portada de la radio de rock Jetstream89: Rock at full altitude, con botones para playlists y rutas" /></a>
+  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-17/herolo-weather.jpg" width="32%" alt="Herolo Weather, una app del bootcamp en Fullstack2026: pronóstico de cinco días para Tel Aviv con botón de favoritos" /></a>
+  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-17/storytelling.jpg" width="32%" alt="Historias colaborativas, una app del bootcamp en Fullstack2026: página de inicio de sesión con cambio de tema claro y oscuro" /></a>
+</p>
+<p align="center">
+  <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, una escultura digital 3D de Lirioth Teltanion dentro de mi portafolio: un lirio de cristal sobre un mar nocturno" /></a>
+  <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, la oficina virtual 3D de mis agentes de IA, que funciona en local en mi PC, en modo visita con escritorios, plantas y un balcón" />
+</p>
+
+Capturas del 2026-12-15 y, la de Crystal Signal, del 2026-12-17.
 
 Ejemplo full-stack: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + FastAPI + PostgreSQL). El servidor gratuito de la demo puede tardar hasta un minuto en despertar.
 
