@@ -334,7 +334,7 @@ Together, these identities make technically sound products easier to understand,
 - 📄 [English CV](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [Currículum en español](https://github.com/LiriothTeltanion/CV/blob/main/CV_ES.md) · [קורות חיים בעברית](https://github.com/LiriothTeltanion/CV/blob/main/CV_HE.md)
 - 🐙 [GitHub — Lirioth Teltanion](https://github.com/LiriothTeltanion)
 - ✉️ [Email Kevin](mailto:kevincusnir@gmail.com)
-- ▶️ [YouTube — Kevin Cusnir](https://www.youtube.com/@KevinCusnir)
+- ▶️ [YouTube channel](https://www.youtube.com/@KevinCusnir)
 
 <p align="right"><a href="#top">⬆️ Back to top</a></p>
 

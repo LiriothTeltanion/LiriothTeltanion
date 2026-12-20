@@ -1257,7 +1257,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             f"- 📄 [English CV]({links['cv_en']}) · [Currículum en español]({links['cv_es']}) · [קורות חיים בעברית]({links['cv_he']})",
             f"- 🐙 [GitHub — {identity['alias']}]({links['github']})",
             f"- ✉️ [Email Kevin]({links['email']})",
-            f"- ▶️ [YouTube — {identity['name']}]({links['youtube']})",
+            f"- ▶️ [YouTube channel]({links['youtube']})",
             "",
             '<p align="right"><a href="#top">⬆️ Back to top</a></p>',
             "",
