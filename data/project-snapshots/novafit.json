@@ -2,7 +2,7 @@
   "schema": "nova-portfolio-project-v1",
   "slug": "novafit",
   "name": "NovaFit",
-  "version": "4.2.0",
+  "version": "4.3.0",
   "status": "active",
   "default_branch": "main",
   "repository": "https://github.com/LiriothTeltanion/NovaFit",
@@ -20,7 +20,7 @@
   "theme_count": 12,
   "quality": {
     "workflow": ".github/workflows/quality.yml",
-    "automated_tests_discovered": 124,
+    "automated_tests_discovered": 133,
     "verification_command": "VERIFY_ALL.bat",
     "release_audit": "python tools/package_audit.py --strict-distribution",
     "pages_audit": "python tools/site_audit.py --site-root _site --base-path /NovaFit/"
@@ -39,7 +39,7 @@
     "desktop_runtime": false
   },
   "release": {
-    "tag": "v4.2.0",
+    "tag": "v4.3.0",
     "downloads": "https://github.com/LiriothTeltanion/NovaFit/releases/latest",
     "windows_one_click": "GitHub Release executable",
     "source_fallback": "run_novafit.bat"
@@ -62,8 +62,8 @@
     "site_publishes_runtime_data": false
   },
   "assets": {
-    "count": 58,
-    "total_bytes": 27945959,
+    "count": 63,
+    "total_bytes": 28197182,
     "hero": "assets/novafit-ultimate-banner-animated.svg",
     "poster": "assets/novafit-ultimate-gui.png",
     "hebrew": "assets/hebrew-rtl-command-center.png",

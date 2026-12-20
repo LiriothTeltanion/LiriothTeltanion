@@ -182,11 +182,11 @@
     {
       "name": "NovaFit",
       "icon": "💙",
-      "status": "Active v4.2.0 local-first desktop product",
+      "status": "Active v4.3.0 local-first desktop product",
       "problem": "Daily wellness data should remain portable, understandable and private.",
       "solution": "A local-first Windows wellness intelligence studio with isolated profiles, English, Spanish and Hebrew RTL, efficient motion, explainable analytics, complete verified backups and one-click self-repair.",
       "stack": "Python · Tkinter · SQLite · Requests · Faker · Matplotlib",
-      "evidence": "124 discovered automated tests, 12 themes, EN/ES/HE RTL UX, verified complete backups, 58 public visual assets, one-click verification and strict release audit",
+      "evidence": "133 discovered automated tests, 12 themes, EN/ES/HE RTL UX, verified complete backups, 63 public visual assets, one-click verification and strict release audit",
       "source": "https://github.com/LiriothTeltanion/NovaFit",
       "demo": "https://liriothteltanion.github.io/NovaFit/",
       "role_signal": "Python application architecture · desktop UX · SQLite migrations · i18n/RTL · analytics · release engineering",
@@ -214,12 +214,12 @@
       "portfolio_sync": {
         "schema": "nova-portfolio-project-v1",
         "source": "https://raw.githubusercontent.com/LiriothTeltanion/NovaFit/main/portfolio/project.json",
-        "version": "4.2.0",
+        "version": "4.3.0",
         "theme_count": 12,
-        "automated_tests_discovered": 124,
+        "automated_tests_discovered": 133,
         "verification_command": "VERIFY_ALL.bat",
         "release_audit": "python tools/package_audit.py --strict-distribution",
-        "asset_count": 58,
+        "asset_count": 63,
         "live_demo": "https://liriothteltanion.github.io/NovaFit/"
       }
     },
