@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.14.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.3.0 -->
+<!-- canonical-project-facts: profile=2.14.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.4.0 -->
 
 [English](./README.md) · **Español** · [עברית](./PROFILE_HE.md)
 
@@ -36,15 +36,20 @@ Cuatro sitios que puedes abrir ahora mismo, construidos y publicados por mí:
 
 Capturas tomadas de los sitios publicados el 2026-12-16.
 
+<details><summary>Portafolio 3D · escenas y recorrido arquitectónico</summary>
+<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Cuatro escenas del portafolio 3D" /></picture></a>
+  <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Cinco vistas de la casa conceptual de Bat Yam" /></picture></a></p>
+</details>
+
 ### 🖼️ Galería
 
 <p align="center">
-  <a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-17/nova-music-lab.jpg" width="32%" alt="Página principal de Nova Music Lab: una historia musical personal convertida en museo, con reproducciones, artistas y una canción destacada" /></a>
-  <a href="https://ivrit-sheli.onrender.com"><img src="./assets/gallery/2026-12-17/ivrit-sheli.jpg" width="32%" alt="Página principal de Ivrit Sheli: Your Hebrew. Your progress. Your space., con inicio de sesión de Google y una tarjeta de práctica de hebreo" /></a>
-  <a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-17/novafit.jpg" width="32%" alt="Página de NovaFit: Your signals. Your system. Your device., con una vista previa de su panel local de bienestar" /></a>
-  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-17/jetstream89.jpg" width="32%" alt="Portada de la radio de rock Jetstream89: Rock at full altitude, con botones para playlists y rutas" /></a>
-  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-17/herolo-weather.jpg" width="32%" alt="Herolo Weather, una app del bootcamp en Fullstack2026: pronóstico de cinco días para Tel Aviv con botón de favoritos" /></a>
-  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-17/storytelling.jpg" width="32%" alt="Historias colaborativas, una app del bootcamp en Fullstack2026: página de inicio de sesión con cambio de tema claro y oscuro" /></a>
+  <a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="32%" alt="Atlas de artistas de Nova Music Lab" /></a>
+  <a href="https://ivrit-sheli.onrender.com"><img src="./assets/gallery/2026-12-21/ivrit-bird.jpg" width="32%" alt="Evolución de la tarjeta de pájaro de Ivrit Sheli" /></a>
+  <a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="32%" alt="Semana de ejemplo de NovaFit 4.4 con pasos diarios y un registro ausente" /></a>
+  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-21/jetstream89.jpg" width="32%" alt="Estudio de radio de Jetstream89" /></a>
+  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-21/herolo-weather.jpg" width="32%" alt="Pronóstico de Tel Aviv en Herolo Weather" /></a>
+  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-21/storytelling.jpg" width="32%" alt="Editor colaborativo de historias" /></a>
 </p>
 <p align="center">
   <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, una escultura digital 3D de Lirioth Teltanion dentro de mi portafolio: un lirio de cristal sobre un mar nocturno" /></a>
@@ -77,7 +82,7 @@ Ejemplo full-stack: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + Fas
 
 ### 💙 NovaFit
 
-NovaFit 4.3 es una aplicación local de escritorio y terminal con Python, Tkinter y SQLite. Incluye cuatro espacios de analítica —Command Center, Trend Lab, Consistency Map y Training Atlas—, 133 pruebas automatizadas, perfiles aislados, interfaz EN/ES/HE con RTL en hebreo, doce temas, Sport & Data Coach, reportes portátiles, migración segura, distribución para Windows y una vitrina PWA instalable en GitHub Pages. La web usa exclusivamente datos demostrativos y no lee ni publica el historial personal del escritorio.
+NovaFit 4.4 es una aplicación local de escritorio y terminal con Python, Tkinter y SQLite. Incluye cuatro espacios de analítica —Command Center, Trend Lab, Consistency Map y Training Atlas—, 141 pruebas automatizadas, perfiles aislados, interfaz EN/ES/HE con RTL en hebreo, doce temas, Sport & Data Coach, reportes portátiles, migración segura, distribución para Windows y una vitrina PWA instalable en GitHub Pages. La web usa exclusivamente datos demostrativos y no lee ni publica el historial personal del escritorio.
 
 - [Abrir demo web instalable](https://liriothteltanion.github.io/NovaFit/)
 - [Código fuente](https://github.com/LiriothTeltanion/NovaFit)
