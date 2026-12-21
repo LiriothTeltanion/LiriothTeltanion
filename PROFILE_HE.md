@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.14.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.3.0 -->
+<!-- canonical-project-facts: profile=2.14.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.4.0 -->
 
 [English](./README.md) · [Español](./PROFILE_ES.md) · **עברית**
 
@@ -36,15 +36,20 @@
 
 הצילומים נלקחו מהאתרים החיים ב־2026-12-16.
 
+<details><summary>תיק עבודות בתלת־ממד וסיור אדריכלי</summary>
+<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="ארבע סצנות תלת ממד" /></picture></a>
+  <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="חמש זוויות של בית בתכנון בבת ים" /></picture></a></p>
+</details>
+
 ### 🖼️ גלריה
 
 <p align="center">
-  <a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-17/nova-music-lab.jpg" width="32%" alt="דף הבית של Nova Music Lab: היסטוריה מוזיקלית אישית שהפכה למוזיאון, עם השמעות, אמנים ושיר נבחר" /></a>
-  <a href="https://ivrit-sheli.onrender.com"><img src="./assets/gallery/2026-12-17/ivrit-sheli.jpg" width="32%" alt="דף הבית של Ivrit Sheli, עם כניסה באמצעות Google וכרטיס תרגול בעברית" /></a>
-  <a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-17/novafit.jpg" width="32%" alt="דף הנחיתה של NovaFit, עם תצוגה מקדימה של לוח בקרה מקומי לרווחה אישית" /></a>
-  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-17/jetstream89.jpg" width="32%" alt="דף הבית של רדיו הרוק Jetstream89, עם כפתורים לפלייליסטים ולמסלולים" /></a>
-  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-17/herolo-weather.jpg" width="32%" alt="Herolo Weather, אפליקציה מהבוטקמפ ב־Fullstack2026: תחזית לחמישה ימים בתל אביב עם כפתור מועדפים" /></a>
-  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-17/storytelling.jpg" width="32%" alt="סיפורים משותפים, אפליקציה מהבוטקמפ ב־Fullstack2026: דף כניסה עם מעבר בין ערכת נושא בהירה לכהה" /></a>
+  <a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="32%" alt="מפת האמנים של Nova Music Lab" /></a>
+  <a href="https://ivrit-sheli.onrender.com"><img src="./assets/gallery/2026-12-21/ivrit-bird.jpg" width="32%" alt="כרטיס הציפור בעברית שלי, לפני ואחרי השינוי" /></a>
+  <a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="32%" alt="שבוע לדוגמה ב־NovaFit 4.4 עם צעדים יומיים ויום חסר" /></a>
+  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-21/jetstream89.jpg" width="32%" alt="אולפן הרדיו של Jetstream89" /></a>
+  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-21/herolo-weather.jpg" width="32%" alt="תחזית לתל אביב ב־Herolo Weather" /></a>
+  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-21/storytelling.jpg" width="32%" alt="עורך סיפורים משותף" /></a>
 </p>
 <p align="center">
   <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, פסל דיגיטלי בתלת־ממד של Lirioth Teltanion בתוך תיק העבודות שלי: שושן מזכוכית מעל הים בלילה" /></a>
@@ -77,7 +82,7 @@
 
 ### 💙 NovaFit
 
-NovaFit 4.3 היא אפליקציה מקומית לשולחן העבודה ולשורת הפקודה ב־Python, Tkinter ו־SQLite. היא כוללת ארבעה מרחבי אנליטיקה — Command Center, Trend Lab, Consistency Map ו־Training Atlas — ‏133 בדיקות אוטומטיות, פרופילים מבודדים, ממשק EN/ES/HE עם RTL בעברית, 12 ערכות נושא, Sport & Data Coach, דוחות ניידים, מיגרציה בטוחה, הפצה ל־Windows ואתר PWA ניתן להתקנה ב־GitHub Pages. האתר משתמש אך ורק בנתוני הדגמה, ואינו קורא או מפרסם את ההיסטוריה האישית מהמחשב.
+NovaFit 4.4 היא אפליקציה מקומית לשולחן העבודה ולשורת הפקודה ב־Python, Tkinter ו־SQLite. היא כוללת ארבעה מרחבי אנליטיקה — Command Center, Trend Lab, Consistency Map ו־Training Atlas — ‏141 בדיקות אוטומטיות, פרופילים מבודדים, ממשק EN/ES/HE עם RTL בעברית, 12 ערכות נושא, Sport & Data Coach, דוחות ניידים, מיגרציה בטוחה, הפצה ל־Windows ואתר PWA ניתן להתקנה ב־GitHub Pages. האתר משתמש אך ורק בנתוני הדגמה, ואינו קורא או מפרסם את ההיסטוריה האישית מהמחשב.
 
 - [פתיחת הדמו האינטראקטיבי](https://liriothteltanion.github.io/NovaFit/)
 - [קוד מקור](https://github.com/LiriothTeltanion/NovaFit)

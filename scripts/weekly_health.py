@@ -33,7 +33,6 @@ REPOS = (
     "NovaMusicLab",
     "IvritSheli",
     "Fullstack2026",
-    "ezriva",
     "NovaFit",
     "Jetstream89",
     "ChristopherRodriguezCVOnline",

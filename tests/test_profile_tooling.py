@@ -418,9 +418,12 @@ class GeneratedProfileContractTests(unittest.TestCase):
             "seeded demonstration records",
             "clearly labeled seeded demo profiles",
             "deterministic synthetic records",
-            "Source manifest v4.3.0",
-            "133 discovered automated tests",
-            "63 public visual assets",
+            "3d-worlds-showcase-poster.jpg",
+            "casa-bat-yam-3d-tour-poster.jpg",
+            "novafit-week.png",
+            "Source manifest v4.4.0",
+            "141 discovered automated tests",
+            "68 public visual assets",
             "Latest Windows release](https://github.com/LiriothTeltanion/NovaFit/releases/latest)",
             "Nova Music Lab source",
             "434 backend + 1096 frontend = 1530 tests",
@@ -465,6 +468,7 @@ class GeneratedProfileContractTests(unittest.TestCase):
                 base = "https://github.com/LiriothTeltanion/NovaFit/releases/"
                 self.assertIn(f"]({base}latest)", page)
                 self.assertNotIn(f"{base}tag/v4.3.0", page)
+                self.assertNotIn(f"{base}tag/v4.4.0", page)
 
     def test_release_metadata_and_generated_modes_agree(self) -> None:
         version = self.data["profile_version"]
