@@ -3,6 +3,23 @@
 <a id="top"></a>
 <div align="center">
 
+# Kevin Cusnir · Junior Full-Stack Developer
+
+**Beersheba, Israel** · [Portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) · [English CV](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · [Email Kevin](mailto:kevincusnir@gmail.com) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)
+
+**[Try Ivrit Sheli in English](https://ivrit-sheli.onrender.com/?collection=illustrated&volume=3&lang=en)** · 12 Hebrew words · No sign-in · **[לשיעור בעברית](https://ivrit-sheli.onrender.com/?collection=illustrated&volume=3&lang=he)**
+
+I built this app with React, FastAPI and PostgreSQL. Open **Example** under **חלון** (window) to read a sentence.
+
+<p align="center"><a href="https://ivrit-sheli.onrender.com/?collection=illustrated&amp;volume=3&amp;lang=he"><picture>
+  <source media="(max-width: 640px)" srcset="./assets/gallery/2026-12-21/ivrit-v3-he-narrow.jpg" />
+  <img src="./assets/gallery/2026-12-21/ivrit-v3-he.jpg" width="100%" alt="Open lesson three in Hebrew. Illustrated cards pair להקשיב (to listen) and חלון (window) with their pronunciations." />
+</picture></a></p>
+
+I [load this artwork on demand](https://github.com/LiriothTeltanion/IvritSheli/blob/2235c0c8fcde63a99c592745d6eba2f8b4c1fad6/frontend/src/components/SemanticWordIllustration.tsx#L93-L128) so lesson one skips the download. [Playwright test](https://github.com/LiriothTeltanion/IvritSheli/blob/2235c0c8fcde63a99c592745d6eba2f8b4c1fad6/frontend/e2e/illustrated-collection.spec.ts#L85-L105) · First load may take a minute.
+
+[Websites](#-live-websites) · [Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Global](#-global-communication) · [Contact](#-contact)
+
 <picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />
   <source media="(max-width: 640px)" srcset="./assets/profile-banner-mobile-animated.svg" />
@@ -10,27 +27,11 @@
   <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />
 </picture>
 
-# Kevin Cusnir · Lirioth Teltanion ✨
-
-<p><strong>Junior Frontend & Full-Stack Developer · Creative Technologist</strong></p>
-
-**I build React, TypeScript, Python and SQL products with accessible multilingual UX, data honesty and practical automation.**
-
-[🌐 Portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) · [💼 LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · [📄 CV EN](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [CV ES](https://github.com/LiriothTeltanion/CV/blob/main/CV_ES.md) · [CV HE](https://github.com/LiriothTeltanion/CV/blob/main/CV_HE.md) · [✉️ Email](mailto:kevincusnir@gmail.com) · [▶️ YouTube](https://www.youtube.com/@KevinCusnir) · [🎧 Nova Music Lab live](https://liriothteltanion.github.io/NovaMusicLab/) · [א Ivrit Sheli live](https://ivrit-sheli.onrender.com)
-
-**Open to:** Junior Frontend & Full-Stack roles · **Born in:** San Cristóbal, Venezuela · **Based in:** Beersheba, Israel · **Languages:** ES · EN · HE
-
-[Read in English](./README.md) · [Leer en español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)
-
-[Websites](#-live-websites) · [Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Global](#-global-communication) · [Contact](#-contact)
-
 </div>
 
 ---
 
 ## 🌐 Live websites
-
-Four sites you can open right now, each built and deployed by me:
 
 <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/">
   <picture>
@@ -71,7 +72,7 @@ Four sites you can open right now, each built and deployed by me:
   <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, the 3D virtual office for my AI agents that runs locally on my PC, shown in visit mode with desks, plants and a balcony, captured 2026-12-15" />
 </p>
 
-Full-stack example: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + FastAPI + PostgreSQL). The free demo server may take up to a minute to wake up.
+[🎧 Nova Music Lab live](https://liriothteltanion.github.io/NovaMusicLab/) · [א Ivrit Sheli live](https://ivrit-sheli.onrender.com)
 
 Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 

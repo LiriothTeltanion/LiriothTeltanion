@@ -6,6 +6,10 @@
 
 [🌐 Portfolio de Kevin Cusnir](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
 
+**[Prueba Ivrit Sheli en español](https://ivrit-sheli.onrender.com/?collection=illustrated&volume=3&lang=es)** · [Escríbeme](mailto:kevincusnir@gmail.com)
+
+Creé Ivrit Sheli para aprender hebreo con ilustraciones. Puedes practicar 12 palabras sin registrarte. Separé las ilustraciones de la tercera lección para que la primera se abra sin descargarlas.
+
 ## Desarrollador Frontend y Full-Stack Junior · Tecnólogo Creativo
 
 Nací en **San Cristóbal, Venezuela**, y actualmente vivo en **Beersheba, Israel**. Soy desarrollador con evidencia práctica en React, TypeScript, JavaScript, Python, FastAPI, SQL, PostgreSQL, SQLite, visualización de datos, pruebas automatizadas, accesibilidad y experiencias multilingües.
