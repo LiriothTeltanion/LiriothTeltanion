@@ -1074,12 +1074,12 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         "### 🖼️ Gallery",
         "",
         '<p align="center">',
-        f'  <a href="{projects[0]['demo']}"><img src="./assets/gallery/2026-12-17/nova-music-lab.jpg" width="32%" alt="Nova Music Lab home page: one personal music history turned into a museum, with plays, artists and a featured track, captured 2026-12-15" /></a>',
-        f'  <a href="{ivrit_header_url}"><img src="./assets/gallery/2026-12-17/ivrit-sheli.jpg" width="32%" alt="Ivrit Sheli home page: Your Hebrew. Your progress. Your space., with Google sign-in and a Hebrew practice card, captured 2026-12-15" /></a>',
-        f'  <a href="{novafit['demo']}"><img src="./assets/gallery/2026-12-17/novafit.jpg" width="32%" alt="NovaFit landing page: Your signals. Your system. Your device., with a local wellness dashboard preview, captured 2026-12-15" /></a>',
-        '  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-17/jetstream89.jpg" width="32%" alt="Jetstream89 rock radio home page: Rock at full altitude, with playlist and route buttons, captured 2026-12-15" /></a>',
-        '  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-17/herolo-weather.jpg" width="32%" alt="Herolo Weather, a Fullstack2026 bootcamp app: a five-day Tel Aviv forecast with a favorites button, captured 2026-12-15" /></a>',
-        '  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-17/storytelling.jpg" width="32%" alt="Collaborative stories, a Fullstack2026 bootcamp app: log-in page with a light and dark theme switch, captured 2026-12-15" /></a>',
+        f'  <a href="{projects[0]['demo']}"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="32%" alt="Nova Music Lab showing artist territories and genre paths in the Living Artist Atlas, captured 2026-12-21" /></a>',
+        f'  <a href="{ivrit_header_url}"><img src="./assets/gallery/2026-12-21/ivrit-sheli.jpg" width="32%" alt="Hebrew welcome screen in Ivrit Sheli with a right-to-left practice preview and sign-in options, captured 2026-12-21" /></a>',
+        f'  <a href="{novafit['demo']}"><img src="./assets/gallery/2026-12-21/novafit.jpg" width="32%" alt="NovaFit desktop showcase with a weekly chart and sample data, captured 2026-12-21" /></a>',
+        '  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-21/jetstream89.jpg" width="32%" alt="Jetstream89 rock radio with a studio microphone, listening room and playlist shortcuts, captured 2026-12-21" /></a>',
+        '  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-21/herolo-weather.jpg" width="32%" alt="Herolo Weather showing a five-day forecast for Tel Aviv and a favorites control, captured 2026-12-21" /></a>',
+        '  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-21/storytelling.jpg" width="32%" alt="Collaborative Stories sign-in screen with a theme switch and registration tab, captured 2026-12-21" /></a>',
         "</p>",
         '<p align="center">',
         f'  <a href="{links['portfolio']}"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, a 3D digital sculpture by Lirioth Teltanion inside my online portfolio: a glass lily over a night sea, captured 2026-12-17" /></a>',
@@ -1457,8 +1457,9 @@ def _render_novafit_spotlights(project: Mapping[str, Any]) -> list[str]:
     sync = project["portfolio_sync"]
     media = project["media"]
     version = sync["version"]
-    release_tag = f"v{version}"
-    release_url = f"{project['source']}/releases/tag/{release_tag}"
+    # The default branch can be ahead of the latest downloadable Windows build.
+    source_tag = f"v{version}"
+    release_url = f"{project['source']}/releases/latest"
     test_count = sync["automated_tests_discovered"]
     theme_count = sync["theme_count"]
     asset_count = sync["asset_count"]
@@ -1475,8 +1476,8 @@ def _render_novafit_spotlights(project: Mapping[str, Any]) -> list[str]:
         "",
         "<details>",
         (
-            f"<summary><strong>💙 Open the NovaFit {version} product tour and "
-            "verified evidence</strong></summary>"
+            f"<summary><strong>💙 NovaFit tour and v{version} "
+            "source details</strong></summary>"
         ),
         "",
         f"> **Public-data boundary:** {media['public_data_boundary']}",
@@ -1498,23 +1499,23 @@ def _render_novafit_spotlights(project: Mapping[str, Any]) -> list[str]:
         f"**Manifest-backed product summary:** {project['solution']}",
         "",
         (
-            f"**Verified {release_tag} evidence:** {test_count} discovered automated "
+            f"**Source manifest {source_tag}:** {test_count} discovered automated "
             f"tests · {theme_count} themes · {asset_count} public visual assets · "
             "EN/ES/HE with Hebrew RTL · complete verified backups · installable "
-            "static showcase · one-click Windows release."
+            "static showcase. Windows builds may lag behind."
         ),
         "",
         '<a href="./assets/analytics-training-atlas.png"><img src="./assets/analytics-training-atlas.png" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>',
         "",
         '<a href="./assets/theme-spectrum.png"><img src="./assets/theme-spectrum.png" width="100%" alt="NovaFit twelve-theme interface contact sheet" /></a>',
         "",
-        "The Training Atlas is profile-independent; the theme contact sheet uses seeded demonstration records without publishing a profile name.",
+        "Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demonstration records.",
         "",
         f"**{theme_count} curated themes:** Midnight Neon · Aurora Borealis · Negev Sunrise · Ocean Depth · Forest Focus · Rose Quartz · Cloud Day · Solar Paper · High Contrast · Royal Sapphire · Cyber Lime · Sunset Arcade.",
         "",
         (
             f"[Open the NovaFit live showcase]({live_demo}) · "
-            f"[Download the verified {release_tag} release]({release_url}) · "
+            f"[Latest Windows release]({release_url}) · "
             f"[Inspect the NovaFit source]({project['source']}) · "
             f"[Verified project manifest]({manifest_source})"
         ),

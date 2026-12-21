@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.14.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.2.0 -->
+<!-- canonical-project-facts: profile=2.14.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.3.0 -->
 
 [English](./README.md) · [Español](./PROFILE_ES.md) · **עברית**
 
@@ -77,7 +77,7 @@
 
 ### 💙 NovaFit
 
-NovaFit 4.2 היא אפליקציה מקומית לשולחן העבודה ולשורת הפקודה ב־Python, Tkinter ו־SQLite. היא כוללת ארבעה מרחבי אנליטיקה — Command Center, Trend Lab, Consistency Map ו־Training Atlas — ‏124 בדיקות אוטומטיות, פרופילים מבודדים, ממשק EN/ES/HE עם RTL בעברית, 12 ערכות נושא, Sport & Data Coach, דוחות ניידים, מיגרציה בטוחה, הפצה ל־Windows ואתר PWA ניתן להתקנה ב־GitHub Pages. האתר משתמש אך ורק בנתוני הדגמה, ואינו קורא או מפרסם את ההיסטוריה האישית מהמחשב.
+NovaFit 4.3 היא אפליקציה מקומית לשולחן העבודה ולשורת הפקודה ב־Python, Tkinter ו־SQLite. היא כוללת ארבעה מרחבי אנליטיקה — Command Center, Trend Lab, Consistency Map ו־Training Atlas — ‏133 בדיקות אוטומטיות, פרופילים מבודדים, ממשק EN/ES/HE עם RTL בעברית, 12 ערכות נושא, Sport & Data Coach, דוחות ניידים, מיגרציה בטוחה, הפצה ל־Windows ואתר PWA ניתן להתקנה ב־GitHub Pages. האתר משתמש אך ורק בנתוני הדגמה, ואינו קורא או מפרסם את ההיסטוריה האישית מהמחשב.
 
 - [פתיחת הדמו האינטראקטיבי](https://liriothteltanion.github.io/NovaFit/)
 - [קוד מקור](https://github.com/LiriothTeltanion/NovaFit)

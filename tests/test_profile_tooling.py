@@ -418,10 +418,10 @@ class GeneratedProfileContractTests(unittest.TestCase):
             "seeded demonstration records",
             "clearly labeled seeded demo profiles",
             "deterministic synthetic records",
-            "Verified v4.2.0 evidence",
-            "124 discovered automated tests",
-            "58 public visual assets",
-            "Download the verified v4.2.0 release",
+            "Source manifest v4.3.0",
+            "133 discovered automated tests",
+            "63 public visual assets",
+            "Latest Windows release](https://github.com/LiriothTeltanion/NovaFit/releases/latest)",
             "Nova Music Lab source",
             "434 backend + 1096 frontend = 1530 tests",
             "The retired Railway 2.4.0 deployment is offline",
@@ -457,6 +457,14 @@ class GeneratedProfileContractTests(unittest.TestCase):
         self.assertIn("San Cristóbal, Venezuela", content)
         self.assertIn("Beersheba, Israel", content)
         self.assertIn("represent 195 sovereign states", content)
+
+    def test_source_version_does_not_invent_a_novafit_release(self) -> None:
+        for mode in ("compact", "expanded"):
+            with self.subTest(mode=mode):
+                page = build_profile.render_profile(self.data, mode)
+                base = "https://github.com/LiriothTeltanion/NovaFit/releases/"
+                self.assertIn(f"]({base}latest)", page)
+                self.assertNotIn(f"{base}tag/v4.3.0", page)
 
     def test_release_metadata_and_generated_modes_agree(self) -> None:
         version = self.data["profile_version"]
