@@ -54,12 +54,12 @@ Four sites you can open right now, each built and deployed by me:
 ### 🖼️ Gallery
 
 <p align="center">
-  <a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-17/nova-music-lab.jpg" width="32%" alt="Nova Music Lab home page: one personal music history turned into a museum, with plays, artists and a featured track, captured 2026-12-15" /></a>
-  <a href="https://ivrit-sheli.onrender.com"><img src="./assets/gallery/2026-12-17/ivrit-sheli.jpg" width="32%" alt="Ivrit Sheli home page: Your Hebrew. Your progress. Your space., with Google sign-in and a Hebrew practice card, captured 2026-12-15" /></a>
-  <a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-17/novafit.jpg" width="32%" alt="NovaFit landing page: Your signals. Your system. Your device., with a local wellness dashboard preview, captured 2026-12-15" /></a>
-  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-17/jetstream89.jpg" width="32%" alt="Jetstream89 rock radio home page: Rock at full altitude, with playlist and route buttons, captured 2026-12-15" /></a>
-  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-17/herolo-weather.jpg" width="32%" alt="Herolo Weather, a Fullstack2026 bootcamp app: a five-day Tel Aviv forecast with a favorites button, captured 2026-12-15" /></a>
-  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-17/storytelling.jpg" width="32%" alt="Collaborative stories, a Fullstack2026 bootcamp app: log-in page with a light and dark theme switch, captured 2026-12-15" /></a>
+  <a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="32%" alt="Nova Music Lab showing artist territories and genre paths in the Living Artist Atlas, captured 2026-12-21" /></a>
+  <a href="https://ivrit-sheli.onrender.com"><img src="./assets/gallery/2026-12-21/ivrit-sheli.jpg" width="32%" alt="Hebrew welcome screen in Ivrit Sheli with a right-to-left practice preview and sign-in options, captured 2026-12-21" /></a>
+  <a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-21/novafit.jpg" width="32%" alt="NovaFit desktop showcase with a weekly chart and sample data, captured 2026-12-21" /></a>
+  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-21/jetstream89.jpg" width="32%" alt="Jetstream89 rock radio with a studio microphone, listening room and playlist shortcuts, captured 2026-12-21" /></a>
+  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-21/herolo-weather.jpg" width="32%" alt="Herolo Weather showing a five-day forecast for Tel Aviv and a favorites control, captured 2026-12-21" /></a>
+  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-21/storytelling.jpg" width="32%" alt="Collaborative Stories sign-in screen with a theme switch and registration tab, captured 2026-12-21" /></a>
 </p>
 <p align="center">
   <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, a 3D digital sculpture by Lirioth Teltanion inside my online portfolio: a glass lily over a night sea, captured 2026-12-17" /></a>
@@ -81,7 +81,7 @@ I’m **Kevin Cusnir**, born in **San Cristóbal, Venezuela** and now based in *
 | What I can prove publicly | Strongest evidence |
 |---|---|
 | React and TypeScript product work | Nova Music Lab, Ivrit Sheli and Christopher Rodríguez Portfolio |
-| Full-stack, Python and data persistence | Ivrit Sheli v2.13.0 with FastAPI/PostgreSQL; NovaFit v4.2.0 with Python/SQLite |
+| Full-stack, Python and data persistence | Ivrit Sheli v2.13.0 with FastAPI/PostgreSQL; NovaFit v4.3.0 with Python/SQLite |
 | Data, accessibility and multilingual UX | Honest source-aware analytics; EN/ES/HE, RTL, keyboard and reduced-motion work |
 | Delivery discipline | 1530-test full-stack proof, Docker, CI, live deployments, bundle budgets and release checks |
 
@@ -151,9 +151,9 @@ Five import families become one deduplicated, source-aware listening history. Mi
 
 ### 💙 NovaFit
 
-**Status:** Active v4.2.0 local-first desktop product · **Stack:** Python · Tkinter · SQLite · Requests · Faker · Matplotlib<br>
+**Status:** Active v4.3.0 local-first desktop product · **Stack:** Python · Tkinter · SQLite · Requests · Faker · Matplotlib<br>
 **Problem → solution:** Daily wellness data should remain portable, understandable and private. A local-first Windows wellness intelligence studio with isolated profiles, English, Spanish and Hebrew RTL, efficient motion, explainable analytics, complete verified backups and one-click self-repair.<br>
-**Evidence:** 124 discovered automated tests, 12 themes, EN/ES/HE RTL UX, verified complete backups, 58 public visual assets, one-click verification and strict release audit · **Role signal:** Python application architecture · desktop UX · SQLite migrations · i18n/RTL · analytics · release engineering<br>
+**Evidence:** 133 discovered automated tests, 12 themes, EN/ES/HE RTL UX, verified complete backups, 63 public visual assets, one-click verification and strict release audit · **Role signal:** Python application architecture · desktop UX · SQLite migrations · i18n/RTL · analytics · release engineering<br>
 [Open NovaFit live demo](https://liriothteltanion.github.io/NovaFit/) · [NovaFit source](https://github.com/LiriothTeltanion/NovaFit)
 
 <picture>
@@ -161,7 +161,7 @@ Five import families become one deduplicated, source-aware listening history. Mi
 </picture>
 
 <details>
-<summary><strong>💙 Open the NovaFit 4.2.0 product tour and verified evidence</strong></summary>
+<summary><strong>💙 NovaFit tour and v4.3.0 source details</strong></summary>
 
 > **Public-data boundary:** The tour and static fallback use clearly labeled seeded demo profiles and deterministic synthetic records; they contain no real wellness history, runtime database, secret or private export.
 
@@ -174,17 +174,17 @@ Five import families become one deduplicated, source-aware listening history. Mi
 
 **Manifest-backed product summary:** A local-first Windows wellness intelligence studio with isolated profiles, English, Spanish and Hebrew RTL, efficient motion, explainable analytics, complete verified backups and one-click self-repair.
 
-**Verified v4.2.0 evidence:** 124 discovered automated tests · 12 themes · 58 public visual assets · EN/ES/HE with Hebrew RTL · complete verified backups · installable static showcase · one-click Windows release.
+**Source manifest v4.3.0:** 133 discovered automated tests · 12 themes · 63 public visual assets · EN/ES/HE with Hebrew RTL · complete verified backups · installable static showcase. Windows builds may lag behind.
 
 <a href="./assets/analytics-training-atlas.png"><img src="./assets/analytics-training-atlas.png" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>
 
 <a href="./assets/theme-spectrum.png"><img src="./assets/theme-spectrum.png" width="100%" alt="NovaFit twelve-theme interface contact sheet" /></a>
 
-The Training Atlas is profile-independent; the theme contact sheet uses seeded demonstration records without publishing a profile name.
+Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demonstration records.
 
 **12 curated themes:** Midnight Neon · Aurora Borealis · Negev Sunrise · Ocean Depth · Forest Focus · Rose Quartz · Cloud Day · Solar Paper · High Contrast · Royal Sapphire · Cyber Lime · Sunset Arcade.
 
-[Open the NovaFit live showcase](https://liriothteltanion.github.io/NovaFit/) · [Download the verified v4.2.0 release](https://github.com/LiriothTeltanion/NovaFit/releases/tag/v4.2.0) · [Inspect the NovaFit source](https://github.com/LiriothTeltanion/NovaFit) · [Verified project manifest](https://raw.githubusercontent.com/LiriothTeltanion/NovaFit/main/portfolio/project.json)
+[Open the NovaFit live showcase](https://liriothteltanion.github.io/NovaFit/) · [Latest Windows release](https://github.com/LiriothTeltanion/NovaFit/releases/latest) · [Inspect the NovaFit source](https://github.com/LiriothTeltanion/NovaFit) · [Verified project manifest](https://raw.githubusercontent.com/LiriothTeltanion/NovaFit/main/portfolio/project.json)
 
 </details>
 
@@ -200,7 +200,7 @@ The Training Atlas is profile-independent; the theme contact sheet uses seeded d
 
 Each profile owns isolated records, goals, language, theme and activity preferences. English and Spanish use LTR; Hebrew moves the shell to RTL. Suggestions expose data confidence and reasons while avoiding medical claims.
 
-The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, runs 124 discovered automated tests, preserves an existing user database in workspace mode, and uses `VERIFY_ALL.bat` plus `python tools/package_audit.py --strict-distribution` for reproducible verification and clean downloadable releases.
+The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, runs 133 discovered automated tests, preserves an existing user database in workspace mode, and uses `VERIFY_ALL.bat` plus `python tools/package_audit.py --strict-distribution` for reproducible verification and clean downloadable releases.
 
 </details>
 
