@@ -382,6 +382,22 @@ class GeneratedProfileContractTests(unittest.TestCase):
                         len(files), len(set(files)), "a source repeats an earlier srcset"
                     )
 
+    def test_first_screen_connects_the_lesson_to_its_code_and_test(self) -> None:
+        ivrit = next(p for p in self.data["projects"] if p["name"] == "Ivrit Sheli")
+        for mode in ("compact", "expanded"):
+            with self.subTest(mode=mode):
+                intro = build_profile.render_profile(self.data, mode).split("## 🌐 Live websites", 1)[0]
+                for language in ("en", "he"):
+                    self.assertIn(f"{ivrit['demo']}/?collection=illustrated&volume=3&lang={language}", intro)
+                for key in ("portfolio", "email", "cv_en", "linkedin"):
+                    self.assertIn(self.data["links"][key], intro)
+                self.assertIn("SemanticWordIllustration.tsx#L93-L128", intro)
+                self.assertIn("illustrated-collection.spec.ts#L85-L105", intro)
+                self.assertIn("ivrit-v3-he-narrow.jpg", intro)
+                self.assertIn("ivrit-v3-he.jpg", intro)
+        offline = {**ivrit, "portfolio_sync": {**ivrit["portfolio_sync"], "demo_status": "unavailable"}}
+        self.assertEqual(build_profile._render_public_lesson(offline), [])
+
     def test_compact_profile_keeps_responsive_and_privacy_contracts(self) -> None:
         content = build_profile.render_profile(self.data, "compact")
         nova_sync = self.data["projects"][0]["portfolio_sync"]

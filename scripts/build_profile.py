@@ -977,6 +977,33 @@ def _require_unique(
         seen[key] = value
 
 
+def _render_public_lesson(ivrit: Mapping[str, Any]) -> list[str]:
+    """Keep the lesson separate from the versioned release gallery.
+
+    The screenshot and source links refer to the same revision. The demo URL
+    follows hosting changes and disappears when the manifest marks it offline.
+    """
+    if not ivrit.get("demo") or ivrit["portfolio_sync"]["demo_status"] == "unavailable":
+        return []
+    lesson = ivrit["demo"].rstrip("/") + "/?collection=illustrated&volume=3&lang="
+    revision = "2235c0c8fcde63a99c592745d6eba2f8b4c1fad6"
+    source = f"{ivrit['source']}/blob/{revision}/frontend"
+    gallery = "./assets/gallery/2026-12-21/ivrit-v3-he"
+    return [
+        f"**[Try Ivrit Sheli in English]({lesson}en)** · 12 Hebrew words · No sign-in · **[לשיעור בעברית]({lesson}he)**",
+        "",
+        "I built this app with React, FastAPI and PostgreSQL. Open **Example** under **חלון** (window) to read a sentence.",
+        "",
+        f'<p align="center"><a href="{lesson.replace("&", "&amp;")}he"><picture>',
+        f'  <source media="(max-width: 640px)" srcset="{gallery}-narrow.jpg" />',
+        f'  <img src="{gallery}.jpg" width="100%" alt="Open lesson three in Hebrew. Illustrated cards pair להקשיב (to listen) and חלון (window) with their pronunciations." />',
+        "</picture></a></p>",
+        "",
+        f"I [load this artwork on demand]({source}/src/components/SemanticWordIllustration.tsx#L93-L128) so lesson one skips the download. [Playwright test]({source}/e2e/illustrated-collection.spec.ts#L85-L105) · First load may take a minute.",
+        "",
+    ]
+
+
 def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
     """Render the complete recruiter-facing Markdown profile.
 
@@ -1023,6 +1050,13 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         '<a id="top"></a>',
         '<div align="center">',
         "",
+        f"# {identity['name']} · Junior Full-Stack Developer",
+        "",
+        f"**{identity['location']}** · [Portfolio]({links['portfolio']}) · [English CV]({links['cv_en']}) · [LinkedIn]({links['linkedin']}) · [Email Kevin]({links['email']}) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)",
+        "",
+        *_render_public_lesson(ivrit),
+        "[Websites](#-live-websites) · [Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Global](#-global-communication) · [Contact](#-contact)",
+        "",
         "<picture>",
         '  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />',
         '  <source media="(max-width: 640px)" srcset="./assets/profile-banner-mobile-animated.svg" />',
@@ -1030,27 +1064,11 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         '  <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />',
         "</picture>",
         "",
-        f"# {identity['name']} · {identity['alias']} ✨",
-        "",
-        f"<p><strong>{identity['headline']}</strong></p>",
-        "",
-        f"**{identity['positioning']}**",
-        "",
-        f"[🌐 Portfolio]({links['portfolio']}) · [💼 LinkedIn]({links['linkedin']}) · [📄 CV EN]({links['cv_en']}) · [CV ES]({links['cv_es']}) · [CV HE]({links['cv_he']}) · [✉️ Email]({links['email']}) · [▶️ YouTube]({links['youtube']}) · [🎧 Nova Music Lab live]({projects[0]['demo']}) · [{ivrit_header_label}]({ivrit_header_url})",
-        "",
-        f"**Open to:** Junior Frontend & Full-Stack roles · **Born in:** {identity['birthplace']} · **Based in:** {identity['location']} · **Languages:** ES · EN · HE",
-        "",
-        "[Read in English](./README.md) · [Leer en español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)",
-        "",
-        "[Websites](#-live-websites) · [Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Global](#-global-communication) · [Contact](#-contact)",
-        "",
         "</div>",
         "",
         "---",
         "",
         "## 🌐 Live websites",
-        "",
-        "Four sites you can open right now, each built and deployed by me:",
         "",
         f'<a href="{links['portfolio']}">',
         "  <picture>",
@@ -1091,7 +1109,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         '  <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, the 3D virtual office for my AI agents that runs locally on my PC, shown in visit mode with desks, plants and a balcony, captured 2026-12-15" />',
         "</p>",
         "",
-        f"Full-stack example: [{ivrit['name']}]({ivrit_header_url}) (React + FastAPI + PostgreSQL). The free demo server may take up to a minute to wake up.",
+        f"[🎧 Nova Music Lab live]({projects[0]['demo']}) · [{ivrit_header_label}]({ivrit_header_url})",
         "",
         "Built with AI-assisted tooling; I reviewed, tested and can explain every change.",
         "",

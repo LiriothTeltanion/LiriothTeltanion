@@ -6,6 +6,14 @@
 
 [🌐 תיק העבודות של Kevin Cusnir](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
 
+<div dir="rtl">
+
+**[לשיעור בעברית](https://ivrit-sheli.onrender.com/?collection=illustrated&volume=3&lang=he)** · [יצירת קשר](mailto:kevincusnir@gmail.com)
+
+בניתי את ״עברית שלי״ כדי לעזור ללומדים לתרגל עברית באמצעות איורים. אפשר לנסות 12 מילים בלי להירשם. האיורים של השיעור השלישי נטענים רק כשפותחים אותו, כך שהם לא מכבידים על טעינת השיעור הראשון.
+
+</div>
+
 ## מפתח Frontend ו־Full-Stack ג׳וניור · טכנולוג יצירתי
 
 נולדתי ב**סן קריסטובל, ונצואלה**, וכיום אני מתגורר ב**באר שבע, ישראל**. אני מפתח עם ניסיון מעשי ב־React, TypeScript, JavaScript, Python, FastAPI, SQL, PostgreSQL, SQLite, המחשת נתונים, בדיקות אוטומטיות, נגישות וממשקים רב־לשוניים.
