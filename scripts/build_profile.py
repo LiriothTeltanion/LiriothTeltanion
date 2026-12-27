@@ -1023,8 +1023,8 @@ def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
         ),
         (
             "Ivrit Sheli",
-            "gallery/2026-12-21/ivrit-sheli.jpg",
-            "Ivrit Sheli showing a Hebrew practice screen",
+            "ivrit-sheli-2130-today-desktop.png",
+            "Ivrit Sheli Today screen in English with a Hebrew word card",
             "Learn Hebrew through illustrated everyday scenes.",
             f"React · FastAPI · PostgreSQL · {ivrit_tests} tests",
         ),
@@ -1144,7 +1144,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         "| Data, accessibility and multilingual UX | Honest source-aware analytics; EN/ES/HE, RTL, keyboard and reduced-motion work |",
         f"| Delivery discipline | {ivrit['release_evidence']['total_tests']}-test full-stack proof, Docker, CI, live deployments, bundle budgets and release checks |",
         "",
-        "### א Try one lesson",
+        "### Try one lesson",
         "",
         *_render_public_lesson(ivrit),
         "Built with AI-assisted tooling; I reviewed, tested and can explain every change.",
@@ -1392,8 +1392,13 @@ def _render_project(project: Mapping[str, Any]) -> list[str]:
     links = [f"[{project_name} source]({project['source']})"]
     if project.get("demo"):
         links.insert(0, f"[Open {project_name} live demo]({project['demo']})")
+    # GitHub picks a heading's direction from its first strong letter. The mark
+    # keeps an English heading with a Hebrew icon aligned to the left.
+    icon = project["icon"]
+    if "\u0590" <= icon[0] <= "\u05ff":
+        icon = f"&lrm;{icon}"
     return [
-        f"### {project['icon']} {project['name']}",
+        f"### {icon} {project['name']}",
         "",
         f"**Status:** {project['status']} · **Stack:** {project['stack']}<br>",
         f"**Problem → solution:** {project['problem']} {project['solution']}<br>",

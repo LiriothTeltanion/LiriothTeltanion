@@ -510,10 +510,10 @@ class GeneratedProfileContractTests(unittest.TestCase):
 
         self.assertEqual(self.data["projects"][0]["name"], "Nova Music Lab")
         self.assertLess(
-            content.index("### 🎧 Nova Music Lab"), content.index("### א Ivrit Sheli")
+            content.index("### 🎧 Nova Music Lab"), content.index("### &lrm;א Ivrit Sheli")
         )
         self.assertLess(
-            content.index("### א Ivrit Sheli"), content.index("### 💙 NovaFit")
+            content.index("### &lrm;א Ivrit Sheli"), content.index("### 💙 NovaFit")
         )
         self.assertLess(
             content.index("nova-music-live-preview.jpg"),

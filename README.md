@@ -28,7 +28,7 @@ I’m **Kevin Cusnir**, born in **San Cristóbal, Venezuela** and now based in *
 
 <table><tr>
 <td width="50%" valign="top"><a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="100%" alt="Nova Music Lab showing the Living Artist Atlas" /></a><br><strong>Nova Music Lab</strong><br>Turn a listening history into a private museum.<br><sub>React · TypeScript · IndexedDB · Playwright</sub><br><a href="https://liriothteltanion.github.io/NovaMusicLab/">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaMusicLab">Code</a></td>
-<td width="50%" valign="top"><a href="https://ivrit-sheli.onrender.com"><img src="./assets/gallery/2026-12-21/ivrit-sheli.jpg" width="100%" alt="Ivrit Sheli showing a Hebrew practice screen" /></a><br><strong>Ivrit Sheli</strong><br>Learn Hebrew through illustrated everyday scenes.<br><sub>React · FastAPI · PostgreSQL · 1530 tests</sub><br><a href="https://ivrit-sheli.onrender.com">Open</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli">Code</a></td>
+<td width="50%" valign="top"><a href="https://ivrit-sheli.onrender.com"><img src="./assets/ivrit-sheli-2130-today-desktop.png" width="100%" alt="Ivrit Sheli Today screen in English with a Hebrew word card" /></a><br><strong>Ivrit Sheli</strong><br>Learn Hebrew through illustrated everyday scenes.<br><sub>React · FastAPI · PostgreSQL · 1530 tests</sub><br><a href="https://ivrit-sheli.onrender.com">Open</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli">Code</a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="100%" alt="NovaFit sample week with daily steps" /></a><br><strong>NovaFit</strong><br>Track daily habits in a private Windows app.<br><sub>Python · Tkinter · SQLite · 141 tests</sub><br><a href="https://liriothteltanion.github.io/NovaFit/">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaFit">Code</a></td>
@@ -45,7 +45,7 @@ I’m **Kevin Cusnir**, born in **San Cristóbal, Venezuela** and now based in *
 | Data, accessibility and multilingual UX | Honest source-aware analytics; EN/ES/HE, RTL, keyboard and reduced-motion work |
 | Delivery discipline | 1530-test full-stack proof, Docker, CI, live deployments, bundle budgets and release checks |
 
-### א Try one lesson
+### Try one lesson
 
 **[Try Ivrit Sheli in English](https://ivrit-sheli.onrender.com/?collection=illustrated&volume=3&lang=en)** · 12 Hebrew words · No sign-in · **[לשיעור בעברית](https://ivrit-sheli.onrender.com/?collection=illustrated&volume=3&lang=he)**
 
@@ -96,7 +96,7 @@ Five import families become one deduplicated, source-aware listening history. Mi
 
 </details>
 
-### א Ivrit Sheli
+### &lrm;א Ivrit Sheli
 
 **Status:** 2.13.0 published source release · staging demo on render-free · **Stack:** React 19 · TypeScript · FastAPI · Python · PostgreSQL 17 · SQLite · Alembic · Docker<br>
 **Problem → solution:** Hebrew learners need focused practice, progress and multilingual guidance without surrendering private study data or depending on a fragile cloud service. Published 2.13.0 source release: painted gouache settings for 157 of 165 paintable scenes, one family of animated adults across all 240 exact scenes, and profile-saved theme and language. Free Render staging for a private pilot.<br>

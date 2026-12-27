@@ -22,6 +22,8 @@ patch for a narrow correction.
 - **Fullstack2026 facts.** The profiles described six weeks and 14 test files.
   The repository holds fourteen course weeks and more than 100 test files. All
   three languages now say so and link to the exercise showcase.
+- The English Ivrit Sheli heading was aligned to the right because its first
+  letter is Hebrew. A left-to-right mark keeps it with the other headings.
 
 ## [2.14.0] — 2026-12-17 · Live Showcase Edition — release candidate
 
