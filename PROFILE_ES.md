@@ -49,7 +49,7 @@ Capturas tomadas de los sitios publicados el 2026-12-16.
 <p align="center">
   <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><img src="./assets/gallery/2026-12-27/casa-bat-yam-3d.jpg" width="49%" alt="Casa Bat Yam 3D vista desde la calle, con su jardín, su terraza y el mar detrás" /></a>
   <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey abre una bóveda, busca una entrada y copia su contraseña con cuenta atrás" /></picture></a>
-  <a href="https://liriothteltanion.github.io/NovaDAW-Studio/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/nova-daw-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/nova-daw-demo.gif" width="49%" alt="Nova DAW reproduce un patrón synthwave, añade golpes de tom y abre el piano roll y el mezclador" /></picture></a>
+  <a href="https://liriothteltanion.github.io/NovaDAW-Studio/"><img src="./assets/gallery/2026-12-27/nova-daw-demo-poster.jpg" width="49%" alt="Nova DAW reproduce un patrón synthwave, añade golpes de tom y abre el piano roll y el mezclador" /></a>
 </p>
 
 <details><summary>Portafolio 3D · escenas y primera versión de la casa</summary>

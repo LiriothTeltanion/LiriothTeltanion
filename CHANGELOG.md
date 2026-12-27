@@ -9,8 +9,8 @@ patch for a narrow correction.
 
 ### Added
 
-- **Nova DAW**, the browser music studio, with a short recording and a still
-  image, in English, Spanish and Hebrew.
+- **Nova DAW**, the browser music studio, with a picture that opens it, in
+  English, Spanish and Hebrew.
 - **Casa Bat Yam 3D and PassKey**, two repositories that are now public, in
   English, Spanish and Hebrew. The house has a picture that opens it, and
   PassKey has a short recording. The first version of the house stays in the
