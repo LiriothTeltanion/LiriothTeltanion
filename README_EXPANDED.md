@@ -7,6 +7,46 @@
 
 **Beersheba, Israel** · [Portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) · [English CV](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · [Email Kevin](mailto:kevincusnir@gmail.com) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)
 
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />
+  <source media="(max-width: 640px)" srcset="./assets/profile-banner-mobile-animated.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-static.svg" />
+  <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />
+</picture>
+
+[Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Websites](#-live-websites) · [Global](#-global-communication) · [Contact](#-contact)
+
+</div>
+
+---
+
+## ⚡ Recruiter snapshot
+
+I’m **Kevin Cusnir**, born in **San Cristóbal, Venezuela** and now based in **Beersheba, Israel**. I build React, TypeScript, Python and SQL products with accessible multilingual UX, data honesty and practical automation. I study **Full-Stack Development — Developers Institute, Israel** (2025–2026).
+
+> **Open to junior frontend, full-stack and creative-technology opportunities.** Best fit: a junior team with mentorship, real users, thoughtful review and room for structured creativity.
+
+<table><tr>
+<td width="50%" valign="top"><a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="100%" alt="Nova Music Lab showing the Living Artist Atlas" /></a><br><strong>Nova Music Lab</strong><br>Turn a listening history into a private museum.<br><sub>React · TypeScript · IndexedDB · Playwright</sub><br><a href="https://liriothteltanion.github.io/NovaMusicLab/">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaMusicLab">Code</a></td>
+<td width="50%" valign="top"><a href="https://ivrit-sheli.onrender.com"><img src="./assets/ivrit-sheli-2130-today-desktop.png" width="100%" alt="Ivrit Sheli Today screen in English with a Hebrew word card" /></a><br><strong>Ivrit Sheli</strong><br>Learn Hebrew through illustrated everyday scenes.<br><sub>React · FastAPI · PostgreSQL · 1530 tests</sub><br><a href="https://ivrit-sheli.onrender.com">Open</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli">Code</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="100%" alt="NovaFit sample week with daily steps" /></a><br><strong>NovaFit</strong><br>Track daily habits in a private Windows app.<br><sub>Python · Tkinter · SQLite · 141 tests</sub><br><a href="https://liriothteltanion.github.io/NovaFit/">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaFit">Code</a></td>
+<td width="50%" valign="top"><a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" width="100%" alt="Christopher Rodríguez portfolio home page" /></a><br><strong>Christopher Rodríguez Portfolio</strong><br>A bilingual site for an English teacher.<br><sub>React · TypeScript · Tailwind CSS</sub><br><a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/">Open</a> · <a href="https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline">Code</a></td>
+</tr>
+</table>
+
+**Coursework:** [Fullstack2026](https://github.com/LiriothTeltanion/Fullstack2026) holds fourteen weeks of exercises, from Python to React and Redux.
+
+| What I can prove publicly | Strongest evidence |
+|---|---|
+| React and TypeScript product work | Nova Music Lab, Ivrit Sheli and Christopher Rodríguez Portfolio |
+| Full-stack, Python and data persistence | Ivrit Sheli v2.13.0 with FastAPI/PostgreSQL; NovaFit v4.4.0 with Python/SQLite |
+| Data, accessibility and multilingual UX | Honest source-aware analytics; EN/ES/HE, RTL, keyboard and reduced-motion work |
+| Delivery discipline | 1530-test full-stack proof, Docker, CI, live deployments, bundle budgets and release checks |
+
+### Try one lesson
+
 **[Try Ivrit Sheli in English](https://ivrit-sheli.onrender.com/?collection=illustrated&volume=3&lang=en)** · 12 Hebrew words · No sign-in · **[לשיעור בעברית](https://ivrit-sheli.onrender.com/?collection=illustrated&volume=3&lang=he)**
 
 I built this app with React, FastAPI and PostgreSQL. Open **Example** under **חלון** (window) to read a sentence.
@@ -18,80 +58,7 @@ I built this app with React, FastAPI and PostgreSQL. Open **Example** under **ח
 
 I [load this artwork on demand](https://github.com/LiriothTeltanion/IvritSheli/blob/2235c0c8fcde63a99c592745d6eba2f8b4c1fad6/frontend/src/components/SemanticWordIllustration.tsx#L93-L128) so lesson one skips the download. [Playwright test](https://github.com/LiriothTeltanion/IvritSheli/blob/2235c0c8fcde63a99c592745d6eba2f8b4c1fad6/frontend/e2e/illustrated-collection.spec.ts#L85-L105) · First load may take a minute.
 
-[Websites](#-live-websites) · [Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Global](#-global-communication) · [Contact](#-contact)
-
-<picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />
-  <source media="(max-width: 640px)" srcset="./assets/profile-banner-mobile-animated.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-static.svg" />
-  <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />
-</picture>
-
-</div>
-
----
-
-## 🌐 Live websites
-
-<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
-    <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="Open my online portfolio: applications, a 27-second reel and CVs in Spanish, English and Hebrew, built with OpenAI Codex" />
-  </picture>
-</a>
-
-| Website | What it is | What I did |
-|---|---|---|
-| [My online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) | Trilingual ES/EN/HE landing page with my apps, reel and CVs | Concept and content, built with OpenAI Codex, Hebrew RTL, dark/light themes |
-| [Christopher Rodríguez — portfolio](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) | Bilingual EN/ES site for an English teacher, with a bootcamp finder | Design, React + TypeScript + Tailwind build, light/dark themes, accessibility and GitHub Pages delivery |
-| [Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/) | Interactive music-history museum that runs fully in the browser | Product design, React + TypeScript app, data visualizations, EN/ES/HE with right-to-left layout, automated tests |
-| [Jetstream89](https://liriothteltanion.github.io/Jetstream89/) | Retro-futuristic rock radio and music-discovery site | Concept, HTML/CSS/JavaScript build, bilingual interface and static deployment |
-
-<p align="center">
-  <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>
-  <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a>
-</p>
-
-<details><summary>3D portfolio · scenes and architectural tour</summary>
-<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Four WebGL scenes from the 3D portfolio" /></picture></a>
-  <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Five views of the Bat Yam concept home" /></picture></a></p>
-</details>
-
-### 🖼️ Gallery
-
-<p align="center">
-  <a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="32%" alt="Nova Music Lab showing artist territories and genre paths in the Living Artist Atlas, captured 2026-12-21" /></a>
-  <a href="https://ivrit-sheli.onrender.com"><img src="./assets/gallery/2026-12-21/ivrit-bird.jpg" width="32%" alt="Ivrit Sheli word art preview, original and revised bird card" /></a>
-  <a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="32%" alt="NovaFit 4.4 interactive sample week with daily steps and a missing record" /></a>
-  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-21/jetstream89.jpg" width="32%" alt="Jetstream89 rock radio with a studio microphone, listening room and playlist shortcuts, captured 2026-12-21" /></a>
-  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-21/herolo-weather.jpg" width="32%" alt="Herolo Weather showing a five-day forecast for Tel Aviv and a favorites control, captured 2026-12-21" /></a>
-  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-21/storytelling.jpg" width="32%" alt="Collaborative Stories sign-in screen with a theme switch and registration tab, captured 2026-12-21" /></a>
-</p>
-<p align="center">
-  <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, a 3D digital sculpture by Lirioth Teltanion inside my online portfolio: a glass lily over a night sea, captured 2026-12-17" /></a>
-  <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, the 3D virtual office for my AI agents that runs locally on my PC, shown in visit mode with desks, plants and a balcony, captured 2026-12-15" />
-</p>
-
-[🎧 Nova Music Lab live](https://liriothteltanion.github.io/NovaMusicLab/) · [א Ivrit Sheli live](https://ivrit-sheli.onrender.com)
-
 Built with AI-assisted tooling; I reviewed, tested and can explain every change.
-
----
-
-## ⚡ Recruiter snapshot
-
-I’m **Kevin Cusnir**, born in **San Cristóbal, Venezuela** and now based in **Beersheba, Israel**. I build React, TypeScript, Python and SQL products with accessible multilingual UX, data honesty and practical automation.
-
-> **Open to junior frontend, full-stack and creative-technology opportunities.** Best fit: a junior team with mentorship, real users, thoughtful review and room for structured creativity.
-
-| What I can prove publicly | Strongest evidence |
-|---|---|
-| React and TypeScript product work | Nova Music Lab, Ivrit Sheli and Christopher Rodríguez Portfolio |
-| Full-stack, Python and data persistence | Ivrit Sheli v2.13.0 with FastAPI/PostgreSQL; NovaFit v4.4.0 with Python/SQLite |
-| Data, accessibility and multilingual UX | Honest source-aware analytics; EN/ES/HE, RTL, keyboard and reduced-motion work |
-| Delivery discipline | 1530-test full-stack proof, Docker, CI, live deployments, bundle budgets and release checks |
-
-**Review path:** **30 seconds**: Read the snapshot and role positioning · **2 minutes**: Open Nova Music Lab and Ivrit Sheli · **5 minutes**: Inspect tests, CI, security architecture and recent releases · **15 minutes**: Run Ivrit Sheli or NovaFit, or explore the live music museum.
 
 ---
 
@@ -129,7 +96,7 @@ Five import families become one deduplicated, source-aware listening history. Mi
 
 </details>
 
-### א Ivrit Sheli
+### &lrm;א Ivrit Sheli
 
 **Status:** 2.13.0 published source release · staging demo on render-free · **Stack:** React 19 · TypeScript · FastAPI · Python · PostgreSQL 17 · SQLite · Alembic · Docker<br>
 **Problem → solution:** Hebrew learners need focused practice, progress and multilingual guidance without surrendering private study data or depending on a fragile cloud service. Published 2.13.0 source release: painted gouache settings for 157 of 165 paintable scenes, one family of animated adults across all 240 exact scenes, and profile-saved theme and language. Free Render staging for a private pilot.<br>
@@ -219,10 +186,10 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 
 ### 📚 Fullstack2026
 
-**Status:** Audited six-week learning archive · **Stack:** Python · JavaScript · TypeScript · Node.js · SQL<br>
-**Problem → solution:** Course exercises need context, progression and reproducible quality checks. A structured archive from Python and OOP through JavaScript, DOM, async workflows, TypeScript, Node and databases.<br>
-**Evidence:** Six curriculum weeks, 14 discoverable test files, CI, generated audits and transparently documented remaining quality gates · **Role signal:** Learning progression · problem solving · Git/PR discipline<br>
-[Fullstack2026 source](https://github.com/LiriothTeltanion/Fullstack2026)
+**Status:** Fourteen-week course archive · **Stack:** Python · JavaScript · TypeScript · React · Redux · Node.js · SQL<br>
+**Problem → solution:** Course exercises need context, progression and reproducible quality checks. One repository that follows my course from Python and OOP to JavaScript, TypeScript, SQL, Node.js, React and Redux.<br>
+**Evidence:** Fourteen course weeks, more than 100 automated test files, CI, and a list of the lint findings still open · **Role signal:** Learning progression · problem solving · Git/PR discipline<br>
+[Open Fullstack2026 live demo](https://kevincusnir.netlify.app) · [Fullstack2026 source](https://github.com/LiriothTeltanion/Fullstack2026)
 
 ---
 
@@ -234,16 +201,6 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
   <img src="./assets/engineering-orbit-animated.svg" width="100%" alt="Product engineering connects frontend, Python, data, accessibility, privacy, testing and delivery" />
 </picture>
 
-> Evidence counts come from the featured public projects and their documented quality pipelines.
-
-| Evidence across featured work | Count |
-|---|---:|
-| Featured products/case studies | **5** |
-| React or TypeScript projects | **4** |
-| Python evidence areas | **3** |
-| Multilingual/accessibility projects (including RTL) | **4** |
-| Automated quality pipelines | **4** |
-
 ### Core stack
 
 **Languages:** TypeScript · JavaScript · Python · SQL<br>
@@ -251,6 +208,49 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 **Backend & data:** Node.js · Express fundamentals · REST APIs · SQLite · PostgreSQL · FastAPI · Alembic · JSON / CSV<br>
 **Testing & quality:** Vitest · Testing Library · unittest · pytest · integration testing · structured logging · GitHub Actions · linting · data audits · bundle budgets<br>
 **Workflow:** Git · GitHub · Docker · Conventional Commits · README-first documentation · AI-assisted review with explicit verification
+
+---
+
+## 🌐 Live websites
+
+<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
+    <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="Open my online portfolio: applications, a 27-second reel and CVs in Spanish, English and Hebrew, built with OpenAI Codex" />
+  </picture>
+</a>
+
+- **[My online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)** — my apps, reel and CVs in ES/EN/HE. I wrote the concept and content; built with OpenAI Codex.
+- **[Christopher Rodríguez](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)** — a bilingual site for an English teacher. I designed and built it in React, TypeScript and Tailwind.
+- **[Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/)** — a listening-history museum that runs in the browser. I designed and built the React app and its charts.
+- **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site. I built it with HTML, CSS and JavaScript.
+
+<p align="center">
+  <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>
+  <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a>
+</p>
+
+<details><summary>3D portfolio · scenes and architectural tour</summary>
+<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Four WebGL scenes from the 3D portfolio" /></picture></a>
+  <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Five views of the Bat Yam concept home" /></picture></a></p>
+</details>
+
+### 🖼️ Gallery
+
+<p align="center">
+  <a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="32%" alt="Nova Music Lab showing artist territories and genre paths in the Living Artist Atlas, captured 2026-12-21" /></a>
+  <a href="https://ivrit-sheli.onrender.com"><img src="./assets/gallery/2026-12-21/ivrit-bird.jpg" width="32%" alt="Ivrit Sheli word art preview, original and revised bird card" /></a>
+  <a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="32%" alt="NovaFit 4.4 interactive sample week with daily steps and a missing record" /></a>
+  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-21/jetstream89.jpg" width="32%" alt="Jetstream89 rock radio with a studio microphone, listening room and playlist shortcuts, captured 2026-12-21" /></a>
+  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-21/herolo-weather.jpg" width="32%" alt="Herolo Weather showing a five-day forecast for Tel Aviv and a favorites control, captured 2026-12-21" /></a>
+  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-21/storytelling.jpg" width="32%" alt="Collaborative Stories sign-in screen with a theme switch and registration tab, captured 2026-12-21" /></a>
+</p>
+<p align="center">
+  <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, a 3D digital sculpture by Lirioth Teltanion inside my online portfolio: a glass lily over a night sea, captured 2026-12-17" /></a>
+  <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, the 3D virtual office for my AI agents that runs locally on my PC, shown in visit mode with desks, plants and a balcony, captured 2026-12-15" />
+</p>
+
+[🎧 Nova Music Lab live](https://liriothteltanion.github.io/NovaMusicLab/) · [א Ivrit Sheli live](https://ivrit-sheli.onrender.com)
 
 ---
 

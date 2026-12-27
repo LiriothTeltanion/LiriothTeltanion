@@ -5,6 +5,26 @@ The profile follows Semantic Versioning: major for a structural identity or
 presentation generation, minor for a contained feature or visual upgrade, and
 patch for a narrow correction.
 
+## [Unreleased]
+
+### Changed
+
+- **The profile now opens with the role.** The banner, the course at Developers
+  Institute and four project cards come first. The Hebrew lesson, the full
+  project sections and the engineering evidence follow. Live websites and the
+  gallery moved below them.
+- The live websites table is a list, because phones clipped its third column.
+- The review path and the table of project counts no longer appear in the
+  English READMEs. Their data stays in `profile.json`.
+
+### Fixed
+
+- **Fullstack2026 facts.** The profiles described six weeks and 14 test files.
+  The repository holds fourteen course weeks and more than 100 test files. All
+  three languages now say so and link to the exercise showcase.
+- The English Ivrit Sheli heading was aligned to the right because its first
+  letter is Hebrew. A left-to-right mark keeps it with the other headings.
+
 ## [2.14.0] — 2026-12-17 · Live Showcase Edition — release candidate
 
 ### Added
