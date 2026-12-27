@@ -1205,7 +1205,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             f"- **[Nova Music Lab]({projects[0]['demo']})** — a listening-history museum that runs in the browser. I designed and built the React app and its charts.",
             "- **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site. I built it with HTML, CSS and JavaScript.",
             '- **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)** — a seaside house you can walk through in the browser. Three.js and plain ES modules. [Source](https://github.com/LiriothTeltanion/CasaBatYam3D)',
-            '- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** — an offline password manager for the desktop. Python, Tkinter and SQLite, with 70 automated tests.',
+            '- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** — an offline password manager for the desktop. Python, Tkinter and SQLite, with 84 automated tests.',
             "",
             '<p align="center">',
             f'  <a href="{links['portfolio']}"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>',
