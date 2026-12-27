@@ -7,8 +7,12 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+## [2.15.0] — 2026-12-27 · Public Projects Edition — released
+
 ### Added
 
+- **Nova TV case study** in English, with short Spanish and Hebrew versions. Every
+  picture uses invented data.
 - **Nova DAW**, the browser music studio, with a picture that opens it, in
   English, Spanish and Hebrew.
 - **Casa Bat Yam 3D and PassKey**, two repositories that are now public, in

@@ -1,4 +1,4 @@
-<!-- profile-version: 2.14.0; release-tag: v2.14.0; release-title: Profile 2.14.0 — Live Showcase Edition -->
+<!-- profile-version: 2.15.0; release-tag: v2.15.0; release-title: Profile 2.15.0 — Public Projects Edition -->
 
 <a id="top"></a>
 <div align="center">
@@ -222,11 +222,11 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 
 - **[My online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)** — my apps, reel and CVs in ES/EN/HE. I wrote the concept and content; built with OpenAI Codex.
 - **[Christopher Rodríguez](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)** — a bilingual site for an English teacher, in React, TypeScript and Tailwind.
-- **[Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/)** — a listening-history museum. I designed and built it in React.
+- **[Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/)** — a listening-history museum in React.
 - **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site in HTML, CSS and JavaScript.
 - **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)** — a seaside house you can walk through. Three.js and plain ES modules. [Source](https://github.com/LiriothTeltanion/CasaBatYam3D)
 - **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** — an offline password manager for the desktop. Python, Tkinter and SQLite, with 88 automated tests.
-- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. JavaScript and Web Audio; Spanish interface. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio)
+- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. JavaScript and Web Audio; Spanish interface. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio) Private project: [Nova TV case study](./docs/case-studies/nova-tv.md)
 
 <p align="center"><a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>
   <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a> <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><img src="./assets/gallery/2026-12-27/casa-bat-yam-3d.jpg" width="49%" alt="Casa Bat Yam 3D from the street, with its garden, terrace and the sea behind" /></a> <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey unlocking a vault, finding an entry and copying its password with a countdown" /></picture></a> <a href="https://liriothteltanion.github.io/NovaDAW-Studio/"><img src="./assets/gallery/2026-12-27/nova-daw-demo-poster.jpg" width="49%" alt="Nova DAW playing a synthwave pattern, adding tom hits, then opening the piano roll and the mixer" /></a>

@@ -1,16 +1,16 @@
 {
-  "profile_version": "2.14.0",
+  "profile_version": "2.15.0",
   "release": {
-    "title": "Profile 2.14.0 — Live Showcase Edition",
-    "tag": "v2.14.0",
-    "status": "release-candidate",
-    "prepared_on": "2026-12-17",
-    "baseline": "Profile 2.13.0 — Cyborg Edition",
-    "summary": "A content refresh. The live websites section adds Kevin's online portfolio and shows fresh screenshots of it and of the Christopher Rodríguez portfolio, and the Christopher entry describes its 1.4.0 release.",
+    "title": "Profile 2.15.0 — Public Projects Edition",
+    "tag": "v2.15.0",
+    "status": "released",
+    "prepared_on": "2026-12-27",
+    "baseline": "Profile 2.14.0 — Live Showcase Edition",
+    "summary": "The profile opens with the role and the main projects, and adds Casa Bat Yam 3D, PassKey, Nova DAW and a Nova TV case study.",
     "focus": [
-      "The online portfolio joins the live websites table, which now lists four sites",
-      "New screenshots of the online portfolio and the Christopher Rodríguez portfolio, captured from the live sites on 2026-12-16, in the English, Spanish and Hebrew profiles",
-      "The Christopher Rodríguez entry names its program finder and its one URL per language"
+      "Three repositories that are now public join the project list: Casa Bat Yam 3D, PassKey and Nova DAW",
+      "A Nova TV case study explains the problem, the design and two hard bugs, with invented data in every picture",
+      "The banner, the course and four project cards come before the longer sections"
     ],
     "public_data_boundary": "Only public repository facts, deterministic or synthetic demonstration visuals and reviewed sanitized live captures are included; no private learning history, wellness history, runtime database record, secret, provider credential or personal export is published."
   },

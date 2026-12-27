@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.14.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.4.0 -->
+<!-- canonical-project-facts: profile=2.15.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.4.0 -->
 
 [English](./README.md) · **Español** · [עברית](./PROFILE_HE.md)
 
@@ -45,6 +45,7 @@ Capturas tomadas de los sitios publicados el 2026-12-16.
 - **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)**: una casa junto al mar que se recorre en el navegador. Three.js y módulos ES sin compilación. [Código](https://github.com/LiriothTeltanion/CasaBatYam3D)
 - **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)**: un gestor de contraseñas de escritorio que funciona sin conexión. Python, Tkinter y SQLite, con 88 pruebas automáticas.
 - **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)**: un estudio de música en el navegador, con batería, piano roll, mezclador y exportación a WAV o MIDI. JavaScript y Web Audio. [Código](https://github.com/LiriothTeltanion/NovaDAW-Studio)
+- **[Nova TV](./docs/case-studies/nova-tv.md#español)**: la pantalla de inicio de mi propia Android TV. Caso de estudio con datos de ejemplo.
 
 <p align="center">
   <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><img src="./assets/gallery/2026-12-27/casa-bat-yam-3d.jpg" width="49%" alt="Casa Bat Yam 3D vista desde la calle, con su jardín, su terraza y el mar detrás" /></a>
