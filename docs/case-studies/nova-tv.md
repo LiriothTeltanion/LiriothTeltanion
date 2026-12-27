@@ -12,7 +12,7 @@ I started it on 23 October 2026 and use it every day. This page describes versio
 
 ## The problem
 
-The standard launcher put advertising and apps I never use first. I wanted a television that tells me what is next today, from the sofa, with six buttons.
+A television launcher is a list of apps. This one had to show the day at a glance too: reminders, a daily tip, radio and TV channels. Everything has to be readable from the sofa and work with the arrows on the remote.
 
 ## What I built
 
