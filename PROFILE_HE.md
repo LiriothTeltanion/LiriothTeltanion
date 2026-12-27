@@ -47,7 +47,7 @@
 ### פרויקטים נוספים
 
 - **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)**: בית ליד הים שאפשר ללכת בו בדפדפן. Three.js ומודולי ES ללא שלב בנייה. [קוד המקור](https://github.com/LiriothTeltanion/CasaBatYam3D)
-- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)**: מנהל סיסמאות לשולחן העבודה שפועל ללא חיבור לרשת. Python, Tkinter ו־SQLite, עם 84 בדיקות אוטומטיות.
+- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)**: מנהל סיסמאות לשולחן העבודה שפועל ללא חיבור לרשת. Python, Tkinter ו־SQLite, עם 88 בדיקות אוטומטיות.
 
 <p align="center">
   <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><img src="./assets/gallery/2026-12-27/casa-bat-yam-3d.jpg" width="49%" alt="Casa Bat Yam 3D במבט מהרחוב, עם הגינה, המרפסת והים מאחור" /></a>

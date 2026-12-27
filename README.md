@@ -225,7 +225,7 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 - **[Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/)** — a listening-history museum that runs in the browser. I designed and built the React app and its charts.
 - **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site. I built it with HTML, CSS and JavaScript.
 - **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)** — a seaside house you can walk through in the browser. Three.js and plain ES modules. [Source](https://github.com/LiriothTeltanion/CasaBatYam3D)
-- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** — an offline password manager for the desktop. Python, Tkinter and SQLite, with 84 automated tests.
+- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** — an offline password manager for the desktop. Python, Tkinter and SQLite, with 88 automated tests.
 
 <p align="center">
   <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>
