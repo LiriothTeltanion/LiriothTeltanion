@@ -48,10 +48,12 @@
 
 - **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)**: בית ליד הים שאפשר ללכת בו בדפדפן. Three.js ומודולי ES ללא שלב בנייה. [קוד המקור](https://github.com/LiriothTeltanion/CasaBatYam3D)
 - **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)**: מנהל סיסמאות לשולחן העבודה שפועל ללא חיבור לרשת. Python, Tkinter ו־SQLite, עם 88 בדיקות אוטומטיות.
+- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)**: אולפן מוזיקה בדפדפן עם תופים, piano roll, מיקסר וייצוא ל־WAV או ל־MIDI. JavaScript ו־Web Audio; הממשק בספרדית. [קוד המקור](https://github.com/LiriothTeltanion/NovaDAW-Studio)
 
 <p align="center">
   <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><img src="./assets/gallery/2026-12-27/casa-bat-yam-3d.jpg" width="49%" alt="Casa Bat Yam 3D במבט מהרחוב, עם הגינה, המרפסת והים מאחור" /></a>
   <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey פותח כספת, מוצא רשומה ומעתיק את הסיסמה עם ספירה לאחור" /></picture></a>
+  <a href="https://liriothteltanion.github.io/NovaDAW-Studio/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/nova-daw-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/nova-daw-demo.gif" width="49%" alt="Nova DAW מנגן תבנית synthwave, מוסיף תופי טאם ופותח את ה־piano roll ואת המיקסר" /></picture></a>
 </p>
 
 <details><summary>תיק עבודות בתלת־ממד: סצנות והגרסה הראשונה של הבית</summary>
