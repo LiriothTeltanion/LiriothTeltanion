@@ -100,8 +100,9 @@ Caso de colaboración real: portafolio bilingüe React/TypeScript para un educad
 
 ### 📚 Fullstack2026
 
-Archivo auditado de seis semanas que conserva la progresión desde Python y programación orientada a objetos hasta JavaScript, DOM, asincronía, TypeScript, Node.js, SQL y bases de datos. Sus informes hacen visibles tanto 14 archivos de pruebas detectables como los controles de calidad todavía pendientes; es evidencia de aprendizaje, no un producto presentado como terminado.
+Repositorio de mi curso en Developers Institute: catorce semanas, desde Python y programación orientada a objetos hasta JavaScript, TypeScript, SQL, Node.js, React y Redux. Tiene más de 100 archivos de pruebas automatizadas y muestra los avisos de calidad que siguen abiertos.
 
+- [Muestra de ejercicios](https://kevincusnir.netlify.app)
 - [Repositorio](https://github.com/LiriothTeltanion/Fullstack2026)
 
 ## Fortalezas comprobables

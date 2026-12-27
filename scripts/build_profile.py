@@ -1004,6 +1004,74 @@ def _render_public_lesson(ivrit: Mapping[str, Any]) -> list[str]:
     ]
 
 
+def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
+    """Render four linked project cards for the one-minute recruiter scan.
+
+    Counts come from the synchronized manifests, so a card cannot keep an old
+    test total after the matching project section changes.
+    """
+    by_name = {project["name"]: project for project in projects}
+    ivrit_tests = by_name["Ivrit Sheli"]["release_evidence"]["total_tests"]
+    novafit_tests = by_name["NovaFit"]["portfolio_sync"]["automated_tests_discovered"]
+    cards = (
+        (
+            "Nova Music Lab",
+            "gallery/2026-12-21/nova-music-lab.jpg",
+            "Nova Music Lab showing the Living Artist Atlas",
+            "Turn a listening history into a private museum.",
+            "React · TypeScript · IndexedDB · Playwright",
+        ),
+        (
+            "Ivrit Sheli",
+            "gallery/2026-12-21/ivrit-sheli.jpg",
+            "Ivrit Sheli showing a Hebrew practice screen",
+            "Learn Hebrew through illustrated everyday scenes.",
+            f"React · FastAPI · PostgreSQL · {ivrit_tests} tests",
+        ),
+        (
+            "NovaFit",
+            "gallery/2026-12-21/novafit-week.png",
+            "NovaFit sample week with daily steps",
+            "Track daily habits in a private Windows app.",
+            f"Python · Tkinter · SQLite · {novafit_tests} tests",
+        ),
+        (
+            "Christopher Rodríguez Portfolio",
+            "live-websites/2026-12-16/christopher-en-light.jpg",
+            "Christopher Rodríguez portfolio home page",
+            "A bilingual site for an English teacher.",
+            "React · TypeScript · Tailwind CSS",
+        ),
+    )
+    lines = []
+    for index, (name, image, alt, purpose, proof) in enumerate(cards):
+        project = by_name[name]
+        target = project.get("demo") or project["source"]
+        if index % 2 == 0:
+            lines.append("<tr>" if index else "<table><tr>")
+        code = f'<a href="{project["source"]}">Code</a>'
+        links = f'<a href="{target}">Open</a> · {code}' if project.get("demo") else code
+        # One line per cell: GitHub renders it the same and the README keeps
+        # its structural line budget for content.
+        lines.append(
+            f'<td width="50%" valign="top"><a href="{target}">'
+            f'<img src="./assets/{image}" width="100%" alt="{alt}" /></a><br>'
+            f"<strong>{name}</strong><br>{purpose}<br><sub>{proof}</sub><br>{links}</td>"
+        )
+        if index % 2 == 1:
+            lines.append("</tr>")
+    course = by_name["Fullstack2026"]
+    lines.extend(
+        [
+            "</table>",
+            "",
+            f"**Coursework:** [Fullstack2026]({course['source']}) holds fourteen weeks of exercises, from Python to React and Redux.",
+            "",
+        ]
+    )
+    return lines
+
+
 def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
     """Render the complete recruiter-facing Markdown profile.
 
@@ -1029,7 +1097,6 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
     profile_version = data["profile_version"]
     projects = data["projects"]
     release = data["release"]
-    review_path = data["review_path"]
     skills = data["skills"]
     novafit = next(project for project in projects if project["name"] == "NovaFit")
     ivrit = next(project for project in projects if project["name"] == "Ivrit Sheli")
@@ -1037,10 +1104,6 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
     ivrit_header_label = "א Ivrit Sheli live" if ivrit.get("demo") else "א Ivrit Sheli"
     novafit_sync = novafit["portfolio_sync"]
     novafit_version = novafit_sync["version"]
-    fast_review = " · ".join(
-        f"**{item['time']}**: {item['action']}" for item in review_path
-    )
-
     lines: list[str] = [
         (
             f"<!-- profile-version: {profile_version}; release-tag: {release['tag']}; "
@@ -1054,9 +1117,6 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         "",
         f"**{identity['location']}** · [Portfolio]({links['portfolio']}) · [English CV]({links['cv_en']}) · [LinkedIn]({links['linkedin']}) · [Email Kevin]({links['email']}) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)",
         "",
-        *_render_public_lesson(ivrit),
-        "[Websites](#-live-websites) · [Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Global](#-global-communication) · [Contact](#-contact)",
-        "",
         "<picture>",
         '  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />',
         '  <source media="(max-width: 640px)" srcset="./assets/profile-banner-mobile-animated.svg" />',
@@ -1064,63 +1124,19 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         '  <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />',
         "</picture>",
         "",
+        "[Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Websites](#-live-websites) · [Global](#-global-communication) · [Contact](#-contact)",
+        "",
         "</div>",
-        "",
-        "---",
-        "",
-        "## 🌐 Live websites",
-        "",
-        f'<a href="{links['portfolio']}">',
-        "  <picture>",
-        '    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />',
-        '    <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="Open my online portfolio: applications, a 27-second reel and CVs in Spanish, English and Hebrew, built with OpenAI Codex" />',
-        "  </picture>",
-        "</a>",
-        "",
-        "| Website | What it is | What I did |",
-        "|---|---|---|",
-        f"| [My online portfolio]({links['portfolio']}) | Trilingual ES/EN/HE landing page with my apps, reel and CVs | Concept and content, built with OpenAI Codex, Hebrew RTL, dark/light themes |",
-        "| [Christopher Rodríguez — portfolio](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) | Bilingual EN/ES site for an English teacher, with a bootcamp finder | Design, React + TypeScript + Tailwind build, light/dark themes, accessibility and GitHub Pages delivery |",
-        f"| [Nova Music Lab]({projects[0]['demo']}) | Interactive music-history museum that runs fully in the browser | Product design, React + TypeScript app, data visualizations, EN/ES/HE with right-to-left layout, automated tests |",
-        "| [Jetstream89](https://liriothteltanion.github.io/Jetstream89/) | Retro-futuristic rock radio and music-discovery site | Concept, HTML/CSS/JavaScript build, bilingual interface and static deployment |",
-        "",
-        '<p align="center">',
-        f'  <a href="{links['portfolio']}"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>',
-        '  <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a>',
-        "</p>",
-        "",
-        '<details><summary>3D portfolio · scenes and architectural tour</summary>',
-        '<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Four WebGL scenes from the 3D portfolio" /></picture></a>',
-        '  <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Five views of the Bat Yam concept home" /></picture></a></p>',
-        '</details>',
-        '',
-        "### 🖼️ Gallery",
-        "",
-        '<p align="center">',
-        f'  <a href="{projects[0]['demo']}"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="32%" alt="Nova Music Lab showing artist territories and genre paths in the Living Artist Atlas, captured 2026-12-21" /></a>',
-        f'  <a href="{ivrit_header_url}"><img src="./assets/gallery/2026-12-21/ivrit-bird.jpg" width="32%" alt="Ivrit Sheli word art preview, original and revised bird card" /></a>',
-        f'  <a href="{novafit['demo']}"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="32%" alt="NovaFit 4.4 interactive sample week with daily steps and a missing record" /></a>',
-        '  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-21/jetstream89.jpg" width="32%" alt="Jetstream89 rock radio with a studio microphone, listening room and playlist shortcuts, captured 2026-12-21" /></a>',
-        '  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-21/herolo-weather.jpg" width="32%" alt="Herolo Weather showing a five-day forecast for Tel Aviv and a favorites control, captured 2026-12-21" /></a>',
-        '  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-21/storytelling.jpg" width="32%" alt="Collaborative Stories sign-in screen with a theme switch and registration tab, captured 2026-12-21" /></a>',
-        "</p>",
-        '<p align="center">',
-        f'  <a href="{links['portfolio']}"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, a 3D digital sculpture by Lirioth Teltanion inside my online portfolio: a glass lily over a night sea, captured 2026-12-17" /></a>',
-        '  <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, the 3D virtual office for my AI agents that runs locally on my PC, shown in visit mode with desks, plants and a balcony, captured 2026-12-15" />',
-        "</p>",
-        "",
-        f"[🎧 Nova Music Lab live]({projects[0]['demo']}) · [{ivrit_header_label}]({ivrit_header_url})",
-        "",
-        "Built with AI-assisted tooling; I reviewed, tested and can explain every change.",
         "",
         "---",
         "",
         "## ⚡ Recruiter snapshot",
         "",
-        f"I’m **{identity['name']}**, born in **{identity['birthplace']}** and now based in **{identity['location']}**. {identity['positioning']}",
+        f"I’m **{identity['name']}**, born in **{identity['birthplace']}** and now based in **{identity['location']}**. {identity['positioning']} I study **{data['education']['program']}** ({data['education']['period']}).",
         "",
         f"> **{identity['availability']}.** Best fit: a junior team with mentorship, real users, thoughtful review and room for structured creativity.",
         "",
+        *_render_project_cards(projects),
         "| What I can prove publicly | Strongest evidence |",
         "|---|---|",
         "| React and TypeScript product work | Nova Music Lab, Ivrit Sheli and Christopher Rodríguez Portfolio |",
@@ -1128,7 +1144,10 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         "| Data, accessibility and multilingual UX | Honest source-aware analytics; EN/ES/HE, RTL, keyboard and reduced-motion work |",
         f"| Delivery discipline | {ivrit['release_evidence']['total_tests']}-test full-stack proof, Docker, CI, live deployments, bundle budgets and release checks |",
         "",
-        f"**Review path:** {fast_review}.",
+        "### א Try one lesson",
+        "",
+        *_render_public_lesson(ivrit),
+        "Built with AI-assisted tooling; I reviewed, tested and can explain every change.",
         "",
         "---",
         "",
@@ -1157,18 +1176,11 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             '  <img src="./assets/engineering-orbit-animated.svg" width="100%" alt="Product engineering connects frontend, Python, data, accessibility, privacy, testing and delivery" />',
             "</picture>",
             "",
-            "> Evidence counts come from the featured public projects and their documented quality pipelines.",
-            "",
-            "| Evidence across featured work | Count |",
-            "|---|---:|",
         ]
     )
-    for item in data["evidence_counts"]:
-        lines.append(f"| {item['label']} | **{item['value']}** |")
 
     lines.extend(
         [
-            "",
             "### Core stack",
             "",
             f"**Languages:** {_join(skills['languages'])}<br>",
@@ -1176,6 +1188,49 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             f"**Backend & data:** {_join(skills['backend_data'])}<br>",
             f"**Testing & quality:** {_join(skills['quality'])}<br>",
             f"**Workflow:** {_join(skills['workflow'])}",
+            "",
+            "---",
+            "",
+            "## 🌐 Live websites",
+            "",
+            f'<a href="{links['portfolio']}">',
+            "  <picture>",
+            '    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />',
+            '    <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="Open my online portfolio: applications, a 27-second reel and CVs in Spanish, English and Hebrew, built with OpenAI Codex" />',
+            "  </picture>",
+            "</a>",
+            "",
+            f"- **[My online portfolio]({links['portfolio']})** — my apps, reel and CVs in ES/EN/HE. I wrote the concept and content; built with OpenAI Codex.",
+            "- **[Christopher Rodríguez](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)** — a bilingual site for an English teacher. I designed and built it in React, TypeScript and Tailwind.",
+            f"- **[Nova Music Lab]({projects[0]['demo']})** — a listening-history museum that runs in the browser. I designed and built the React app and its charts.",
+            "- **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site. I built it with HTML, CSS and JavaScript.",
+            "",
+            '<p align="center">',
+            f'  <a href="{links['portfolio']}"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>',
+            '  <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a>',
+            "</p>",
+            "",
+            '<details><summary>3D portfolio · scenes and architectural tour</summary>',
+            '<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Four WebGL scenes from the 3D portfolio" /></picture></a>',
+            '  <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Five views of the Bat Yam concept home" /></picture></a></p>',
+            '</details>',
+            '',
+            "### 🖼️ Gallery",
+            "",
+            '<p align="center">',
+            f'  <a href="{projects[0]['demo']}"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="32%" alt="Nova Music Lab showing artist territories and genre paths in the Living Artist Atlas, captured 2026-12-21" /></a>',
+            f'  <a href="{ivrit_header_url}"><img src="./assets/gallery/2026-12-21/ivrit-bird.jpg" width="32%" alt="Ivrit Sheli word art preview, original and revised bird card" /></a>',
+            f'  <a href="{novafit['demo']}"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="32%" alt="NovaFit 4.4 interactive sample week with daily steps and a missing record" /></a>',
+            '  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-21/jetstream89.jpg" width="32%" alt="Jetstream89 rock radio with a studio microphone, listening room and playlist shortcuts, captured 2026-12-21" /></a>',
+            '  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-21/herolo-weather.jpg" width="32%" alt="Herolo Weather showing a five-day forecast for Tel Aviv and a favorites control, captured 2026-12-21" /></a>',
+            '  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-21/storytelling.jpg" width="32%" alt="Collaborative Stories sign-in screen with a theme switch and registration tab, captured 2026-12-21" /></a>',
+            "</p>",
+            '<p align="center">',
+            f'  <a href="{links['portfolio']}"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, a 3D digital sculpture by Lirioth Teltanion inside my online portfolio: a glass lily over a night sea, captured 2026-12-17" /></a>',
+            '  <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, the 3D virtual office for my AI agents that runs locally on my PC, shown in visit mode with desks, plants and a balcony, captured 2026-12-15" />',
+            "</p>",
+            "",
+            f"[🎧 Nova Music Lab live]({projects[0]['demo']}) · [{ivrit_header_label}]({ivrit_header_url})",
             "",
             "---",
             "",

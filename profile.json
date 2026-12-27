@@ -245,13 +245,13 @@
     {
       "name": "Fullstack2026",
       "icon": "📚",
-      "status": "Audited six-week learning archive",
+      "status": "Fourteen-week course archive",
       "problem": "Course exercises need context, progression and reproducible quality checks.",
-      "solution": "A structured archive from Python and OOP through JavaScript, DOM, async workflows, TypeScript, Node and databases.",
-      "stack": "Python · JavaScript · TypeScript · Node.js · SQL",
-      "evidence": "Six curriculum weeks, 14 discoverable test files, CI, generated audits and transparently documented remaining quality gates",
+      "solution": "One repository that follows my course from Python and OOP to JavaScript, TypeScript, SQL, Node.js, React and Redux.",
+      "stack": "Python · JavaScript · TypeScript · React · Redux · Node.js · SQL",
+      "evidence": "Fourteen course weeks, more than 100 automated test files, CI, and a list of the lint findings still open",
       "source": "https://github.com/LiriothTeltanion/Fullstack2026",
-      "demo": null,
+      "demo": "https://kevincusnir.netlify.app",
       "role_signal": "Learning progression · problem solving · Git/PR discipline",
       "highlights": [
         "Python and OOP foundations",
