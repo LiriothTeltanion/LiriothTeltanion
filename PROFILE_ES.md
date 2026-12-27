@@ -40,7 +40,17 @@ Cuatro sitios que puedes abrir ahora mismo, construidos y publicados por mí:
 
 Capturas tomadas de los sitios publicados el 2026-12-16.
 
-<details><summary>Portafolio 3D · escenas y recorrido arquitectónico</summary>
+### Más proyectos
+
+- **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)**: una casa junto al mar que se recorre en el navegador. Three.js y módulos ES sin compilación. [Código](https://github.com/LiriothTeltanion/CasaBatYam3D)
+- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)**: un gestor de contraseñas de escritorio que funciona sin conexión. Python, Tkinter y SQLite, con 70 pruebas automáticas.
+
+<p align="center">
+  <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/casa-bat-yam-walk-poster.jpg" /><img src="./assets/gallery/2026-12-27/casa-bat-yam-walk.gif" width="49%" alt="Paseo por la casa en 3D de Bat Yam: calle, salón, cocina y terraza" /></picture></a>
+  <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey abre una bóveda, busca una entrada y copia su contraseña con cuenta atrás" /></picture></a>
+</p>
+
+<details><summary>Portafolio 3D · escenas y primera versión de la casa</summary>
 <p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Cuatro escenas del portafolio 3D" /></picture></a>
   <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Cinco vistas de la casa conceptual de Bat Yam" /></picture></a></p>
 </details>

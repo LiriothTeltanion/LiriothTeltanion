@@ -7,6 +7,12 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+### Added
+
+- **Casa Bat Yam 3D and PassKey**, two repositories that are now public, with a
+  short recording and a still image each, in English, Spanish and Hebrew. The
+  first version of the house stays in the collapsed 3D section.
+
 ### Changed
 
 - **The profile now opens with the role.** The banner, the course at Developers
