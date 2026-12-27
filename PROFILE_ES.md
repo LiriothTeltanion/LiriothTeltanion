@@ -43,7 +43,7 @@ Capturas tomadas de los sitios publicados el 2026-12-16.
 ### Más proyectos
 
 - **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)**: una casa junto al mar que se recorre en el navegador. Three.js y módulos ES sin compilación. [Código](https://github.com/LiriothTeltanion/CasaBatYam3D)
-- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)**: un gestor de contraseñas de escritorio que funciona sin conexión. Python, Tkinter y SQLite, con 84 pruebas automáticas.
+- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)**: un gestor de contraseñas de escritorio que funciona sin conexión. Python, Tkinter y SQLite, con 88 pruebas automáticas.
 
 <p align="center">
   <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><img src="./assets/gallery/2026-12-27/casa-bat-yam-3d.jpg" width="49%" alt="Casa Bat Yam 3D vista desde la calle, con su jardín, su terraza y el mar detrás" /></a>
