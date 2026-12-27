@@ -46,7 +46,7 @@ Capturas tomadas de los sitios publicados el 2026-12-16.
 - **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)**: un gestor de contraseñas de escritorio que funciona sin conexión. Python, Tkinter y SQLite, con 70 pruebas automáticas.
 
 <p align="center">
-  <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/casa-bat-yam-walk-poster.jpg" /><img src="./assets/gallery/2026-12-27/casa-bat-yam-walk.gif" width="49%" alt="Paseo por la casa en 3D de Bat Yam: calle, salón, cocina y terraza" /></picture></a>
+  <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><img src="./assets/gallery/2026-12-27/casa-bat-yam-3d.jpg" width="49%" alt="Casa Bat Yam 3D vista desde la calle, con su jardín, su terraza y el mar detrás" /></a>
   <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey abre una bóveda, busca una entrada y copia su contraseña con cuenta atrás" /></picture></a>
 </p>
 

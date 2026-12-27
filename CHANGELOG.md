@@ -9,9 +9,10 @@ patch for a narrow correction.
 
 ### Added
 
-- **Casa Bat Yam 3D and PassKey**, two repositories that are now public, with a
-  short recording and a still image each, in English, Spanish and Hebrew. The
-  first version of the house stays in the collapsed 3D section.
+- **Casa Bat Yam 3D and PassKey**, two repositories that are now public, in
+  English, Spanish and Hebrew. The house has a picture that opens it, and
+  PassKey has a short recording. The first version of the house stays in the
+  collapsed 3D section.
 
 ### Changed
 
