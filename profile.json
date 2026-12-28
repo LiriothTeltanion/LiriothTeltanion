@@ -1,11 +1,11 @@
 {
-  "profile_version": "2.15.0",
+  "profile_version": "2.15.1",
   "release": {
-    "title": "Profile 2.15.0 — Public Projects Edition",
-    "tag": "v2.15.0",
+    "title": "Profile 2.15.1 — Public Projects Edition",
+    "tag": "v2.15.1",
     "status": "released",
-    "prepared_on": "2026-12-27",
-    "baseline": "Profile 2.14.0 — Live Showcase Edition",
+    "prepared_on": "2026-12-28",
+    "baseline": "Profile 2.15.0 — Public Projects Edition",
     "summary": "The profile opens with the role and the main projects, and adds Casa Bat Yam 3D, PassKey, Nova DAW and a Nova TV case study.",
     "focus": [
       "Three repositories that are now public join the project list: Casa Bat Yam 3D, PassKey and Nova DAW",
