@@ -7,6 +7,13 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+## [2.15.1] — 2026-12-28 · Public Projects Edition — released
+
+### Changed
+
+- The Nova DAW picture shows the recorded violin section on its stage instead of the
+  0.4.0 editor, in the English, Spanish and Hebrew profiles.
+
 ## [2.15.0] — 2026-12-27 · Public Projects Edition — released
 
 ### Added
