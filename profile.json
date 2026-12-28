@@ -186,11 +186,12 @@
       "problem": "Daily wellness data should remain portable, understandable and private.",
       "solution": "A local-first Windows wellness intelligence studio with isolated profiles, English, Spanish and Hebrew RTL, efficient motion, explainable analytics, complete verified backups and one-click self-repair.",
       "stack": "Python · Tkinter · SQLite · Requests · Faker · Matplotlib",
-      "evidence": "141 discovered automated tests, 12 themes, EN/ES/HE RTL UX, verified complete backups, 68 public visual assets, one-click verification and strict release audit",
+      "evidence": "161 discovered automated tests, 12 themes, EN/ES/HE RTL UX, verified complete backups, 70 public visual assets, one-click verification and strict release audit",
       "source": "https://github.com/LiriothTeltanion/NovaFit",
       "demo": "https://liriothteltanion.github.io/NovaFit/",
       "role_signal": "Python application architecture · desktop UX · SQLite migrations · i18n/RTL · analytics · release engineering",
       "highlights": [
+        "Browser journal with IndexedDB storage and an in-memory demo",
         "Interactive seven-day journal with editable dates and gap-aware totals",
         "Multi-profile SQLite isolation",
         "Hebrew right-to-left interface",
@@ -217,10 +218,10 @@
         "source": "https://raw.githubusercontent.com/LiriothTeltanion/NovaFit/main/portfolio/project.json",
         "version": "4.4.0",
         "theme_count": 12,
-        "automated_tests_discovered": 141,
+        "automated_tests_discovered": 161,
         "verification_command": "VERIFY_ALL.bat",
         "release_audit": "python tools/package_audit.py --strict-distribution",
-        "asset_count": 68,
+        "asset_count": 70,
         "live_demo": "https://liriothteltanion.github.io/NovaFit/"
       }
     },

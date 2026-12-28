@@ -99,7 +99,7 @@ Ejemplo full-stack: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + Fas
 
 ### 💙 NovaFit
 
-NovaFit 4.4 es una aplicación local de escritorio y terminal con Python, Tkinter y SQLite. Incluye cuatro espacios de analítica —Command Center, Trend Lab, Consistency Map y Training Atlas—, 141 pruebas automatizadas, perfiles aislados, interfaz EN/ES/HE con RTL en hebreo, doce temas, Sport & Data Coach, reportes portátiles, migración segura, distribución para Windows y una vitrina PWA instalable en GitHub Pages. La web usa exclusivamente datos demostrativos y no lee ni publica el historial personal del escritorio.
+NovaFit 4.4 es una aplicación local de escritorio y terminal con Python, Tkinter y SQLite. Incluye cuatro espacios de analítica —Command Center, Trend Lab, Consistency Map y Training Atlas—, 161 pruebas automatizadas, perfiles aislados, interfaz EN/ES/HE con RTL en hebreo, doce temas, Sport & Data Coach, reportes portátiles, migración segura, distribución para Windows y una vitrina PWA instalable en GitHub Pages. La web usa exclusivamente datos demostrativos y no lee ni publica el historial personal del escritorio.
 
 - [Abrir demo web instalable](https://liriothteltanion.github.io/NovaFit/)
 - [Código fuente](https://github.com/LiriothTeltanion/NovaFit)

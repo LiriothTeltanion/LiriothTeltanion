@@ -31,7 +31,7 @@ I’m **Kevin Cusnir**, born in **San Cristóbal, Venezuela** and now based in *
 <td width="50%" valign="top"><a href="https://ivrit-sheli.onrender.com"><img src="./assets/ivrit-sheli-2130-today-desktop.png" width="100%" alt="Ivrit Sheli Today screen in English with a Hebrew word card" /></a><br><strong>Ivrit Sheli</strong><br>Learn Hebrew through illustrated everyday scenes.<br><sub>React · FastAPI · PostgreSQL · 1530 tests</sub><br><a href="https://ivrit-sheli.onrender.com">Open</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli">Code</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="100%" alt="NovaFit sample week with daily steps" /></a><br><strong>NovaFit</strong><br>Track daily habits in a private Windows app.<br><sub>Python · Tkinter · SQLite · 141 tests</sub><br><a href="https://liriothteltanion.github.io/NovaFit/">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaFit">Code</a></td>
+<td width="50%" valign="top"><a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="100%" alt="NovaFit sample week with daily steps" /></a><br><strong>NovaFit</strong><br>Track daily habits in a private Windows app.<br><sub>Python · Tkinter · SQLite · 161 tests</sub><br><a href="https://liriothteltanion.github.io/NovaFit/">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaFit">Code</a></td>
 <td width="50%" valign="top"><a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" width="100%" alt="Christopher Rodríguez portfolio home page" /></a><br><strong>Christopher Rodríguez Portfolio</strong><br>A bilingual site for an English teacher.<br><sub>React · TypeScript · Tailwind CSS</sub><br><a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/">Open</a> · <a href="https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline">Code</a></td>
 </tr>
 </table>
@@ -126,7 +126,7 @@ Five import families become one deduplicated, source-aware listening history. Mi
 
 **Status:** Active v4.4.0 local-first desktop product · **Stack:** Python · Tkinter · SQLite · Requests · Faker · Matplotlib<br>
 **Problem → solution:** Daily wellness data should remain portable, understandable and private. A local-first Windows wellness intelligence studio with isolated profiles, English, Spanish and Hebrew RTL, efficient motion, explainable analytics, complete verified backups and one-click self-repair.<br>
-**Evidence:** 141 discovered automated tests, 12 themes, EN/ES/HE RTL UX, verified complete backups, 68 public visual assets, one-click verification and strict release audit · **Role signal:** Python application architecture · desktop UX · SQLite migrations · i18n/RTL · analytics · release engineering<br>
+**Evidence:** 161 discovered automated tests, 12 themes, EN/ES/HE RTL UX, verified complete backups, 70 public visual assets, one-click verification and strict release audit · **Role signal:** Python application architecture · desktop UX · SQLite migrations · i18n/RTL · analytics · release engineering<br>
 [Open NovaFit live demo](https://liriothteltanion.github.io/NovaFit/) · [NovaFit source](https://github.com/LiriothTeltanion/NovaFit)
 
 <picture>
@@ -147,7 +147,7 @@ Five import families become one deduplicated, source-aware listening history. Mi
 
 **Manifest-backed product summary:** A local-first Windows wellness intelligence studio with isolated profiles, English, Spanish and Hebrew RTL, efficient motion, explainable analytics, complete verified backups and one-click self-repair.
 
-**Source manifest v4.4.0:** 141 discovered automated tests · 12 themes · 68 public visual assets · EN/ES/HE with Hebrew RTL · complete verified backups · installable static showcase. Windows builds may lag behind.
+**Source manifest v4.4.0:** 161 discovered automated tests · 12 themes · 70 public visual assets · EN/ES/HE with Hebrew RTL · complete verified backups · installable static showcase. Windows builds may lag behind.
 
 <a href="./assets/analytics-training-atlas.png"><img src="./assets/analytics-training-atlas.png" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>
 
@@ -173,7 +173,7 @@ Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demo
 
 Each profile owns isolated records, goals, language, theme and activity preferences. English and Spanish use LTR; Hebrew moves the shell to RTL. Suggestions expose data confidence and reasons while avoiding medical claims.
 
-The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, runs 141 discovered automated tests, preserves an existing user database in workspace mode, and uses `VERIFY_ALL.bat` plus `python tools/package_audit.py --strict-distribution` for reproducible verification and clean downloadable releases.
+The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, runs 161 discovered automated tests, preserves an existing user database in workspace mode, and uses `VERIFY_ALL.bat` plus `python tools/package_audit.py --strict-distribution` for reproducible verification and clean downloadable releases.
 
 </details>
 

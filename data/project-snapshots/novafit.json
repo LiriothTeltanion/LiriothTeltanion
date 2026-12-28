@@ -10,7 +10,8 @@
   "platforms": [
     "Windows desktop",
     "Python CLI",
-    "Static web showcase/PWA"
+    "Static web showcase",
+    "Browser journal PWA"
   ],
   "languages": [
     "en",
@@ -20,7 +21,7 @@
   "theme_count": 12,
   "quality": {
     "workflow": ".github/workflows/quality.yml",
-    "automated_tests_discovered": 141,
+    "automated_tests_discovered": 161,
     "verification_command": "VERIFY_ALL.bat",
     "release_audit": "python tools/package_audit.py --strict-distribution",
     "pages_audit": "python tools/site_audit.py --site-root _site --base-path /NovaFit/"
@@ -36,6 +37,8 @@
     "live": "https://liriothteltanion.github.io/NovaFit/",
     "source": "site/",
     "kind": "installable-static-showcase",
+    "journal": "https://liriothteltanion.github.io/NovaFit/app/",
+    "web_version": "0.3.0",
     "desktop_runtime": false
   },
   "release": {
@@ -45,6 +48,7 @@
     "source_fallback": "run_novafit.bat"
   },
   "capabilities": [
+    "browser journal with IndexedDB storage and an in-memory demo",
     "interactive seven-day journal with editable dates and gap-aware totals",
     "multi-profile SQLite isolation",
     "Hebrew right-to-left interface",
@@ -63,8 +67,8 @@
     "site_publishes_runtime_data": false
   },
   "assets": {
-    "count": 68,
-    "total_bytes": 29457954,
+    "count": 70,
+    "total_bytes": 29605085,
     "hero": "assets/novafit-ultimate-banner-animated.svg",
     "poster": "assets/novafit-week-en.png",
     "hebrew": "assets/novafit-week-he.png",
