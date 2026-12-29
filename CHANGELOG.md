@@ -21,6 +21,10 @@ patch for a narrow correction.
 - Nova Music Lab evidence points to the deployment of 2026-12-27 and its own run.
 - The visual payload check also counts WebP files.
 
+### Fixed
+
+- Hebrew paragraphs that open with a Latin product name now read right to left.
+
 ## [2.15.1] — 2026-12-28 · Public Projects Edition — released
 
 ### Changed
