@@ -883,7 +883,7 @@ try {
     $decodedRasterCount = 0
     foreach ($fullPathKey in @($uniqueLocalPaths.Keys)) {
         $extension = [System.IO.Path]::GetExtension($fullPathKey).ToLowerInvariant()
-        if ($extension -notin @(".svg", ".png", ".gif")) {
+        if ($extension -notin @(".svg", ".png", ".gif", ".webp")) {
             continue
         }
 

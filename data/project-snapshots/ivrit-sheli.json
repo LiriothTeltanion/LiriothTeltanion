@@ -2,19 +2,19 @@
   "schema": "ivrit-sheli-portfolio-project-v3",
   "slug": "ivrit-sheli",
   "name": "Ivrit Sheli — העברית שלי",
-  "source_version": "2.13.0",
+  "source_version": "2.14.0",
   "source_status": "published-source-release",
-  "latest_published_release": "v2.13.0",
+  "latest_published_release": "v2.14.0",
   "default_branch": "main",
   "repository_url": "https://github.com/LiriothTeltanion/IvritSheli",
   "durable_demo": {
     "url": "https://ivrit-sheli.onrender.com",
     "status": "staging-verified",
     "provider": "render-free",
-    "last_checked_on": "2026-11-03",
-    "boundary": "A free Render service runs the 2.13.0 source as staging for a private pilot, not as production. Redeployed by hand from main at 9d64fc7 on 2026-11-02 and checked that day: /version reporting 2.13.0 at that commit, /health/ready with postgresql true and a 240-entry dictionary, the strict CSP and HSTS headers, painted scenes served under img-src 'self', and a Google sign-in completed by hand. Rechecked on 2026-11-03. It runs in Frankfurt since 2026-09-12, when /health/live answered in 0.149 s and the session cookie was Secure, HttpOnly and SameSite=lax. The free plan sleeps after 15 minutes and the wake-up varies (38.6 s and 218 s on the same day), so a first request can take minutes: wait before concluding it is down. The human Hebrew-content and first-learner gates remain open, and the historical Railway service is offline."
+    "last_checked_on": "2026-12-29",
+    "boundary": "Render Free in Frankfurt runs the private pilot as staging, not as production. The check on 2026-12-29 confirmed commit ea3c1c2 at /version, PostgreSQL readiness and 300 dictionary entries at /health/ready. On 2026-12-28 the English, Spanish and Hebrew pages and every room of the read-only demo opened without errors at desktop and phone sizes. Staging can trail this source. A first request after 15 minutes of inactivity can take a minute or more. Hebrew-content review and the first-learner pilot remain open. The historical Railway service is offline."
   },
-  "summary": "Published 2.13.0 source release: painted gouache settings for 157 of 165 paintable scenes, one family of animated adults across all 240 exact scenes, and profile-saved theme and language. Free Render staging for a private pilot.",
+  "summary": "Published 2.14.0 source release: 300 painted words that move, personalised daily lessons, a profile with 100 levels, rewards and an avatar studio, in English, Spanish and Hebrew. Verified free Render staging for a private pilot.",
   "languages": [
     "en",
     "es",
@@ -35,13 +35,13 @@
     "Web Push reminders"
   ],
   "tests": {
-    "version": "2.13.0",
+    "version": "2.14.0",
     "scope": "published-source-release-local-verification",
-    "backend_unique": 434,
-    "frontend": 1096,
-    "frontend_files": 58,
-    "total_unique": 1530,
-    "ordinary_backend_passed": 434,
+    "backend_unique": 536,
+    "frontend": 1348,
+    "frontend_files": 76,
+    "total_unique": 1884,
+    "ordinary_backend_passed": 536,
     "ordinary_backend_skipped": 1,
     "postgresql_gate_passed": 0,
     "evidence": "TEST_REPORT.md"
@@ -68,17 +68,17 @@
     "current_http_status": 404
   },
   "publication": {
-    "latest_git_tag": "v2.13.0",
-    "latest_github_release": "v2.13.0",
+    "latest_git_tag": "v2.14.0",
+    "latest_github_release": "v2.14.0",
     "source_version_tagged": true,
     "source_version_github_release_published": true,
-    "release_state": "2.13.0-published-source-release-staging-verified"
+    "release_state": "2.14.0-published-source-release-staging-verified"
   },
   "candidate": {
-    "version": "2.13.0",
+    "version": "2.14.0",
     "published": true,
     "coverage": "Structured A0-A2 with an explicitly experimental B1/B2 Lab",
-    "reviewed_concepts": 240,
+    "reviewed_concepts": 300,
     "learner_experiences": [
       "Guided",
       "Explorer",
@@ -96,15 +96,15 @@
     "alphabet_progress_persistent": true,
     "public_google_scope": "openid profile",
     "local_mode_without_account": true,
-    "verification": "Published 2.13.0 source release. TEST_REPORT.md records checks actually run for this source; historical 2.12.3 hosting and README screenshots are not current evidence.",
-    "release_gate": "Kevin approved the 2.13.0 source release with human visual recognition, the native-speaker review of the new Hebrew strings and the first-learner pilot still open. Staging is a private pilot, not production."
+    "verification": "Published 2.14.0 source release. TEST_REPORT.md records the checks actually run for this source; the 2.13.0 release evidence stays separate.",
+    "release_gate": "The 2.14.0 source release was published with the native-speaker review of the Hebrew text and the first-learner pilot still open. Staging is a private pilot, not production."
   },
   "visual_proof": {
-    "state": "Published 2.13.0 source release: 240 exact semantic scenes; 157 of 165 paintable scenes on painted settings, one shared family of adults. README proof (five WebP captures and a non-looping tour GIF) captured locally from a clean commit on 2026-11-02.",
-    "social_preview_version": "2.13.0",
-    "readme_screenshot_source_version": "2.13.0",
+    "state": "Published 2.14.0 source release with 300 painted words. Every word has a short silent clip. The five WebP captures and non-looping tour GIF of the proof set were captured locally from a clean commit on 2026-12-27.",
+    "social_preview_version": "2.14.0",
+    "readme_screenshot_source_version": "2.14.0",
     "readme_screenshot_status": "verified-current",
-    "interactive_browser_qa": "The 240-scene catalog includes the six-scene 2.13.0 local pilot. The 2.13.0 README proof was captured from a fresh generic local learner on 2026-11-02 and reviewed in colour and grayscale; the 2.12.3 and 2.12.2 sets stay preserved as history. See docs/LIVING_SCENES_PILOT.md for scoped browser verification."
+    "interactive_browser_qa": "The browser suite opens the whole 240-scene catalog on phone, tablet and desktop. README images were captured on 2026-12-27 with the synthetic demo learner and viewed at full size; the 2.13.0 set stays preserved as history."
   },
   "oauth": {
     "providers": [

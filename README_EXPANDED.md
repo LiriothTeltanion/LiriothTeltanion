@@ -1,4 +1,4 @@
-<!-- profile-version: 2.15.1; release-tag: v2.15.1; release-title: Profile 2.15.1 — Public Projects Edition -->
+<!-- profile-version: 2.16.0; release-tag: v2.16.0; release-title: Profile 2.16.0 — Public Projects Edition -->
 
 <a id="top"></a>
 <div align="center">
@@ -28,7 +28,7 @@ I’m **Kevin Cusnir**, born in **San Cristóbal, Venezuela** and now based in *
 
 <table><tr>
 <td width="50%" valign="top"><a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="100%" alt="Nova Music Lab showing the Living Artist Atlas" /></a><br><strong>Nova Music Lab</strong><br>Turn a listening history into a private museum.<br><sub>React · TypeScript · IndexedDB · Playwright</sub><br><a href="https://liriothteltanion.github.io/NovaMusicLab/">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaMusicLab">Code</a></td>
-<td width="50%" valign="top"><a href="https://ivrit-sheli.onrender.com"><img src="./assets/ivrit-sheli-2130-today-desktop.png" width="100%" alt="Ivrit Sheli Today screen in English with a Hebrew word card" /></a><br><strong>Ivrit Sheli</strong><br>Learn Hebrew through illustrated everyday scenes.<br><sub>React · FastAPI · PostgreSQL · 1530 tests</sub><br><a href="https://ivrit-sheli.onrender.com">Open</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli">Code</a></td>
+<td width="50%" valign="top"><a href="https://ivrit-sheli.onrender.com"><img src="./assets/ivrit-sheli-2140-today-desktop.webp" width="100%" alt="Ivrit Sheli Today screen in English with a Hebrew word card" /></a><br><strong>Ivrit Sheli</strong><br>Learn Hebrew through illustrated everyday scenes.<br><sub>React · FastAPI · PostgreSQL · 1884 tests</sub><br><a href="https://ivrit-sheli.onrender.com">Open</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli">Code</a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="100%" alt="NovaFit sample week with daily steps" /></a><br><strong>NovaFit</strong><br>Track daily habits in a private Windows app.<br><sub>Python · Tkinter · SQLite · 161 tests</sub><br><a href="https://liriothteltanion.github.io/NovaFit/">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaFit">Code</a></td>
@@ -41,9 +41,9 @@ I’m **Kevin Cusnir**, born in **San Cristóbal, Venezuela** and now based in *
 | What I can prove publicly | Strongest evidence |
 |---|---|
 | React and TypeScript product work | Nova Music Lab, Ivrit Sheli and Christopher Rodríguez Portfolio |
-| Full-stack, Python and data persistence | Ivrit Sheli v2.13.0 with FastAPI/PostgreSQL; NovaFit v4.4.0 with Python/SQLite |
+| Full-stack, Python and data persistence | Ivrit Sheli v2.14.0 with FastAPI/PostgreSQL; NovaFit v4.4.0 with Python/SQLite |
 | Data, accessibility and multilingual UX | Honest source-aware analytics; EN/ES/HE, RTL, keyboard and reduced-motion work |
-| Delivery discipline | 1530-test full-stack proof, Docker, CI, live deployments, bundle budgets and release checks |
+| Delivery discipline | 1884-test full-stack proof, Docker, CI, live deployments, bundle budgets and release checks |
 
 ### Try one lesson
 
@@ -68,7 +68,7 @@ Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 
 **Status:** Deployed v1.6.0 local-first flagship · **Stack:** React 19 · TypeScript · Vite · Dexie/IndexedDB · Recharts · Vitest · Playwright<br>
 **Problem → solution:** Listening exports are fragmented, hard to compare and easy to misrepresent. A local-first music museum where Kevin / Lirioth's public archive demonstrates the experience and visitors can turn supported listening-history exports into their own Living Artist Atlas, source-aware genre evidence and emotional stories while private imports stay in the browser.<br>
-**Evidence:** Pages deployed on 2026-11-12 at edf90379a3f0. The [deployment run](https://github.com/LiriothTeltanion/NovaMusicLab/actions/runs/43221653133) passed browser journeys, privacy and bundle checks, and the Pages smoke test. Product tag commit e0d49d294034 · **Role signal:** Frontend engineering · data visualization · privacy-aware product thinking<br>
+**Evidence:** Pages deployed on 2026-12-27 at 61e7c531c132. The [deployment run](https://github.com/LiriothTeltanion/NovaMusicLab/actions/runs/52148627836) passed browser journeys, privacy and bundle checks, and the Pages smoke test. Product tag commit e0d49d294034 · **Role signal:** Frontend engineering · data visualization · privacy-aware product thinking<br>
 [Open Nova Music Lab live demo](https://liriothteltanion.github.io/NovaMusicLab/) · [Nova Music Lab source](https://github.com/LiriothTeltanion/NovaMusicLab)
 
 <a href="https://liriothteltanion.github.io/NovaMusicLab/">
@@ -78,7 +78,7 @@ Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 </picture>
 </a>
 
-**Released product — v1.6.0, deployed 2026-11-12:** the preview was captured from the final private candidate before publication; the live manifest, exact commit and CI verify the working deployment.
+**Released product — v1.6.0, deployed 2026-12-27:** the preview was captured from the final private candidate before publication; the live manifest, exact commit and CI verify the working deployment.
 
 <details>
 <summary><strong>🎧 Open the Nova Music Lab 1.6.0 product tour</strong></summary>
@@ -88,7 +88,7 @@ Built with AI-assisted tooling; I reviewed, tested and can explain every change.
   <img src="./assets/nova-music-product-tour.gif" width="100%" alt="Nova Music Lab 1.6.0 product tour moving from the home museum to the Living Artist Atlas and genre discovery" />
 </picture>
 
-**Release evidence:** candidate media captured 2026-08-09 and included in deployed commit `edf90379a3f0`; the static frame above replaces animation when reduced motion is preferred.
+**Release evidence:** candidate media captured 2026-08-09 and included in deployed commit `61e7c531c132`; the static frame above replaces animation when reduced motion is preferred.
 
 Five import families become one deduplicated, source-aware listening history. Missing fields remain visible as gaps, and raw exports stay in the browser.
 
@@ -98,28 +98,28 @@ Five import families become one deduplicated, source-aware listening history. Mi
 
 ### &lrm;א Ivrit Sheli
 
-**Status:** 2.13.0 published source release · staging demo on render-free · **Stack:** React 19 · TypeScript · FastAPI · Python · PostgreSQL 17 · SQLite · Alembic · Docker<br>
-**Problem → solution:** Hebrew learners need focused practice, progress and multilingual guidance without surrendering private study data or depending on a fragile cloud service. Published 2.13.0 source release: painted gouache settings for 157 of 165 paintable scenes, one family of animated adults across all 240 exact scenes, and profile-saved theme and language. Free Render staging for a private pilot.<br>
-**Evidence:** 434 backend + 1096 frontend = 1530 tests on the 2.13.0 source; a staging demo verified on 2026-11-03 at render-free; published as v2.13.0. Historical 2.4.0 production evidence verified identity-only Google sign-in, reload continuity, logout and signed-out persistence on 2026-07-21. It does not prove current hosted availability, a live GitHub session, re-login after logout, provider connector calls, two-real-user isolation or backup restoration. · **Role signal:** Full-stack architecture · backend security · PostgreSQL ownership · integration testing · multilingual RTL UX<br>
+**Status:** 2.14.0 published source release · staging demo on render-free · **Stack:** React 19 · TypeScript · FastAPI · Python · PostgreSQL 17 · SQLite · Alembic · Docker<br>
+**Problem → solution:** Hebrew learners need focused practice, progress and multilingual guidance without surrendering private study data or depending on a fragile cloud service. Published 2.14.0 source release: 300 painted words that move, personalised daily lessons, a profile with 100 levels, rewards and an avatar studio, in English, Spanish and Hebrew. Verified free Render staging for a private pilot.<br>
+**Evidence:** 536 backend + 1348 frontend = 1884 tests on the 2.14.0 source; a staging demo verified on 2026-12-29 at render-free; published as v2.14.0. Historical 2.4.0 production evidence verified identity-only Google sign-in, reload continuity, logout and signed-out persistence on 2026-07-21. It does not prove current hosted availability, a live GitHub session, re-login after logout, provider connector calls, two-real-user isolation or backup restoration. · **Role signal:** Full-stack architecture · backend security · PostgreSQL ownership · integration testing · multilingual RTL UX<br>
 [Open Ivrit Sheli live demo](https://ivrit-sheli.onrender.com) · [Ivrit Sheli source](https://github.com/LiriothTeltanion/IvritSheli)
 
 <picture>
-  <source media="(max-width: 640px)" srcset="./assets/ivrit-sheli-2130-today-phone.png" />
-  <img src="./assets/ivrit-sheli-2130-today-desktop.png" width="100%" alt="Ivrit Sheli 2.13.0 Today screen in English on a dark desktop layout: a Shalom greeting over a painted evening street, the painted word card for ani maskim (I agree), and daily streak, level and accuracy tiles" />
+  <source media="(max-width: 640px)" srcset="./assets/ivrit-sheli-2140-today-phone.webp" />
+  <img src="./assets/ivrit-sheli-2140-today-desktop.webp" width="100%" alt="Ivrit Sheli 2.14.0 Today screen in English on a dark desktop layout: a Shalom greeting beside a painting of poppies on green hills for the word teva (nature), and tiles for a 14-day streak, level 22 and recent accuracy" />
 </picture>
-<p><strong>Current Ivrit Sheli 2.13.0 interface:</strong> The desktop Today screen in English, now over painted scenes. The phone layout, the Hebrew RTL frame and a ten-second tour of the painted word scenes are one click below. <strong>Visual evidence boundary:</strong> These are the reviewed captures the project publishes for its 2.13.0 source, taken on 2026-11-02 at commit 1ff60b9ec910. The full browser matrix, provider verification and deployment remain separate gates upstream.</p>
+<p><strong>Current Ivrit Sheli 2.14.0 interface:</strong> The desktop Today screen in English. The phone layout, the Hebrew RTL frame and an eleven-second tour are one click below. <strong>Visual evidence boundary:</strong> These are the reviewed captures the project publishes for its 2.14.0 source, taken on 2026-12-27 at commit ae53f74d9ae9. The full browser matrix, provider verification and deployment remain separate gates upstream.</p>
 
 <details>
-<summary><strong>א Open the current Ivrit Sheli 2.13.0 product tour and verified full-stack proof</strong></summary>
-<p><strong>Public-data boundary:</strong> The captures use a fresh, generic local learner: no personal name, account, avatar, study history, credential, token, provider result or production database record. The capture tool refuses to write a frame otherwise.</p>
+<summary><strong>א Open the current Ivrit Sheli 2.14.0 product tour and verified full-stack proof</strong></summary>
+<p><strong>Public-data boundary:</strong> The captures use the synthetic learner of the read-only demo: no personal name, account, photo, study history, credential, token, provider result or production database record. The streak, level and accuracy are sample values.</p>
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/ivrit-sheli-2130-today-phone.png" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ivrit-sheli-2130-today-desktop.png" />
-  <img src="./assets/ivrit-sheli-2130-tour.gif" width="100%" alt="Ivrit Sheli 2.13.0 ten-second tour that plays once: the English Today screen, twelve painted word scenes, the Alphabet Studio, the linked dictionary and the Hebrew right-to-left Today screen" />
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/ivrit-sheli-2140-today-phone.webp" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ivrit-sheli-2140-today-desktop.webp" />
+  <img src="./assets/ivrit-sheli-2140-tour.gif" width="100%" alt="Ivrit Sheli 2.14.0 eleven-second tour that plays once: the English Today screen, the painted dictionary topics, the learner profile, the goals for the day and the Hebrew right-to-left Today screen" />
 </picture>
-<p><strong>2.13.0 evidence:</strong> 434 backend + 1096 frontend = 1530 tests · staging demo on render-free, checked 2026-11-03 · tenant RLS · Alembic · non-root Docker · redacted structured JSON logs. The retired Railway 2.4.0 deployment is offline; its release implementation commit was <code>03bf84b9268f</code>.</p>
-<p><strong>Publication boundary:</strong> the source, Git tag and GitHub Release agree on v2.13.0.</p>
-<p><a href="https://github.com/LiriothTeltanion/IvritSheli">Inspect the Ivrit Sheli source</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli/blob/main/TEST_REPORT.md">Review the test contract</a> · <a href="./data/project-snapshots/ivrit-sheli.json">Inspect the reviewed upstream project snapshot</a> · <a href="./assets/ivrit-sheli-2130-today-hebrew-rtl.png">Open the current Hebrew RTL frame</a> · <a href="https://ivrit-sheli.onrender.com">Open the staging deployment</a></p>
+<p><strong>2.14.0 evidence:</strong> 536 backend + 1348 frontend = 1884 tests · staging demo on render-free, checked 2026-12-29 · tenant RLS · Alembic · non-root Docker · redacted structured JSON logs. The retired Railway 2.4.0 deployment is offline; its release implementation commit was <code>03bf84b9268f</code>.</p>
+<p><strong>Publication boundary:</strong> the source, Git tag and GitHub Release agree on v2.14.0.</p>
+<p><a href="https://github.com/LiriothTeltanion/IvritSheli">Inspect the Ivrit Sheli source</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli/blob/main/TEST_REPORT.md">Review the test contract</a> · <a href="./data/project-snapshots/ivrit-sheli.json">Inspect the reviewed upstream project snapshot</a> · <a href="./assets/ivrit-sheli-2140-today-hebrew-rtl.webp">Open the current Hebrew RTL frame</a> · <a href="https://ivrit-sheli.onrender.com">Open the staging deployment</a></p>
 </details>
 
 ### 💙 NovaFit
