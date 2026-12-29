@@ -7,6 +7,24 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+## [2.16.0] — 2026-12-29 · Public Projects Edition — released
+
+### Changed
+
+- **Ivrit Sheli 2.14.0** in English, Spanish and Hebrew: 300 painted words, 1,884
+  automated tests and the staging check of 2026-12-29.
+- New Ivrit Sheli pictures: desktop, phone and Hebrew right-to-left screens and an
+  eleven-second tour, copied byte for byte from the project's 2.14.0 proof set. The
+  2.13.0 pictures stay in `assets/` as history.
+- NovaFit facts follow its published manifest: 161 automated tests and 70 public
+  visual assets.
+- Nova Music Lab evidence points to the deployment of 2026-12-27 and its own run.
+- The visual payload check also counts WebP files.
+
+### Fixed
+
+- Hebrew paragraphs that open with a Latin product name now read right to left.
+
 ## [2.15.1] — 2026-12-28 · Public Projects Edition — released
 
 ### Changed

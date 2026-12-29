@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.15.1; nova=1.6.0; nova_status=deployed; nova_deployed=2026-11-12; nova_commit=edf90379a3f0fda482ee8f4d15b9f8386a460d4d; ivrit_source=2.13.0; ivrit_status=published-source-release; ivrit_published=v2.13.0; ivrit_backend=434; ivrit_frontend=1096; ivrit_total=1530; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.13.0; ivrit_media_current=true; ivrit_capture_commit=1ff60b9ec910eb4cf212922ebfef3a203e790ea7; novafit=4.4.0 -->
+<!-- canonical-project-facts: profile=2.16.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
 
 [English](./README.md) · **Español** · [עברית](./PROFILE_HE.md)
 
@@ -81,25 +81,25 @@ Ejemplo full-stack: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + Fas
 
 ### 🎧 Nova Music Lab
 
-**Nova Music Lab 1.6.0**, desplegada el **2026-11-12**, es una aplicación React 19/TypeScript local-first que presenta el archivo musical público de Kevin / Lirioth y permite que cada visitante convierta exportaciones compatibles de su propio historial en un museo privado dentro del navegador. El Living Artist Atlas puede recorrerse por escuchas o de la A a la Z, con biografías legibles, retratos, relaciones, géneros y procedencia transparente. El snapshot público contiene **82.661 reproducciones**, **20.908 canciones** y **6.593 entradas de nombres de artista** —no una afirmación de 6.593 personas únicas—; el **94,2 %** de las reproducciones tiene una familia analítica y 457 entradas cuentan con evidencia detallada separada de la clasificación automática.
+**Nova Music Lab 1.6.0**, desplegada el **2026-12-27**, es una aplicación React 19/TypeScript local-first que presenta el archivo musical público de Kevin / Lirioth y permite que cada visitante convierta exportaciones compatibles de su propio historial en un museo privado dentro del navegador. El Living Artist Atlas puede recorrerse por escuchas o de la A a la Z, con biografías legibles, retratos, relaciones, géneros y procedencia transparente. El snapshot público contiene **82.661 reproducciones**, **20.908 canciones** y **6.593 entradas de nombres de artista** —no una afirmación de 6.593 personas únicas—; el **94,2 %** de las reproducciones tiene una familia analítica y 457 entradas cuentan con evidencia detallada separada de la clasificación automática.
 
 - [Demo pública](https://liriothteltanion.github.io/NovaMusicLab/)
 - [Código fuente](https://github.com/LiriothTeltanion/NovaMusicLab)
-- Pages sirve el commit `edf90379a3f0` y la etiqueta del producto apunta a `e0d49d294034`. En la [ejecución del despliegue](https://github.com/LiriothTeltanion/NovaMusicLab/actions/runs/43221653133) pasaron los recorridos de navegador, los controles de privacidad y tamaño del paquete, y la prueba de Pages.
+- Pages sirve el commit `61e7c531c132` y la etiqueta del producto apunta a `e0d49d294034`. En la [ejecución del despliegue](https://github.com/LiriothTeltanion/NovaMusicLab/actions/runs/52148627836) pasaron los recorridos de navegador, los controles de privacidad y tamaño del paquete, y la prueba de Pages.
 
 ### א Ivrit Sheli
 
-**Ivrit Sheli 2.13.0** es un producto full-stack trilingüe para aprender hebreo desde situaciones reales. Cada palabra se enseña con una escena pintada y animada: 157 de las 165 escenas que admiten fondo pintado ya lo tienen, con versión de noche para el tema oscuro, y una misma familia de personas aparece en las 240. Conserva un modo local privado con SQLite y añade React 19/TypeScript, FastAPI, PostgreSQL 17, Alembic, Docker y una experiencia autenticada con límites explícitos. Su base verificada suma **434 pruebas de backend + 1096 de frontend = 1530 pruebas automatizadas**. La interfaz funciona en inglés, español y hebreo con RTL; el recorrido público usa datos sintéticos y mantiene desactivadas por defecto las llamadas pagadas a proveedores.
+**Ivrit Sheli 2.14.0** es un producto full-stack trilingüe para aprender hebreo desde situaciones reales. Enseña **300 palabras**, cada una con su propia pintura, un clip corto sin sonido, la transliteración y una frase. Cada día propone una lección según el nivel, las metas y los minutos del aprendiz, y el perfil suma 100 niveles, recompensas y un avatar propio. Conserva un modo local privado con SQLite y añade React 19/TypeScript, FastAPI, PostgreSQL 17, Alembic, Docker y una experiencia autenticada con límites explícitos. Su base verificada suma **536 pruebas de backend + 1348 de frontend = 1884 pruebas automatizadas**. La interfaz funciona en inglés, español y hebreo con RTL; el recorrido público usa datos sintéticos y mantiene desactivadas por defecto las llamadas pagadas a proveedores.
 
 - [Abrir el demo público](https://ivrit-sheli.onrender.com)
 - [Código fuente y guía de ejecución](https://github.com/LiriothTeltanion/IvritSheli)
-- El demo corre en **Render**, plan `render-free`, región Frankfurt, como **staging de un piloto privado, no como producción**. Redesplegado a mano el 2 nov 2026 con la 2.13.0 (commit `9d64fc7`) y comprobado de nuevo el 3 nov 2026: versión y commit correctos, PostgreSQL preparado, diccionario de 240 entradas, CSP estricta y HSTS. Un inicio de sesión con Google se completó a mano en este despliegue. El plan gratuito duerme, así que la primera carga puede tardar minutos.
-- **2.13.0 es la versión publicada**: el código, la etiqueta Git y el GitHub Release coinciden en v2.13.0. Una sesión live exitosa con GitHub OAuth y el reingreso después del logout siguen pendientes de verificación E2E.
-- El GIF y las capturas son las **revisadas de la 2.13.0** que publica el propio proyecto, tomadas el 2 nov 2026 en el commit `1ff60b9ec910` con un aprendiz local genérico, sin nombre ni progreso personal. Pasaron revisión de privacidad, de hashes y de identidad de bytes antes de publicarse. La matriz completa de navegador y la verificación de proveedores siguen siendo puertas aparte. No contienen historial privado, tokens ni registros de producción. El despliegue histórico de **Railway está apagado**.
+- El demo corre en **Render**, plan `render-free`, región Frankfurt, como **staging de un piloto privado, no como producción**. Comprobado el 29 dic 2026: versión 2.14.0, PostgreSQL preparado y diccionario de 300 entradas. El día anterior, las páginas en inglés, español y hebreo y todas las salas del demo abrieron sin errores en tamaño de escritorio y de móvil. El inicio de sesión con Google se completó a mano el 2 nov 2026, en el despliegue de la 2.13.0. El plan gratuito duerme, así que la primera carga puede tardar un minuto o más.
+- **2.14.0 es la versión publicada**: el código, la etiqueta Git y el GitHub Release coinciden en v2.14.0. Siguen pendientes de verificación E2E una sesión live exitosa con GitHub OAuth y el reingreso después del logout. También faltan la revisión del hebreo por una persona nativa y el piloto con un primer aprendiz.
+- El GIF y las capturas son los que publica el propio proyecto para la **2.14.0**, tomados el 27 dic 2026 en el commit `ae53f74d9ae9` con el aprendiz sintético del demo; la racha, el nivel y la precisión son valores de muestra. Son copias idénticas, byte a byte, de los archivos del proyecto, y se miraron una a una a tamaño completo. La matriz completa de navegador y la verificación de proveedores siguen siendo puertas aparte. No contienen historial privado, tokens ni registros de producción. El despliegue histórico de **Railway está apagado**.
 
 ### 💙 NovaFit
 
-NovaFit 4.4 es una aplicación local de escritorio y terminal con Python, Tkinter y SQLite. Incluye cuatro espacios de analítica —Command Center, Trend Lab, Consistency Map y Training Atlas—, 141 pruebas automatizadas, perfiles aislados, interfaz EN/ES/HE con RTL en hebreo, doce temas, Sport & Data Coach, reportes portátiles, migración segura, distribución para Windows y una vitrina PWA instalable en GitHub Pages. La web usa exclusivamente datos demostrativos y no lee ni publica el historial personal del escritorio.
+NovaFit 4.4 es una aplicación local de escritorio y terminal con Python, Tkinter y SQLite. Incluye cuatro espacios de analítica —Command Center, Trend Lab, Consistency Map y Training Atlas—, 161 pruebas automatizadas, perfiles aislados, interfaz EN/ES/HE con RTL en hebreo, doce temas, Sport & Data Coach, reportes portátiles, migración segura, distribución para Windows y una vitrina PWA instalable en GitHub Pages. La web usa exclusivamente datos demostrativos y no lee ni publica el historial personal del escritorio.
 
 - [Abrir demo web instalable](https://liriothteltanion.github.io/NovaFit/)
 - [Código fuente](https://github.com/LiriothTeltanion/NovaFit)
@@ -130,7 +130,7 @@ Repositorio de mi curso en Developers Institute: catorce semanas, desde Python y
 
 ## Próxima profundidad
 
-Ivrit Sheli 2.13.0 ya convierte ese objetivo full-stack en evidencia pública y desplegada. La siguiente profundidad es completar el flujo OAuth E2E y operar productos con monitoreo y SLOs claros, simulacros de copia y restauración, pruebas de límites de autorización, controles de costo y abuso, y procedimientos de respuesta ante incidentes.
+Ivrit Sheli 2.14.0 ya convierte ese objetivo full-stack en evidencia pública y desplegada. La siguiente profundidad es completar el flujo OAuth E2E y operar productos con monitoreo y SLOs claros, simulacros de copia y restauración, pruebas de límites de autorización, controles de costo y abuso, y procedimientos de respuesta ante incidentes.
 
 ## Idiomas
 

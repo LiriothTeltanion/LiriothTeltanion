@@ -1023,7 +1023,7 @@ def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
         ),
         (
             "Ivrit Sheli",
-            "ivrit-sheli-2130-today-desktop.png",
+            "ivrit-sheli-2140-today-desktop.webp",
             "Ivrit Sheli Today screen in English with a Hebrew word card",
             "Learn Hebrew through illustrated everyday scenes.",
             f"React · FastAPI · PostgreSQL · {ivrit_tests} tests",
