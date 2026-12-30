@@ -1,11 +1,11 @@
-<!-- profile-version: 2.16.0; release-tag: v2.16.0; release-title: Profile 2.16.0 — Public Projects Edition -->
+<!-- profile-version: 2.16.1; release-tag: v2.16.1; release-title: Profile 2.16.1 — Public Projects Edition -->
 
 <a id="top"></a>
 <div align="center">
 
 # Kevin Cusnir · Junior Full-Stack Developer
 
-**Beersheba, Israel** · [Portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) · [English CV](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · [Email Kevin](mailto:kevincusnir@gmail.com) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)
+**Beersheba, Israel** · [Portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/) · [English CV](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · [Email Kevin](mailto:kevincusnir@gmail.com) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)
 
 <picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />
@@ -213,14 +213,14 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 
 ## 🌐 Live websites
 
-<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/">
+<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
     <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="Open my online portfolio: applications, a 27-second reel and CVs in Spanish, English and Hebrew, built with OpenAI Codex" />
   </picture>
 </a>
 
-- **[My online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)** — my apps, reel and CVs in ES/EN/HE. I wrote the concept and content; built with OpenAI Codex.
+- **[My online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/)** — my apps, reel and CVs in ES/EN/HE. I wrote the concept and content; built with OpenAI Codex.
 - **[Christopher Rodríguez](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)** — a bilingual site for an English teacher, in React, TypeScript and Tailwind.
 - **[Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/)** — a listening-history museum in React.
 - **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site in HTML, CSS and JavaScript.
@@ -228,7 +228,7 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 - **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** — an offline password manager for the desktop. Python, Tkinter and SQLite, with 88 automated tests.
 - **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. JavaScript and Web Audio; Spanish interface. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio) Private project: [Nova TV case study](./docs/case-studies/nova-tv.md)
 
-<p align="center"><a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>
+<p align="center"><a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>
   <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a> <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><img src="./assets/gallery/2026-12-27/casa-bat-yam-3d.jpg" width="49%" alt="Casa Bat Yam 3D from the street, with its garden, terrace and the sea behind" /></a> <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey unlocking a vault, finding an entry and copying its password with a countdown" /></picture></a> <a href="https://liriothteltanion.github.io/NovaDAW-Studio/"><img src="./assets/gallery/2026-12-28/nova-daw-stage.jpg" width="49%" alt="Nova DAW showing six recorded violins on an opera stage, with ways to play them and a keyboard" /></a>
 </p>
 
@@ -246,7 +246,7 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
   <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-21/storytelling.jpg" width="32%" alt="Collaborative Stories sign-in screen with a theme switch and registration tab, captured 2026-12-21" /></a>
 </p>
 <p align="center">
-  <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, a 3D digital sculpture by Lirioth Teltanion inside my online portfolio: a glass lily over a night sea, captured 2026-12-17" /></a>
+  <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, a 3D digital sculpture by Lirioth Teltanion inside my online portfolio: a glass lily over a night sea, captured 2026-12-17" /></a>
   <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, the 3D virtual office for my AI agents that runs locally on my PC, shown in visit mode with desks, plants and a balcony, captured 2026-12-15" />
 </p>
 
@@ -326,7 +326,7 @@ Together, these identities make technically sound products easier to understand,
 
 ## 🤝 Contact
 
-- 🌐 [Portfolio — Kevin Cusnir](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
+- 🌐 [Portfolio — Kevin Cusnir](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/)
 - 💼 [LinkedIn — Kevin Cusnir](https://www.linkedin.com/in/kevin-cusnir-883173b4/)
 - 📄 [English CV](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [Currículum en español](https://github.com/LiriothTeltanion/CV/blob/main/CV_ES.md) · [קורות חיים בעברית](https://github.com/LiriothTeltanion/CV/blob/main/CV_HE.md)
 - 🐙 [GitHub — Lirioth Teltanion](https://github.com/LiriothTeltanion)

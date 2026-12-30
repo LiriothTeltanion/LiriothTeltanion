@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.16.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
+<!-- canonical-project-facts: profile=2.16.1; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
 
 [English](./README.md) · [Español](./PROFILE_ES.md) · **עברית**
 
