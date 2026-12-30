@@ -1,13 +1,14 @@
 {
-  "profile_version": "2.16.0",
+  "profile_version": "2.16.1",
   "release": {
-    "title": "Profile 2.16.0 — Public Projects Edition",
-    "tag": "v2.16.0",
+    "title": "Profile 2.16.1 — Public Projects Edition",
+    "tag": "v2.16.1",
     "status": "released",
-    "prepared_on": "2026-12-29",
-    "baseline": "Profile 2.15.1 — Public Projects Edition",
-    "summary": "The profile shows Ivrit Sheli 2.14.0 with its own current pictures, and follows the published NovaFit facts.",
+    "prepared_on": "2026-12-30",
+    "baseline": "Profile 2.16.0 — Public Projects Edition",
+    "summary": "Portfolio links open in the language of the page that carries them.",
     "focus": [
+      "English profile links open the English portfolio page",
       "Ivrit Sheli 2.14.0 facts and pictures replace the 2.13.0 set in English, Spanish and Hebrew",
       "NovaFit test and visual counts follow its published manifest",
       "The visual payload check also counts WebP files"
@@ -25,6 +26,7 @@
   },
   "links": {
     "portfolio": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/",
+    "portfolio_en": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/",
     "github": "https://github.com/LiriothTeltanion",
     "linkedin": "https://www.linkedin.com/in/kevin-cusnir-883173b4/",
     "email": "mailto:kevincusnir@gmail.com",

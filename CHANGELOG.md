@@ -7,6 +7,13 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+## [2.16.1] — 2026-12-30 · Public Projects Edition — released
+
+### Fixed
+
+- Portfolio links in the English profile open the English page. They used to open the
+  Spanish one.
+
 ## [2.16.0] — 2026-12-29 · Public Projects Edition — released
 
 ### Changed
