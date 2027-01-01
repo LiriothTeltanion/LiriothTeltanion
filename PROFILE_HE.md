@@ -1,12 +1,12 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.16.3; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
+<!-- canonical-project-facts: profile=2.17.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
 
 [English](./README.md) · [Español](./PROFILE_ES.md) · **עברית**
 
-[🌐 תיק העבודות של Kevin Cusnir](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/)
+[🌐 תיק העבודות של Kevin Cusnir](https://kevincusnir.com/he/)
 
-**[כל הפרויקטים](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/links/)** · [Linktree](https://linktr.ee/kevincusnir)
+**[כל הפרויקטים](https://kevincusnir.com/he/links/)** · [גלריה למחשב ולנייד](./docs/PROJECTS.md) · [Linktree](https://linktr.ee/kevincusnir)
 
 <div dir="rtl">
 
@@ -28,7 +28,7 @@
 
 ארבעה אתרים שבניתי ופרסמתי:
 
-<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/">
+<a href="https://kevincusnir.com/he/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
     <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="תיק העבודות שלי באינטרנט, שנבנה עם OpenAI Codex: אפליקציות, סרטון של 27 שניות וקורות חיים בספרדית, באנגלית ובעברית" />
@@ -37,7 +37,7 @@
 
 <div dir="rtl">
 
-- **[תיק העבודות שלי באינטרנט](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/)** — דף נחיתה תלת־לשוני (ספרדית/אנגלית/עברית) עם האפליקציות שלי, סרטון קצר וקורות החיים שלי. קונספט ותוכן, נבנה עם OpenAI Codex, עברית מימין לשמאל, ערכות נושא כהה/בהירה והורדת קורות חיים.
+- **[תיק העבודות שלי באינטרנט](https://kevincusnir.com/he/)** — דף נחיתה תלת־לשוני (ספרדית/אנגלית/עברית) עם האפליקציות שלי, סרטון קצר וקורות החיים שלי. קונספט ותוכן, נבנה עם OpenAI Codex, עברית מימין לשמאל, ערכות נושא כהה/בהירה והורדת קורות חיים.
 - **[תיק העבודות של כריסטופר רודריגס](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)** — אתר דו־לשוני (אנגלית/ספרדית) למורה לאנגלית, עם כלי לבחירת תוכנית מתוך ארבעה קורסים אינטנסיביים מקוונים. עיצוב, פיתוח ב־React + TypeScript + Tailwind, כתובת URL נפרדת לכל שפה, ערכות נושא בהירה/כהה, נגישות ופרסום ב־GitHub Pages.
 - **[Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/)** — מוזיאון אינטראקטיבי להיסטוריה מוזיקלית שפועל כולו בדפדפן. עיצוב מוצר, אפליקציית React + TypeScript, המחשת נתונים, אנגלית/ספרדית/עברית עם תצוגה מימין לשמאל ובדיקות אוטומטיות.
 - **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — רדיו רוק רטרו־עתידני ואתר לגילוי מוזיקה. קונספט, פיתוח ב־HTML/CSS/JavaScript, ממשק דו־לשוני ופרסום סטטי.
@@ -46,9 +46,9 @@
 
 | תיק העבודות שלי באינטרנט | תיק העבודות של כריסטופר רודריגס 1.4.0 |
 |---|---|
-| [<img src="./assets/live-websites/2026-12-16/portfolio-he-light.jpg" alt="תיק העבודות שלי באינטרנט בעברית, מימין לשמאל: השם, סיפור קצר, כפתורי הפרויקטים והורדת קורות החיים ותצוגה מקדימה של Ivrit Sheli" />](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/) | [<img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" alt="תיק העבודות של כריסטופר רודריגס באנגלית: הכותרת הראשית, כפתור לבחירת תוכנית וכרטיס המקומות שבהם הוא מלמד היום" />](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) |
+| [<img src="./assets/gallery/2027-01-01/portfolio-he.jpg" alt="תיק העבודות שלי באינטרנט בעברית, מימין לשמאל: השם, סיפור קצר, כפתורי הפרויקטים והורדת קורות החיים ותצוגה מקדימה של Ivrit Sheli" />](https://kevincusnir.com/he/) | [<img src="./assets/gallery/2027-01-01/christopher.jpg" alt="תיק העבודות של כריסטופר רודריגס באנגלית: הכותרת הראשית, כפתור לבחירת תוכנית וכרטיס המקומות שבהם הוא מלמד היום" />](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) |
 
-הצילומים נלקחו מהאתרים החיים ב־2026-12-16.
+הצילומים נלקחו מהאתרים החיים ב־2027-01-01.
 
 ### פרויקטים נוספים
 
@@ -58,9 +58,9 @@
 - **[Nova TV](./docs/case-studies/nova-tv.md#עברית)**: מסך הבית של ה־Android TV שלי. מקרה בוחן עם נתונים לדוגמה.
 
 <p align="center">
-  <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><img src="./assets/gallery/2026-12-27/casa-bat-yam-3d.jpg" width="49%" alt="Casa Bat Yam 3D במבט מהרחוב, עם הגינה, המרפסת והים מאחור" /></a>
+  <a href="https://kevincusnir.com/casabatyam3d"><img src="./assets/gallery/2027-01-01/casabatyam3d.jpg" width="49%" alt="מבט מהרחוב על בית תלת־ממדי ליד הים" /></a>
   <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey פותח כספת, מוצא רשומה ומעתיק את הסיסמה עם ספירה לאחור" /></picture></a>
-  <a href="https://liriothteltanion.github.io/NovaDAW-Studio/"><img src="./assets/gallery/2026-12-28/nova-daw-stage.jpg" width="49%" alt="Nova DAW מציג שישה כינורות מוקלטים על במת אופרה, עם דרכי נגינה ומקלדת" /></a>
+  <a href="https://kevincusnir.com/novadaw"><img src="./assets/gallery/2027-01-01/novadaw.jpg" width="49%" alt="אולפן מוזיקה ותבניות התחלה" /></a>
 </p>
 
 <details><summary>תיק עבודות בתלת־ממד: סצנות והגרסה הראשונה של הבית</summary>
@@ -71,15 +71,18 @@
 ### 🖼️ גלריה
 
 <p align="center">
-  <a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="32%" alt="מפת האמנים של Nova Music Lab" /></a>
-  <a href="https://ivrit-sheli.onrender.com"><img src="./assets/gallery/2026-12-21/ivrit-bird.jpg" width="32%" alt="כרטיס הציפור בעברית שלי, לפני ואחרי השינוי" /></a>
-  <a href="https://liriothteltanion.github.io/NovaFit/"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="32%" alt="שבוע לדוגמה ב־NovaFit 4.4 עם צעדים יומיים ויום חסר" /></a>
-  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-21/jetstream89.jpg" width="32%" alt="אולפן הרדיו של Jetstream89" /></a>
-  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-21/herolo-weather.jpg" width="32%" alt="תחזית לתל אביב ב־Herolo Weather" /></a>
-  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-21/storytelling.jpg" width="32%" alt="עורך סיפורים משותף" /></a>
+  <a href="https://kevincusnir.com/ivritsheli/he"><img src="./assets/gallery/2027-01-01/ivritsheli.jpg" width="32%" alt="שיעור עברית מאויר" /></a>
+  <a href="https://kevincusnir.com/novamusiclab"><img src="./assets/gallery/2027-01-01/novamusiclab.jpg" width="32%" alt="מסך הכניסה למוזיאון המוזיקה" /></a>
+  <a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/2027-01-01/novafit.jpg" width="32%" alt="שבוע לדוגמה בגרסת ההדגמה של NovaFit" /></a>
+  <a href="https://kevincusnir.com/leonida"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="32%" alt="מדריך דו־לשוני בתחילת העלילה" /></a>
+  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="32%" alt="קטלוג תרגילים לפי שבוע" /></a>
+  <a href="https://kevincusnir.com/danny"><img src="./assets/gallery/2027-01-01/danny.jpg" width="32%" alt="תיק עבודות למוזיקאי עם גיטרה על הבמה" /></a>
+  <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="32%" alt="אתר רדיו רוק עם מיקרופון אולפן" /></a>
+  <a href="https://kevincusnir.com/herolo"><img src="./assets/gallery/2027-01-01/herolo.jpg" width="32%" alt="חיפוש ותחזית מזג אוויר" /></a>
+  <a href="https://kevincusnir.com/storytelling"><img src="./assets/gallery/2027-01-01/storytelling.jpg" width="32%" alt="כניסה והרשמה לכתיבה משותפת" /></a>
 </p>
 <p align="center">
-  <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, פסל דיגיטלי בתלת־ממד של Lirioth Teltanion בתוך תיק העבודות שלי: שושן מזכוכית מעל הים בלילה" /></a>
+  <a href="https://kevincusnir.com/he/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, פסל דיגיטלי בתלת־ממד של Lirioth Teltanion בתוך תיק העבודות שלי: שושן מזכוכית מעל הים בלילה" /></a>
   <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, המשרד הווירטואלי בתלת־ממד של סוכני ה־AI שלי, שפועל מקומית במחשב שלי, במצב ביקור עם שולחנות, צמחים ומרפסת" />
 </p>
 

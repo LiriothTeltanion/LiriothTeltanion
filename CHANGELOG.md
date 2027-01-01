@@ -7,6 +7,14 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+## [2.17.0] — 2027-01-01 · Project Gallery — release-candidate
+
+### Added
+
+- Compare desktop and phone layouts for 15 public sites, tools and demos in [the gallery](docs/PROJECTS.md).
+- Open the bilingual Leonida field guide, the coursework demos and each featured app through kevincusnir.com.
+- Refresh screenshots, captions and localized portfolio links in the English, Spanish and Hebrew profiles.
+
 ## [2.16.3] — 2027-01-01 · Public Projects Edition — released
 
 ### Added
