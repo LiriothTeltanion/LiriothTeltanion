@@ -48,6 +48,7 @@ LINK_FIELDS = (
     "cv_en", "cv_es", "cv_he", "email", "github", "linkedin",
     "portfolio", "portfolio_en", "portfolio_he", "youtube",
     "course_python", "course_sql", "course_react",
+    "directory_en", "directory_es", "directory_he", "linktree",
 )
 PROJECT_FIELDS = (
     "demo",
@@ -1117,7 +1118,8 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         "",
         f"# {identity['name']} · Junior Full-Stack Developer",
         "",
-        f"**{identity['location']}** · [Portfolio]({links['portfolio_en']}) · [English CV]({links['cv_en']}) · [LinkedIn]({links['linkedin']}) · [Email Kevin]({links['email']}) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)",
+        f"**{identity['location']}** · [Portfolio]({links['portfolio_en']}) · [English CV]({links['cv_en']}) · [LinkedIn]({links['linkedin']}) · [Email Kevin]({links['email']}) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)<br>",
+        f"**[All projects]({links['directory_en']})** · [Linktree]({links['linktree']})",
         "",
         "<picture>",
         '  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />',

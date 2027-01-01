@@ -1,16 +1,16 @@
 {
-  "profile_version": "2.16.2",
+  "profile_version": "2.16.3",
   "release": {
-    "title": "Profile 2.16.2 — Public Projects Edition",
-    "tag": "v2.16.2",
-    "status": "released",
+    "title": "Profile 2.16.3 — Public Projects Edition",
+    "tag": "v2.16.3",
+    "status": "release-candidate",
     "prepared_on": "2027-01-01",
-    "baseline": "Profile 2.16.1 — Public Projects Edition",
-    "summary": "Three browser exercises connect the profile to the course repository in English, Spanish and Hebrew.",
+    "baseline": "Profile 2.16.2 — Public Projects Edition",
+    "summary": "Each profile now opens the project directory in its own language and links to Linktree.",
     "focus": [
-      "Run Python, PostgreSQL and React examples directly from the profile",
-      "Open the portfolio in the language of each profile",
-      "Read the project descriptions on a phone without scrolling across a table"
+      "Find the public projects from the first screen",
+      "Keep English, Spanish and Hebrew directory routes distinct",
+      "Reach the same Linktree profile from every language"
     ],
     "public_data_boundary": "Only public repository facts, deterministic or synthetic demonstration visuals and reviewed sanitized live captures are included; no private learning history, wellness history, runtime database record, secret, provider credential or personal export is published."
   },
@@ -36,7 +36,11 @@
     "portfolio_he": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/",
     "course_python": "https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci",
     "course_sql": "https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders",
-    "course_react": "https://kevincusnir.netlify.app/react/lab-45/index.html"
+    "course_react": "https://kevincusnir.netlify.app/react/lab-45/index.html",
+    "directory_en": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/links/",
+    "directory_es": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/es/links/",
+    "directory_he": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/links/",
+    "linktree": "https://linktr.ee/kevincusnir"
   },
   "languages": [
     {

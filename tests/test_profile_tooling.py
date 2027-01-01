@@ -390,6 +390,23 @@ class GeneratedProfileContractTests(unittest.TestCase):
                 for key in ("portfolio_en", "course_python", "course_sql", "course_react"):
                     self.assertIn(f"]({links[key]})", header)
 
+    def test_directory_and_linktree_are_unique_on_each_first_screen(self) -> None:
+        links = self.data["links"]
+        routes = {"en": "links/", "es": "es/links/", "he": "he/links/"}
+        for locale, route in routes.items():
+            directory = links[f"directory_{locale}"]
+            self.assertEqual(directory, links["portfolio"] + route)
+            if locale == "en":
+                profiles = [build_profile.render_profile(self.data, mode) for mode in ("compact", "expanded")]
+            else:
+                profiles = [(ROOT / f"PROFILE_{locale.upper()}.md").read_text(encoding="utf-8")]
+            for profile in profiles:
+                with self.subTest(locale=locale):
+                    header = profile.split("\n## ", 1)[0]
+                    for url in (directory, "https://linktr.ee/kevincusnir"):
+                        self.assertEqual(profile.count(f"]({url})"), 1)
+                        self.assertIn(f"]({url})", header)
+
     def test_first_screen_connects_the_lesson_to_its_code_and_test(self) -> None:
         ivrit = next(p for p in self.data["projects"] if p["name"] == "Ivrit Sheli")
         for mode in ("compact", "expanded"):
