@@ -7,6 +7,17 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+## [2.16.2] — 2027-01-01 · Public Projects Edition — released
+
+### Changed
+
+- Open a Python sequence, a PostgreSQL query or a React calculator directly from all three languages.
+- Read the project descriptions in a single column on narrow screens.
+
+### Fixed
+
+- The first Hebrew portfolio link now stays in Hebrew. The validator checks every localized portfolio destination.
+
 ## [2.16.1] — 2026-12-30 · Public Projects Edition — released
 
 ### Fixed

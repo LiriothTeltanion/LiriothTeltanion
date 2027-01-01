@@ -382,6 +382,14 @@ class GeneratedProfileContractTests(unittest.TestCase):
                         len(files), len(set(files)), "a source repeats an earlier srcset"
                     )
 
+    def test_first_screen_uses_english_portfolio_and_course_demos(self) -> None:
+        links = self.data["links"]
+        for mode in ("compact", "expanded"):
+            header = build_profile.render_profile(self.data, mode).split("## ⚡", 1)[0]
+            with self.subTest(mode=mode):
+                for key in ("portfolio_en", "course_python", "course_sql", "course_react"):
+                    self.assertIn(f"]({links[key]})", header)
+
     def test_first_screen_connects_the_lesson_to_its_code_and_test(self) -> None:
         ivrit = next(p for p in self.data["projects"] if p["name"] == "Ivrit Sheli")
         for mode in ("compact", "expanded"):
@@ -744,6 +752,16 @@ class GeneratedProfileContractTests(unittest.TestCase):
 
     def test_localized_profiles_keep_canonical_identity_and_links(self) -> None:
         self.assertEqual(validate_profile.validate_localized_profiles(), [])
+
+    def test_hebrew_profile_rejects_a_single_spanish_portfolio_link(self) -> None:
+        links = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))["links"]
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "PROFILE_HE.md"
+            original = (ROOT / path.name).read_text(encoding="utf-8")
+            path.write_text(original.replace(links["portfolio_he"], links["portfolio"], 1),
+                            encoding="utf-8")
+            problems = validate_profile.validate_localized_profiles(localized_profiles={"he": path})
+            self.assertTrue(any("localized portfolio URL" in problem for problem in problems))
 
     def test_localized_profiles_reject_stale_fact_markers_and_visible_counts(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

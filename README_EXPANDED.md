@@ -1,4 +1,4 @@
-<!-- profile-version: 2.16.1; release-tag: v2.16.1; release-title: Profile 2.16.1 — Public Projects Edition -->
+<!-- profile-version: 2.16.2; release-tag: v2.16.2; release-title: Profile 2.16.2 — Public Projects Edition -->
 
 <a id="top"></a>
 <div align="center">
@@ -14,6 +14,8 @@
   <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />
 </picture>
 
+**Try my [coursework](https://github.com/LiriothTeltanion/Fullstack2026)** · [Python Fibonacci](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [SQL orders](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React calculator](https://kevincusnir.netlify.app/react/lab-45/index.html)
+
 [Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Websites](#-live-websites) · [Global](#-global-communication) · [Contact](#-contact)
 
 </div>
@@ -22,9 +24,9 @@
 
 ## ⚡ Recruiter snapshot
 
-I’m **Kevin Cusnir**, born in **San Cristóbal, Venezuela** and now based in **Beersheba, Israel**. I build React, TypeScript, Python and SQL products with accessible multilingual UX, data honesty and practical automation. I study **Full-Stack Development — Developers Institute, Israel** (2025–2026).
+I build multilingual web apps with React, TypeScript, Python and SQL. My projects pair Hebrew and English interfaces with keyboard navigation and automated tests. My [Developers Institute exercises](https://kevincusnir.netlify.app/code.html?demos=1) span fourteen weeks, from Python to React and Redux.
 
-> **Open to junior frontend, full-stack and creative-technology opportunities.** Best fit: a junior team with mentorship, real users, thoughtful review and room for structured creativity.
+> **Open to junior frontend, full-stack and creative-technology opportunities.** I value mentorship, code review and direct feedback from users.
 
 <table><tr>
 <td width="50%" valign="top"><a href="https://liriothteltanion.github.io/NovaMusicLab/"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="100%" alt="Nova Music Lab showing the Living Artist Atlas" /></a><br><strong>Nova Music Lab</strong><br>Turn a listening history into a private museum.<br><sub>React · TypeScript · IndexedDB · Playwright</sub><br><a href="https://liriothteltanion.github.io/NovaMusicLab/">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaMusicLab">Code</a></td>
@@ -36,14 +38,12 @@ I’m **Kevin Cusnir**, born in **San Cristóbal, Venezuela** and now based in *
 </tr>
 </table>
 
-**Coursework:** [Fullstack2026](https://github.com/LiriothTeltanion/Fullstack2026) holds fourteen weeks of exercises, from Python to React and Redux.
+### Inside the projects
 
-| What I can prove publicly | Strongest evidence |
-|---|---|
-| React and TypeScript product work | Nova Music Lab, Ivrit Sheli and Christopher Rodríguez Portfolio |
-| Full-stack, Python and data persistence | Ivrit Sheli v2.14.0 with FastAPI/PostgreSQL; NovaFit v4.4.0 with Python/SQLite |
-| Data, accessibility and multilingual UX | Honest source-aware analytics; EN/ES/HE, RTL, keyboard and reduced-motion work |
-| Delivery discipline | 1884-test full-stack proof, Docker, CI, live deployments, bundle budgets and release checks |
+- **Frontend** · React and TypeScript in Nova Music Lab, Ivrit Sheli and Christopher Rodríguez Portfolio.
+- **Data** · Ivrit Sheli v2.14.0 uses FastAPI and PostgreSQL. NovaFit v4.4.0 stores data locally with Python and SQLite.
+- **Accessibility** · English, Spanish and Hebrew, right-to-left layouts, keyboard navigation and reduced motion.
+- **Delivery** · 1884 Ivrit Sheli tests, Docker, CI, deployment and bundle checks.
 
 ### Try one lesson
 
@@ -187,8 +187,8 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 ### 📚 Fullstack2026
 
 **Status:** Fourteen-week course archive · **Stack:** Python · JavaScript · TypeScript · React · Redux · Node.js · SQL<br>
-**Problem → solution:** Course exercises need context, progression and reproducible quality checks. One repository that follows my course from Python and OOP to JavaScript, TypeScript, SQL, Node.js, React and Redux.<br>
-**Evidence:** Fourteen course weeks, more than 100 automated test files, CI, and a list of the lint findings still open · **Role signal:** Learning progression · problem solving · Git/PR discipline<br>
+**Problem → solution:** How can a reader check an exercise without installing the stack? I paired each exercise folder with a browser demo and a source viewer.<br>
+**Evidence:** 277 demo entries across fourteen weeks, with 100+ test files and CI · **Role signal:** Python, SQL and React exercises · test coverage<br>
 [Open Fullstack2026 live demo](https://kevincusnir.netlify.app) · [Fullstack2026 source](https://github.com/LiriothTeltanion/Fullstack2026)
 
 ---
@@ -226,7 +226,8 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 - **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site in HTML, CSS and JavaScript.
 - **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)** — a seaside house you can walk through. Three.js and plain ES modules. [Source](https://github.com/LiriothTeltanion/CasaBatYam3D)
 - **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** — an offline password manager for the desktop. Python, Tkinter and SQLite, with 88 automated tests.
-- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. JavaScript and Web Audio; Spanish interface. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio) Private project: [Nova TV case study](./docs/case-studies/nova-tv.md)
+- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. JavaScript and Web Audio; Spanish interface. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio)
+- **[Nova TV case study](./docs/case-studies/nova-tv.md)** — a look inside a private project.
 
 <p align="center"><a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>
   <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a> <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><img src="./assets/gallery/2026-12-27/casa-bat-yam-3d.jpg" width="49%" alt="Casa Bat Yam 3D from the street, with its garden, terrace and the sea behind" /></a> <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey unlocking a vault, finding an entry and copying its password with a countdown" /></picture></a> <a href="https://liriothteltanion.github.io/NovaDAW-Studio/"><img src="./assets/gallery/2026-12-28/nova-daw-stage.jpg" width="49%" alt="Nova DAW showing six recorded violins on an opera stage, with ways to play them and a keyboard" /></a>
@@ -310,17 +311,15 @@ Country boundaries and deterministic tiny-state markers represent 195 sovereign 
 **Full-Stack Development — Developers Institute, Israel**  
 2025–2026  
 **Coverage:** Python, OOP, SQL, JavaScript, React, Redux, Node.js, Express, JWT, TypeScript, Git/GitHub and deployment.  
-**Current status:** Completing and converting remaining coursework into tested, deployable portfolio evidence.
+**[Coursework](https://github.com/LiriothTeltanion/Fullstack2026)** · Run the exercises alongside their source and tests.
 
-The public learning archive remains separate from production-ready projects so recruiters can distinguish progression from finished product evidence.
+The course archive keeps early solutions alongside later projects.
 
 ## 🧙‍♂️ Kevin and Lirioth
 
-**Kevin** is the professional engineering identity: implementation, debugging, documentation, responsibility and collaboration.
+I’m **Kevin Cusnir**, from **San Cristóbal, Venezuela**. I write, debug, test and document my software.
 
-**Lirioth Teltanion** is the creative signature: music technology, visual language, narrative systems, experimental interfaces and generative art.
-
-Together, these identities make technically sound products easier to understand, remember and enjoy.
+I sign my music tools, visual experiments and generative art as **Lirioth Teltanion**.
 
 ---
 
