@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
-  <title>Project gallery</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title desc">
+  <title id="title">Project gallery</title>
+  <desc id="desc">Two peaks in a picture frame.</desc>
   <defs>
     <linearGradient id="ink" x2=".42" y2="1"><stop stop-color="#206C83"/><stop offset="1" stop-color="#122953"/></linearGradient>
     <linearGradient id="rim" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#FFD883" stop-opacity=".55"/></linearGradient>

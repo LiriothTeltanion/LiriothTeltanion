@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
-  <title>Hebrew lesson</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title desc">
+  <title id="title">Hebrew lesson</title>
+  <desc id="desc">An open book with Hebrew characters.</desc>
   <defs>
     <linearGradient id="ink" x2=".42" y2="1"><stop stop-color="#0C9796"/><stop offset="1" stop-color="#04333D"/></linearGradient>
     <linearGradient id="rim" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#FFD987" stop-opacity=".55"/></linearGradient>

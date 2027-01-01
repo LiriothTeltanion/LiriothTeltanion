@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
-  <title>Résumé</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title desc">
+  <title id="title">Résumé</title>
+  <desc id="desc">A document with a folded corner.</desc>
   <defs>
     <linearGradient id="ink" x2=".42" y2="1"><stop stop-color="#157766"/><stop offset="1" stop-color="#0A3532"/></linearGradient>
     <linearGradient id="rim" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#CDF782" stop-opacity=".55"/></linearGradient>

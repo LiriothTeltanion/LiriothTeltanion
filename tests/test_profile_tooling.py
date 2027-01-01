@@ -487,7 +487,7 @@ class GeneratedProfileContractTests(unittest.TestCase):
             "casa-bat-yam-3d-tour-poster.jpg",
             "gallery/studio-219/fit-week.png",
             "gallery/2027-01-01/leonida.jpg",
-            "gallery/studio-219/neon.jpg",
+            "gallery/studio-219/neon-960.webp",
             "gallery/studio-219/today-en.webp",
             "[Desktop & mobile gallery](./docs/PROJECTS.md)",
             "Source manifest v4.4.0",

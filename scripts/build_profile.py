@@ -1038,7 +1038,7 @@ def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
         ),
         (
             "Nova DAW Studio", "novadaw", "synth",
-            "gallery/studio-219/neon.jpg",
+            "gallery/studio-219/neon-960.webp",
             "Neon keyboard and chord pads with English preview labels",
             "Shape a synth sound and export MIDI tracks.",
             "JavaScript · Web Audio · MIDI",
@@ -1065,7 +1065,7 @@ def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
         lines.append(
             f'<td width="50%" valign="top"><a href="{target}">'
             f'<img src="./assets/{image}" width="100%" alt="{alt}" /></a><br>'
-            f'<img src="./assets/service-marks/{mark}.svg" width="21" height="21" alt="" /> '
+            f'<img src="./assets/service-marks/{mark}.svg" width="21" height="21" alt="" aria-hidden="true" /> '
             f"<strong>{name}</strong><br>{purpose}<br><sub>{proof}</sub><br>{links}</td>"
         )
     lines.extend(
@@ -1119,8 +1119,8 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         "",
         f"# {identity['name']} · Junior Full-Stack Developer",
         "",
-        f"**{identity['location']}** · <img src=\"./assets/service-marks/site.svg\" width=\"18\" height=\"18\" alt=\"\" /> [Portfolio]({links['portfolio_en']}) · <img src=\"./assets/service-marks/resume.svg\" width=\"18\" height=\"18\" alt=\"\" /> [English CV]({links['cv_en']}) · <img src=\"./assets/service-marks/connect.svg\" width=\"18\" height=\"18\" alt=\"\" /> [LinkedIn]({links['linkedin']}) · <img src=\"./assets/service-marks/mail.svg\" width=\"18\" height=\"18\" alt=\"\" /> [Email Kevin]({links['email']}) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)<br>",
-        f"**[All projects]({links['directory_en']})** · <img src=\"./assets/service-marks/gallery.svg\" width=\"18\" height=\"18\" alt=\"\" /> [Desktop & mobile gallery](./docs/PROJECTS.md) · [Linktree]({links['linktree']})",
+        f"**{identity['location']}** · <img src=\"./assets/service-marks/site.svg\" width=\"18\" height=\"18\" alt=\"\" aria-hidden=\"true\" /> [Portfolio]({links['portfolio_en']}) · <img src=\"./assets/service-marks/resume.svg\" width=\"18\" height=\"18\" alt=\"\" aria-hidden=\"true\" /> [English CV]({links['cv_en']}) · <img src=\"./assets/service-marks/connect.svg\" width=\"18\" height=\"18\" alt=\"\" aria-hidden=\"true\" /> [LinkedIn]({links['linkedin']}) · <img src=\"./assets/service-marks/mail.svg\" width=\"18\" height=\"18\" alt=\"\" aria-hidden=\"true\" /> [Email Kevin]({links['email']}) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)<br>",
+        f"**[All projects]({links['directory_en']})** · <img src=\"./assets/service-marks/gallery.svg\" width=\"18\" height=\"18\" alt=\"\" aria-hidden=\"true\" /> [Desktop & mobile gallery](./docs/PROJECTS.md) · [Linktree]({links['linktree']})",
         "",
         "<picture>",
         '  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />',
@@ -1177,7 +1177,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
                 "### 🎹 Nova DAW Studio",
                 "",
                 "Drag an operator ring to shape an electric piano, or switch the string section from bowed notes to pizzicato. These English previews show the controls in version 0.9.2. The studio opens in Spanish.",
-                '<p><a href="./assets/gallery/studio-219/operator.jpg"><img src="./assets/gallery/studio-219/operator.jpg" width="49%" alt="Six FM operators, their routing and an envelope" /></a> <a href="./assets/gallery/studio-219/violins.jpg"><img src="./assets/gallery/studio-219/violins.jpg" width="49%" alt="String section with articulation and bow controls" /></a></p>',
+                '<p><a href="./assets/gallery/studio-219/operator.jpg"><img src="./assets/gallery/studio-219/operator-960.webp" width="49%" alt="Six FM operators, their routing and an envelope" /></a> <a href="./assets/gallery/studio-219/violins.jpg"><img src="./assets/gallery/studio-219/violins-960.webp" width="49%" alt="String section with articulation and bow controls" /></a></p>',
                 "[Open the studio](https://kevincusnir.com/novadaw) · [Inspect all five instruments and the source](https://github.com/LiriothTeltanion/NovaDAW-Studio#instrument-gallery)",
                 "",
             ])
@@ -1225,7 +1225,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             f"- **[Nova Music Lab]({projects[0]['demo']})** — a listening-history museum in React.",
             "- **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site in HTML, CSS and JavaScript.",
             '- **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)** — a seaside house you can walk through. Three.js and plain ES modules. [Source](https://github.com/LiriothTeltanion/CasaBatYam3D)',
-            '- <img src="./assets/service-marks/passkey.svg" width="20" height="20" alt="" /> **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** · An offline password manager built with Python, Tkinter and SQLite. The source preview uses fictional entries.',
+            '- <img src="./assets/service-marks/passkey.svg" width="20" height="20" alt="" aria-hidden="true" /> **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** · An offline password manager built with Python, Tkinter and SQLite. The source preview uses fictional entries.',
             '- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. Built with JavaScript and Web Audio. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio)',
             '- **[Nova TV case study](./docs/case-studies/nova-tv.md)** — a look inside a private project.',
             "",

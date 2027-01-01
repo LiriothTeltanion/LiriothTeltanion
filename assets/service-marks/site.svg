@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
-  <title>Website</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title desc">
+  <title id="title">Website</title>
+  <desc id="desc">Code brackets in a browser window.</desc>
   <defs>
     <linearGradient id="ink" x2=".42" y2="1"><stop stop-color="#1762C5"/><stop offset="1" stop-color="#092C57"/></linearGradient>
     <linearGradient id="rim" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#6DF8FF" stop-opacity=".55"/></linearGradient>
