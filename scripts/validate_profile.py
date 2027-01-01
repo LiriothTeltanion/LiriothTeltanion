@@ -360,9 +360,9 @@ def validate_localized_profiles(
         mailto = _text(links.get("email"), "profile.links.email")
         if mailto in content:
             present_urls.add(mailto)
-        # The English and Hebrew routes share the Spanish root as a prefix.
+        # The root opens in English. Each localized profile needs an explicit route.
         # Check exact Markdown destinations, including the first portfolio link.
-        portfolio_key = "portfolio_he" if locale == "he" else "portfolio"
+        portfolio_key = f"portfolio_{locale}"
         portfolio = _text(links.get(portfolio_key), f"profile.links.{portfolio_key}")
         portfolio_root = _text(links.get("portfolio"), "profile.links.portfolio")
         portfolio_links = {url for url in present_urls if url.startswith(portfolio_root)}

@@ -1,10 +1,10 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.18.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
+<!-- canonical-project-facts: profile=2.18.1; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
 
 [English](./README.md) · **Español** · [עברית](./PROFILE_HE.md)
 
-[🌐 Portfolio de Kevin Cusnir](https://kevincusnir.com/)
+[🌐 Portfolio de Kevin Cusnir](https://kevincusnir.com/es/)
 
 **[Todos los proyectos](https://kevincusnir.com/es/links/)** · [Galería en móvil y escritorio](./docs/PROJECTS.md) · [Linktree](https://linktr.ee/kevincusnir)
 
@@ -28,21 +28,21 @@ Nací en **San Cristóbal, Venezuela**, y actualmente vivo en **Beersheba, Israe
 
 Cuatro sitios que puedes abrir ahora mismo, construidos y publicados por mí:
 
-<a href="https://kevincusnir.com/">
+<a href="https://kevincusnir.com/es/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/live-websites/portfolio-banner-static.svg" />
     <img src="./assets/live-websites/portfolio-banner-animated.svg" width="100%" alt="Abre mi portafolio en línea: aplicaciones, un video de 27 segundos y mis CV en español, inglés y hebreo, construido con OpenAI Codex" />
   </picture>
 </a>
 
-- **[Mi portafolio en línea](https://kevincusnir.com/)** — Página trilingüe ES/EN/HE con mis aplicaciones, un video corto y mis CV. Concepto y contenido, construido con OpenAI Codex, hebreo de derecha a izquierda, temas claro/oscuro y descarga de CV.
+- **[Mi portafolio en línea](https://kevincusnir.com/es/)** — Página trilingüe ES/EN/HE con mis aplicaciones, un video corto y mis CV. Concepto y contenido, construido con OpenAI Codex, hebreo de derecha a izquierda, temas claro/oscuro y descarga de CV.
 - **[Portafolio de Christopher Rodríguez](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)** — Sitio bilingüe EN/ES para un profesor de inglés, con un buscador de programas para cuatro bootcamps en línea. Diseño, desarrollo con React + TypeScript + Tailwind, una URL por idioma, temas claro/oscuro, accesibilidad y publicación en GitHub Pages.
 - **[Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/)** — Museo interactivo de historia musical que funciona entero en el navegador. Diseño de producto, app en React + TypeScript, visualizaciones de datos, EN/ES/HE con diseño de derecha a izquierda y pruebas automatizadas.
 - **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — Radio de rock retrofuturista y sitio para descubrir música. Concepto, desarrollo en HTML/CSS/JavaScript, interfaz bilingüe y publicación estática.
 
 | Mi portafolio en línea | Portafolio de Christopher Rodríguez 1.4.0 |
 |---|---|
-| [<img src="./assets/gallery/2027-01-01/portfolio-es.jpg" alt="Mi portafolio en línea en español y tema oscuro: nombre, historia breve, botones Ver proyectos y Descargar CV, y una vista previa de Ivrit Sheli" />](https://kevincusnir.com/) | [<img src="./assets/gallery/2027-01-01/christopher.jpg" alt="Portafolio de Christopher Rodríguez en inglés: titular principal, botón para encontrar programa y tarjeta de dónde enseña hoy" />](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/?lang=es) |
+| [<img src="./assets/gallery/2027-01-01/portfolio-es.jpg" alt="Portada en español con seis demostraciones, acceso a la vista 3D y una lección ilustrada de hebreo" />](https://kevincusnir.com/es/) | [<img src="./assets/gallery/2027-01-01/christopher.jpg" alt="Portafolio de Christopher Rodríguez en inglés: titular principal, botón para encontrar programa y tarjeta de dónde enseña hoy" />](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/?lang=es) |
 
 Capturas tomadas de los sitios publicados el 2027-01-01.
 
@@ -76,7 +76,7 @@ Capturas tomadas de los sitios publicados el 2027-01-01.
   <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="49%" alt="Sitio de radio rock con micrófono de estudio" /></a>
 </p>
 <p align="center">
-  <a href="https://kevincusnir.com/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, una escultura digital 3D de Lirioth Teltanion dentro de mi portafolio: un lirio de cristal sobre un mar nocturno" /></a>
+  <a href="https://kevincusnir.com/es/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, una escultura digital 3D de Lirioth Teltanion dentro de mi portafolio: un lirio de cristal sobre un mar nocturno" /></a>
   <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, la oficina virtual 3D de mis agentes de IA, que funciona en local en mi PC, en modo visita con escritorios, plantas y un balcón" />
 </p>
 
