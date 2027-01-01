@@ -1647,7 +1647,7 @@ def _render_secondary(data: Mapping[str, Any]) -> dict[str, list[str]]:
         '<a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Course exercises with a week selector and live demos" /></a>',
         "",
         f"{course['evidence']}. Each exercise folder has a browser demo and a source viewer.  ",
-        f"[Open Fullstack2026 live demo]({course['demo']}) · [Fullstack2026 source]({course['source']}) · [Developers Institute exercises]({course['demo']}/code.html?demos=1)",
+        f"[Open Fullstack2026 live demo]({course['demo']}) · [Fullstack2026 source]({course['source']}) · [Developers Institute exercises]({course['demo']}/code.html?demos=1)  ",
         f"[Python Fibonacci]({links['course_python']}) · [SQL orders]({links['course_sql']}) · [React calculator]({links['course_react']})",
     ]
     identity_lines = [
