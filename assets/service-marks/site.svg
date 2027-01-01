@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title desc">
+  <title id="title">Website</title>
+  <desc id="desc">Code brackets in a browser window.</desc>
+  <defs>
+    <linearGradient id="ink" x2=".42" y2="1"><stop stop-color="#1762C5"/><stop offset="1" stop-color="#092C57"/></linearGradient>
+    <linearGradient id="rim" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#6DF8FF" stop-opacity=".55"/></linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="18" fill="url(#ink)" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M5 26V18Q5 5 20 5H43Q53 5 57 12Q25 7 5 26" fill="#fff" opacity=".15"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="4.3" fill="none">
+    <path d="M11 43V19Q11 14 16 14H48Q53 14 53 19V43Q53 48 48 48H16Q11 48 11 43ZM11 24H53" stroke="#fff"/>
+    <path d="M28 31 22 36 28 41 M36 31 42 36 36 41" stroke="#6DF8FF"/>
+  </g>
+</svg>

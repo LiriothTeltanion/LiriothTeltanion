@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.18.1; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
+<!-- canonical-project-facts: profile=2.19.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
 
 [English](./README.md) · **Español** · [עברית](./PROFILE_HE.md)
 
@@ -10,7 +10,7 @@
 
 **[Prueba Ivrit Sheli en español](https://ivrit-sheli.onrender.com/?collection=illustrated&volume=3&lang=es)** · [Escríbeme](mailto:kevincusnir@gmail.com)
 
-**[Ejercicios del curso](https://github.com/LiriothTeltanion/Fullstack2026)** · [Fibonacci en Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [Pedidos en SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [Calculadora en React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+**[Explora los instrumentos de Nova DAW](https://github.com/LiriothTeltanion/NovaDAW-Studio#instrument-gallery) · [Abre el diccionario ilustrado](https://github.com/LiriothTeltanion/IvritSheli#picture-dictionary)**
 
 Creé Ivrit Sheli para aprender hebreo con ilustraciones. Puedes practicar 12 palabras sin registrarte. Separé las ilustraciones de la tercera lección para que la primera se abra sin descargarlas.
 
@@ -67,11 +67,11 @@ Capturas tomadas de los sitios publicados el 2027-01-01.
 ### 🖼️ Galería
 
 <p align="center">
-  <a href="https://kevincusnir.com/ivritsheli/es"><img src="./assets/gallery/2027-01-01/ivritsheli.jpg" width="32%" alt="Lección ilustrada de hebreo" /></a>
+  <a href="https://kevincusnir.com/ivritsheli/es"><img src="./assets/gallery/studio-219/today-en.webp" width="32%" alt="Lección ilustrada de hebreo" /></a>
   <a href="https://kevincusnir.com/novamusiclab"><img src="./assets/gallery/2027-01-01/novamusiclab.jpg" width="32%" alt="Entrada al museo musical" /></a>
   <a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/2027-01-01/novafit.jpg" width="32%" alt="Semana de ejemplo de la demo web de NovaFit" /></a>
   <a href="https://kevincusnir.com/leonida/es"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="32%" alt="Guía bilingüe abierta en el prólogo" /></a>
-  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Catálogo con filtros por semana y ejercicio" /></a>
+  <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><img src="./assets/gallery/studio-219/passkey.png" width="49%" alt="Interfaz de escritorio con cuentas ficticias" /></a>
   <a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-filter-inline.gif" width="32%" alt="Ajuste del corte y la resonancia del filtro del sintetizador de bajo" /></picture></a>
   <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="49%" alt="Sitio de radio rock con micrófono de estudio" /></a>
 </p>
@@ -119,6 +119,10 @@ Caso de colaboración real: portafolio bilingüe React/TypeScript para un educad
 - [Código fuente](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline)
 
 ### 📚 Fullstack2026
+
+**[Ejercicios del curso](https://github.com/LiriothTeltanion/Fullstack2026)** · [Fibonacci en Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [Pedidos en SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [Calculadora en React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+
+<a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Catálogo con filtros por semana y ejercicio" /></a>
 
 Mis catorce semanas de ejercicios en Developers Institute van desde Python y programación orientada a objetos hasta React y Redux. La [biblioteca](https://kevincusnir.netlify.app/code.html?demos=1) permite ejecutar 277 ejemplos y ver su código. Prueba a dividir entre cero en la calculadora y comprueba que el error no se guarda en el historial.
 

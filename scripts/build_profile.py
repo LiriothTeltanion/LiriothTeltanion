@@ -1018,50 +1018,54 @@ def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
     by_name = {project["name"]: project for project in projects}
     ivrit_tests = by_name["Ivrit Sheli"]["release_evidence"]["total_tests"]
     novafit_tests = by_name["NovaFit"]["portfolio_sync"]["automated_tests_discovered"]
+    # Source routes and screenshots move independently. A filename such as
+    # "today-en" is a view of the app, never its canonical landing page.
+    studio = "https://github.com/LiriothTeltanion/NovaDAW-Studio"
     cards = (
         (
-            "Nova Music Lab",
+            "Nova Music Lab", "novamusiclab", "music",
             "gallery/2027-01-01/novamusiclab.jpg",
             "Music museum entrance and collection controls",
             "Turn a listening history into a private museum.",
             "React · TypeScript · IndexedDB · Playwright",
         ),
         (
-            "Ivrit Sheli",
-            "gallery/2027-01-01/ivritsheli.jpg",
-            "Illustrated Hebrew lesson with a listening card",
-            "Learn Hebrew through illustrated everyday scenes.",
+            "Ivrit Sheli", "ivritsheli", "ivrit",
+            "gallery/studio-219/today-en-940.webp",
+            "The first Hebrew lesson with the park scene and listening controls",
+            "Hear a Hebrew word and use it in a sentence.",
             f"React · FastAPI · PostgreSQL · {ivrit_tests} tests",
         ),
         (
-            "NovaFit",
-            "gallery/2027-01-01/novafit.jpg",
-            "NovaFit web demo with a sample week of steps",
-            "Track daily habits in a private Windows app.",
-            f"Python · Tkinter · SQLite · {novafit_tests} tests",
+            "Nova DAW Studio", "novadaw", "synth",
+            "gallery/studio-219/neon-960.webp",
+            "Neon keyboard and chord pads with English preview labels",
+            "Shape a synth sound and export MIDI tracks.",
+            "JavaScript · Web Audio · MIDI",
         ),
         (
-            "Fullstack2026",
-            "gallery/2027-01-01/fullstack2026.jpg",
-            "Course exercises with a week selector and live demos",
-            "Run a Python exercise, a SQL query or a React calculator.",
-            "Python · SQL · Node.js · React",
+            "NovaFit", "novafit", "fit",
+            "gallery/studio-219/fit-week.png",
+            "Desktop step chart with synthetic records and the weekly average",
+            "Compare a week of activity in a local journal.",
+            f"Python · Tkinter · SQLite · {novafit_tests} tests",
         ),
     )
     lines = []
-    for index, (name, image, alt, purpose, proof) in enumerate(cards):
-        project = by_name[name]
-        # Each card links to a stable public path even if the app changes hosts.
-        target = "https://kevincusnir.com/" + Path(image).stem
+    for index, (name, slug, mark, image, alt, purpose, proof) in enumerate(cards):
+        source = studio if slug == "novadaw" else by_name[name]["source"]
+        target = f"https://kevincusnir.com/{slug}"
         if index % 2 == 0:
             lines.append("</tr><tr>" if index else "<table><tr>")
-        code = f'<a href="{project["source"]}">Code</a>'
-        links = f'<a href="{target}">Open</a> · {code}' if project.get("demo") else code
+        code = f'<a href="{source}">Code</a>'
+        action = "Browser sample" if slug == "novafit" else "Open"
+        links = f'<a href="{target}">{action}</a> · {code}'
         # One line per cell: GitHub renders it the same and the README keeps
         # its structural line budget for content.
         lines.append(
             f'<td width="50%" valign="top"><a href="{target}">'
             f'<img src="./assets/{image}" width="100%" alt="{alt}" /></a><br>'
+            f'<img src="./assets/service-marks/{mark}.svg" width="21" height="21" alt="" aria-hidden="true" /> '
             f"<strong>{name}</strong><br>{purpose}<br><sub>{proof}</sub><br>{links}</td>"
         )
     lines.extend(
@@ -1101,7 +1105,6 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
     skills = data["skills"]
     novafit = next(project for project in projects if project["name"] == "NovaFit")
     ivrit = next(project for project in projects if project["name"] == "Ivrit Sheli")
-    course = next(project for project in projects if project["name"] == "Fullstack2026")
     ivrit_header_url = ivrit.get("demo") or ivrit["source"]
     ivrit_header_label = "א Ivrit Sheli live" if ivrit.get("demo") else "א Ivrit Sheli"
     novafit_sync = novafit["portfolio_sync"]
@@ -1116,8 +1119,8 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         "",
         f"# {identity['name']} · Junior Full-Stack Developer",
         "",
-        f"**{identity['location']}** · [Portfolio]({links['portfolio_en']}) · [English CV]({links['cv_en']}) · [LinkedIn]({links['linkedin']}) · [Email Kevin]({links['email']}) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)<br>",
-        f"**[All projects]({links['directory_en']})** · [Desktop & mobile gallery](./docs/PROJECTS.md) · [Linktree]({links['linktree']})",
+        f"**{identity['location']}** · <img src=\"./assets/service-marks/site.svg\" width=\"18\" height=\"18\" alt=\"\" aria-hidden=\"true\" /> [Portfolio]({links['portfolio_en']}) · <img src=\"./assets/service-marks/resume.svg\" width=\"18\" height=\"18\" alt=\"\" aria-hidden=\"true\" /> [English CV]({links['cv_en']}) · <img src=\"./assets/service-marks/connect.svg\" width=\"18\" height=\"18\" alt=\"\" aria-hidden=\"true\" /> [LinkedIn]({links['linkedin']}) · <img src=\"./assets/service-marks/mail.svg\" width=\"18\" height=\"18\" alt=\"\" aria-hidden=\"true\" /> [Email Kevin]({links['email']}) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)<br>",
+        f"**[All projects]({links['directory_en']})** · <img src=\"./assets/service-marks/gallery.svg\" width=\"18\" height=\"18\" alt=\"\" aria-hidden=\"true\" /> [Desktop & mobile gallery](./docs/PROJECTS.md) · [Linktree]({links['linktree']})",
         "",
         "<picture>",
         '  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />',
@@ -1126,7 +1129,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         '  <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />',
         "</picture>",
         "",
-        f"**Try my [coursework]({course['source']})** · [Python Fibonacci]({links['course_python']}) · [SQL orders]({links['course_sql']}) · [React calculator]({links['course_react']})",
+        "**[Play a synth](https://kevincusnir.com/novadaw) · [Take a Hebrew lesson](https://kevincusnir.com/ivritsheli) · [Browse the desktop apps](./docs/PROJECTS.md#desktop-workspaces)**",
         "",
         "[Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Websites](#-live-websites) · [Global](#-global-communication) · [Contact](#-contact)",
         "",
@@ -1136,7 +1139,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         "",
         "## ⚡ Recruiter snapshot",
         "",
-        f"{identity['positioning']} My [Developers Institute exercises]({course['demo']}/code.html?demos=1) span fourteen weeks, from Python to React and Redux.",
+        identity["positioning"],
         "",
         f"> **{identity['availability']}.** I value mentorship, code review and direct feedback from users.",
         "",
@@ -1163,11 +1166,21 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
     ]
 
     for project in projects:
+        if project["name"] == "Fullstack2026":
+            continue  # The exercise links and the full source live in Education.
         lines.extend(_render_project(project))
         if project["name"] == "Nova Music Lab":
             lines.extend(_render_nova_music_spotlight(project))
         elif project["name"] == "Ivrit Sheli":
             lines.extend(_render_ivrit_spotlight(project))
+            lines.extend([
+                "### 🎹 Nova DAW Studio",
+                "",
+                "Drag an operator ring to shape an electric piano, or switch the string section from bowed notes to pizzicato. These English previews show the controls in version 0.9.2. The studio opens in Spanish.",
+                '<p><a href="./assets/gallery/studio-219/operator.jpg"><img src="./assets/gallery/studio-219/operator-960.webp" width="49%" alt="Six FM operators, their routing and an envelope" /></a> <a href="./assets/gallery/studio-219/violins.jpg"><img src="./assets/gallery/studio-219/violins-960.webp" width="49%" alt="String section with articulation and bow controls" /></a></p>',
+                "[Open the studio](https://kevincusnir.com/novadaw) · [Inspect all five instruments and the source](https://github.com/LiriothTeltanion/NovaDAW-Studio#instrument-gallery)",
+                "",
+            ])
         elif project["name"] == "NovaFit":
             lines.extend(_render_novafit_spotlights(project))
 
@@ -1212,7 +1225,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             f"- **[Nova Music Lab]({projects[0]['demo']})** — a listening-history museum in React.",
             "- **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site in HTML, CSS and JavaScript.",
             '- **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)** — a seaside house you can walk through. Three.js and plain ES modules. [Source](https://github.com/LiriothTeltanion/CasaBatYam3D)',
-            '- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** — an offline password manager for the desktop. Python, Tkinter and SQLite, with 88 automated tests.',
+            '- <img src="./assets/service-marks/passkey.svg" width="20" height="20" alt="" aria-hidden="true" /> **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** · An offline password manager built with Python, Tkinter and SQLite. The source preview uses fictional entries.',
             '- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. Built with JavaScript and Web Audio. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio)',
             '- **[Nova TV case study](./docs/case-studies/nova-tv.md)** — a look inside a private project.',
             "",
@@ -1224,10 +1237,10 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             '<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Four WebGL scenes from the 3D portfolio" /></picture></a> <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Five views of the Bat Yam concept home" /></picture></a></p></details>',
             '',
             "### 🖼️ Gallery",
-            "[Leonida Guide](https://kevincusnir.com/leonida) · [Fullstack 2026](https://kevincusnir.com/fullstack2026) · [Christopher Rodríguez](https://kevincusnir.com/christopher) · [All 14 projects](./docs/PROJECTS.md)",
+            "[Leonida Guide](https://kevincusnir.com/leonida) · [PassKey Desktop](https://github.com/LiriothTeltanion/PassKey-Desktop) · [Christopher Rodríguez](https://kevincusnir.com/christopher) · [All 14 projects](./docs/PROJECTS.md)",
             '<p align="center">',
             '  <a href="https://kevincusnir.com/leonida"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="49%" alt="Bilingual mission journal at the prologue" /></a>',
-            '  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Coursework browser with week and exercise filters" /></a>',
+            '  <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><img src="./assets/gallery/studio-219/passkey.png" width="49%" alt="Offline desktop vault with ten fictional entries" /></a>',
             '  <a href="https://kevincusnir.com/christopher"><img src="./assets/gallery/2027-01-01/christopher.jpg" width="49%" alt="English teacher portfolio and course selection" /></a>',
             '  <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="49%" alt="Rock radio site with a studio microphone" /></a>',
             "</p>",
@@ -1480,7 +1493,7 @@ def _render_ivrit_spotlight(project: Mapping[str, Any]) -> list[str]:
     )
     if media["current_release_visual_proof"]:
         summary = (
-            f"א Open the current Ivrit Sheli {media['version']} product tour and "
+            f"א Ivrit Sheli {media['version']} capture dates and "
             f"verified full-stack proof"
         )
         visual_boundary = (
@@ -1500,28 +1513,24 @@ def _render_ivrit_spotlight(project: Mapping[str, Any]) -> list[str]:
             f"of the {sync['source_version']} interface."
         )
         rtl_label = "Open the archived Hebrew RTL frame"
-    # The still frame goes OUTSIDE the disclosure. GitHub renders a `<details>`
-    # closed, so while it sat inside, the flagship project showed no image at all
-    # to someone just scrolling the page. The animated tour stays inside: motion
-    # is opt-in, the visual proof is not.
+    # Only technical notes are collapsed. The tour has its own reduced-motion fallback.
     return [
+        '<a href="https://github.com/LiriothTeltanion/IvritSheli#picture-dictionary"><img src="./assets/gallery/studio-219/words-en-1360.webp" width="100%" alt="Hebrew picture dictionary showing twelve illustrated grocery words with English translations" /></a>',
+        f"<p><strong>{media['caption']}</strong> Hear a Hebrew word in the market. The previous Today view and the recorded lesson follow below.</p>",
+        "",
         "<picture>",
         f'  <source media="(max-width: 640px)" srcset="./{media["mobile_static"]}" />',
         f'  <img src="./{media["static"]}" width="100%" alt="{media["static_alt"]}" />',
         "</picture>",
-        (
-            f"<p><strong>{media['caption']}</strong> {media['description']} "
-            f"<strong>Visual evidence boundary:</strong> {visual_boundary}</p>"
-        ),
-        "",
-        "<details>",
-        f"<summary><strong>{summary}</strong></summary>",
-        f"<p><strong>Public-data boundary:</strong> {media['public_data_boundary']}</p>",
         "<picture>",
         f'  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./{media["mobile_static"]}" />',
         f'  <source media="(prefers-reduced-motion: reduce)" srcset="./{media["static"]}" />',
         f'  <img src="./{media["animation"]}" width="100%" alt="{media["alt"]}" />',
         "</picture>",
+        "<details>",
+        f"<summary><strong>{summary}</strong></summary>",
+        f"<p><strong>Recorded walkthrough.</strong> {visual_boundary}</p>",
+        f"<p><strong>Public-data boundary:</strong> {media['public_data_boundary']}</p>",
         (
             f"<p><strong>{evidence['version']} evidence:</strong> {evidence['backend_tests']} backend + "
             f"{evidence['frontend_tests']} frontend = {evidence['total_tests']} tests · "
@@ -1594,9 +1603,9 @@ def _render_novafit_spotlights(project: Mapping[str, Any]) -> list[str]:
             "static showcase. Windows builds may lag behind."
         ),
         "",
-        '<a href="./assets/analytics-training-atlas.png"><img src="./assets/analytics-training-atlas.png" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>',
+        '<a href="./assets/gallery/studio-219/training-atlas-1440.webp"><img src="./assets/gallery/studio-219/training-atlas-1440.webp" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>',
         "",
-        '<a href="./assets/theme-spectrum.png"><img src="./assets/theme-spectrum.png" width="100%" alt="NovaFit twelve-theme interface contact sheet" /></a>',
+        '<a href="./assets/gallery/studio-219/theme-spectrum-1040.webp"><img src="./assets/gallery/studio-219/theme-spectrum-1040.webp" width="100%" alt="NovaFit twelve-theme interface contact sheet" /></a>',
         "",
         "Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demonstration records.",
         "",
@@ -1632,6 +1641,8 @@ def _render_novafit_spotlights(project: Mapping[str, Any]) -> list[str]:
 
 def _render_secondary(data: Mapping[str, Any]) -> dict[str, list[str]]:
     education = data["education"]
+    links = data["links"]
+    course = next(project for project in data["projects"] if project["name"] == "Fullstack2026")
     approach = [
         "### What I bring to a team",
         "",
@@ -1651,7 +1662,8 @@ def _render_secondary(data: Mapping[str, Any]) -> dict[str, list[str]]:
         f"**Coverage:** {education['coverage']}  ",
         f"**[Coursework](https://github.com/LiriothTeltanion/Fullstack2026)** · {education['current']}",
         "",
-        "The course archive keeps early solutions alongside later projects.",
+        f"[Open Fullstack2026 live demo]({course['demo']}) · [Fullstack2026 source]({course['source']}) · [Developers Institute exercises]({course['demo']}/code.html?demos=1)",
+        f"[Python Fibonacci]({links['course_python']}) · [SQL orders]({links['course_sql']}) · [React calculator]({links['course_react']})",
     ]
     identity_lines = [
         f"I’m **Kevin Cusnir**, from **{data['identity']['birthplace']}**. I write, debug, test and document my software.",

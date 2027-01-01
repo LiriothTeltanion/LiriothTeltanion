@@ -1,11 +1,11 @@
-<!-- profile-version: 2.18.1; release-tag: v2.18.1; release-title: Profile 2.18.1 — Portfolio Preview -->
+<!-- profile-version: 2.19.0; release-tag: v2.19.0; release-title: Profile 2.19.0 — Inside the Instruments -->
 
 <a id="top"></a><div align="center">
 
 # Kevin Cusnir · Junior Full-Stack Developer
 
-**Beersheba, Israel** · [Portfolio](https://kevincusnir.com/en/) · [English CV](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · [Email Kevin](mailto:kevincusnir@gmail.com) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)<br>
-**[All projects](https://kevincusnir.com/links/)** · [Desktop & mobile gallery](./docs/PROJECTS.md) · [Linktree](https://linktr.ee/kevincusnir)
+**Beersheba, Israel** · <img src="./assets/service-marks/site.svg" width="18" height="18" alt="" aria-hidden="true" /> [Portfolio](https://kevincusnir.com/en/) · <img src="./assets/service-marks/resume.svg" width="18" height="18" alt="" aria-hidden="true" /> [English CV](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · <img src="./assets/service-marks/connect.svg" width="18" height="18" alt="" aria-hidden="true" /> [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · <img src="./assets/service-marks/mail.svg" width="18" height="18" alt="" aria-hidden="true" /> [Email Kevin](mailto:kevincusnir@gmail.com) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)<br>
+**[All projects](https://kevincusnir.com/links/)** · <img src="./assets/service-marks/gallery.svg" width="18" height="18" alt="" aria-hidden="true" /> [Desktop & mobile gallery](./docs/PROJECTS.md) · [Linktree](https://linktr.ee/kevincusnir)
 
 <picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />
@@ -14,7 +14,7 @@
   <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />
 </picture>
 
-**Try my [coursework](https://github.com/LiriothTeltanion/Fullstack2026)** · [Python Fibonacci](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [SQL orders](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React calculator](https://kevincusnir.netlify.app/react/lab-45/index.html)
+**[Play a synth](https://kevincusnir.com/novadaw) · [Take a Hebrew lesson](https://kevincusnir.com/ivritsheli) · [Browse the desktop apps](./docs/PROJECTS.md#desktop-workspaces)**
 
 [Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Websites](#-live-websites) · [Global](#-global-communication) · [Contact](#-contact)
 
@@ -24,16 +24,16 @@
 
 ## ⚡ Recruiter snapshot
 
-I build multilingual web apps with React, TypeScript, Python and SQL. My projects pair Hebrew and English interfaces with keyboard navigation and automated tests. My [Developers Institute exercises](https://kevincusnir.netlify.app/code.html?demos=1) span fourteen weeks, from Python to React and Redux.
+I build music tools and Hebrew learning apps with JavaScript, React, TypeScript, Python and SQL. I design the controls, write the APIs and test what happens when people switch languages.
 
 > **Open to junior frontend, full-stack and creative-technology opportunities.** I value mentorship, code review and direct feedback from users.
 
 <table><tr>
-<td width="50%" valign="top"><a href="https://kevincusnir.com/novamusiclab"><img src="./assets/gallery/2027-01-01/novamusiclab.jpg" width="100%" alt="Music museum entrance and collection controls" /></a><br><strong>Nova Music Lab</strong><br>Turn a listening history into a private museum.<br><sub>React · TypeScript · IndexedDB · Playwright</sub><br><a href="https://kevincusnir.com/novamusiclab">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaMusicLab">Code</a></td>
-<td width="50%" valign="top"><a href="https://kevincusnir.com/ivritsheli"><img src="./assets/gallery/2027-01-01/ivritsheli.jpg" width="100%" alt="Illustrated Hebrew lesson with a listening card" /></a><br><strong>Ivrit Sheli</strong><br>Learn Hebrew through illustrated everyday scenes.<br><sub>React · FastAPI · PostgreSQL · 1884 tests</sub><br><a href="https://kevincusnir.com/ivritsheli">Open</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli">Code</a></td>
+<td width="50%" valign="top"><a href="https://kevincusnir.com/novamusiclab"><img src="./assets/gallery/2027-01-01/novamusiclab.jpg" width="100%" alt="Music museum entrance and collection controls" /></a><br><img src="./assets/service-marks/music.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>Nova Music Lab</strong><br>Turn a listening history into a private museum.<br><sub>React · TypeScript · IndexedDB · Playwright</sub><br><a href="https://kevincusnir.com/novamusiclab">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaMusicLab">Code</a></td>
+<td width="50%" valign="top"><a href="https://kevincusnir.com/ivritsheli"><img src="./assets/gallery/studio-219/today-en-940.webp" width="100%" alt="The first Hebrew lesson with the park scene and listening controls" /></a><br><img src="./assets/service-marks/ivrit.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>Ivrit Sheli</strong><br>Hear a Hebrew word and use it in a sentence.<br><sub>React · FastAPI · PostgreSQL · 1884 tests</sub><br><a href="https://kevincusnir.com/ivritsheli">Open</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli">Code</a></td>
 </tr><tr>
-<td width="50%" valign="top"><a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/2027-01-01/novafit.jpg" width="100%" alt="NovaFit web demo with a sample week of steps" /></a><br><strong>NovaFit</strong><br>Track daily habits in a private Windows app.<br><sub>Python · Tkinter · SQLite · 161 tests</sub><br><a href="https://kevincusnir.com/novafit">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaFit">Code</a></td>
-<td width="50%" valign="top"><a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="100%" alt="Course exercises with a week selector and live demos" /></a><br><strong>Fullstack2026</strong><br>Run a Python exercise, a SQL query or a React calculator.<br><sub>Python · SQL · Node.js · React</sub><br><a href="https://kevincusnir.com/fullstack2026">Open</a> · <a href="https://github.com/LiriothTeltanion/Fullstack2026">Code</a></td>
+<td width="50%" valign="top"><a href="https://kevincusnir.com/novadaw"><img src="./assets/gallery/studio-219/neon-960.webp" width="100%" alt="Neon keyboard and chord pads with English preview labels" /></a><br><img src="./assets/service-marks/synth.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>Nova DAW Studio</strong><br>Shape a synth sound and export MIDI tracks.<br><sub>JavaScript · Web Audio · MIDI</sub><br><a href="https://kevincusnir.com/novadaw">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaDAW-Studio">Code</a></td>
+<td width="50%" valign="top"><a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/studio-219/fit-week.png" width="100%" alt="Desktop step chart with synthetic records and the weekly average" /></a><br><img src="./assets/service-marks/fit.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>NovaFit</strong><br>Compare a week of activity in a local journal.<br><sub>Python · Tkinter · SQLite · 161 tests</sub><br><a href="https://kevincusnir.com/novafit">Browser sample</a> · <a href="https://github.com/LiriothTeltanion/NovaFit">Code</a></td>
 </tr></table>
 
 ### Inside the projects
@@ -104,24 +104,32 @@ Five import families become one deduplicated, source-aware listening history. Mi
 **Evidence:** 536 backend + 1348 frontend = 1884 tests on the 2.14.0 source; a staging demo verified on 2026-12-29 at render-free; published as v2.14.0. Historical 2.4.0 production evidence verified identity-only Google sign-in, reload continuity, logout and signed-out persistence on 2026-07-21. It does not prove current hosted availability, a live GitHub session, re-login after logout, provider connector calls, two-real-user isolation or backup restoration. · **Role signal:** Full-stack architecture · backend security · PostgreSQL ownership · integration testing · multilingual RTL UX<br>
 [Open Ivrit Sheli live demo](https://ivrit-sheli.onrender.com) · [Ivrit Sheli source](https://github.com/LiriothTeltanion/IvritSheli)
 
+<a href="https://github.com/LiriothTeltanion/IvritSheli#picture-dictionary"><img src="./assets/gallery/studio-219/words-en-1360.webp" width="100%" alt="Hebrew picture dictionary showing twelve illustrated grocery words with English translations" /></a>
+<p><strong>Current Ivrit Sheli 2.14.0 interface:</strong> Hear a Hebrew word in the market. The previous Today view and the recorded lesson follow below.</p>
+
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/ivrit-sheli-2140-today-phone.webp" />
   <img src="./assets/ivrit-sheli-2140-today-desktop.webp" width="100%" alt="Ivrit Sheli 2.14.0 Today screen in English on a dark desktop layout: a Shalom greeting beside a painting of poppies on green hills for the word teva (nature), and tiles for a 14-day streak, level 22 and recent accuracy" />
 </picture>
-<p><strong>Current Ivrit Sheli 2.14.0 interface:</strong> The desktop Today screen in English. The phone layout, the Hebrew RTL frame and an eleven-second tour are one click below. <strong>Visual evidence boundary:</strong> These are the reviewed captures the project publishes for its 2.14.0 source, taken on 2026-12-27 at commit ae53f74d9ae9. The full browser matrix, provider verification and deployment remain separate gates upstream.</p>
-
-<details>
-<summary><strong>א Open the current Ivrit Sheli 2.14.0 product tour and verified full-stack proof</strong></summary>
-<p><strong>Public-data boundary:</strong> The captures use the synthetic learner of the read-only demo: no personal name, account, photo, study history, credential, token, provider result or production database record. The streak, level and accuracy are sample values.</p>
 <picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/ivrit-sheli-2140-today-phone.webp" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ivrit-sheli-2140-today-desktop.webp" />
   <img src="./assets/ivrit-sheli-2140-tour.gif" width="100%" alt="Ivrit Sheli 2.14.0 eleven-second tour that plays once: the English Today screen, the painted dictionary topics, the learner profile, the goals for the day and the Hebrew right-to-left Today screen" />
 </picture>
+<details>
+<summary><strong>א Ivrit Sheli 2.14.0 capture dates and verified full-stack proof</strong></summary>
+<p><strong>Recorded walkthrough.</strong> These are the reviewed captures the project publishes for its 2.14.0 source, taken on 2026-12-27 at commit ae53f74d9ae9. The full browser matrix, provider verification and deployment remain separate gates upstream.</p>
+<p><strong>Public-data boundary:</strong> The captures use the synthetic learner of the read-only demo: no personal name, account, photo, study history, credential, token, provider result or production database record. The streak, level and accuracy are sample values.</p>
 <p><strong>2.14.0 evidence:</strong> 536 backend + 1348 frontend = 1884 tests · staging demo on render-free, checked 2026-12-29 · tenant RLS · Alembic · non-root Docker · redacted structured JSON logs. The retired Railway 2.4.0 deployment is offline; its release implementation commit was <code>03bf84b9268f</code>.</p>
 <p><strong>Publication boundary:</strong> the source, Git tag and GitHub Release agree on v2.14.0.</p>
 <p><a href="https://github.com/LiriothTeltanion/IvritSheli">Inspect the Ivrit Sheli source</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli/blob/main/TEST_REPORT.md">Review the test contract</a> · <a href="./data/project-snapshots/ivrit-sheli.json">Inspect the reviewed upstream project snapshot</a> · <a href="./assets/ivrit-sheli-2140-today-hebrew-rtl.webp">Open the current Hebrew RTL frame</a> · <a href="https://ivrit-sheli.onrender.com">Open the staging deployment</a></p>
 </details>
+
+### 🎹 Nova DAW Studio
+
+Drag an operator ring to shape an electric piano, or switch the string section from bowed notes to pizzicato. These English previews show the controls in version 0.9.2. The studio opens in Spanish.
+<p><a href="./assets/gallery/studio-219/operator.jpg"><img src="./assets/gallery/studio-219/operator-960.webp" width="49%" alt="Six FM operators, their routing and an envelope" /></a> <a href="./assets/gallery/studio-219/violins.jpg"><img src="./assets/gallery/studio-219/violins-960.webp" width="49%" alt="String section with articulation and bow controls" /></a></p>
+[Open the studio](https://kevincusnir.com/novadaw) · [Inspect all five instruments and the source](https://github.com/LiriothTeltanion/NovaDAW-Studio#instrument-gallery)
 
 ### 💙 NovaFit
 
@@ -150,9 +158,9 @@ Five import families become one deduplicated, source-aware listening history. Mi
 
 **Source manifest v4.4.0:** 161 discovered automated tests · 12 themes · 70 public visual assets · EN/ES/HE with Hebrew RTL · complete verified backups · installable static showcase. Windows builds may lag behind.
 
-<a href="./assets/analytics-training-atlas.png"><img src="./assets/analytics-training-atlas.png" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>
+<a href="./assets/gallery/studio-219/training-atlas-1440.webp"><img src="./assets/gallery/studio-219/training-atlas-1440.webp" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>
 
-<a href="./assets/theme-spectrum.png"><img src="./assets/theme-spectrum.png" width="100%" alt="NovaFit twelve-theme interface contact sheet" /></a>
+<a href="./assets/gallery/studio-219/theme-spectrum-1040.webp"><img src="./assets/gallery/studio-219/theme-spectrum-1040.webp" width="100%" alt="NovaFit twelve-theme interface contact sheet" /></a>
 
 Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demonstration records.
 
@@ -184,13 +192,6 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 **Problem → solution:** A real educator needed a maintainable bilingual professional presence. An accessible React and TypeScript portfolio with structured EN/ES content, a program finder, persistent themes and GitHub Pages delivery.<br>
 **Evidence:** EN/ES content architecture, one URL per language, keyboard UX, reduced motion, SEO and automated deployment · **Role signal:** Client communication · accessible frontend · maintainable content architecture<br>
 [Open Christopher Rodríguez Portfolio live demo](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) · [Christopher Rodríguez Portfolio source](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline)
-
-### 📚 Fullstack2026
-
-**Status:** Fourteen-week course archive · **Stack:** Python · JavaScript · TypeScript · React · Redux · Node.js · SQL<br>
-**Problem → solution:** How can a reader check an exercise without installing the stack? I paired each exercise folder with a browser demo and a source viewer.<br>
-**Evidence:** 277 demo entries across fourteen weeks, with 100+ test files and CI · **Role signal:** Python, SQL and React exercises · test coverage<br>
-[Open Fullstack2026 live demo](https://kevincusnir.netlify.app) · [Fullstack2026 source](https://github.com/LiriothTeltanion/Fullstack2026)
 
 ---
 
@@ -226,7 +227,7 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 - **[Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/)** — a listening-history museum in React.
 - **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site in HTML, CSS and JavaScript.
 - **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)** — a seaside house you can walk through. Three.js and plain ES modules. [Source](https://github.com/LiriothTeltanion/CasaBatYam3D)
-- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** — an offline password manager for the desktop. Python, Tkinter and SQLite, with 88 automated tests.
+- <img src="./assets/service-marks/passkey.svg" width="20" height="20" alt="" aria-hidden="true" /> **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** · An offline password manager built with Python, Tkinter and SQLite. The source preview uses fictional entries.
 - **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. Built with JavaScript and Web Audio. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio)
 - **[Nova TV case study](./docs/case-studies/nova-tv.md)** — a look inside a private project.
 
@@ -238,10 +239,10 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 <p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Four WebGL scenes from the 3D portfolio" /></picture></a> <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Five views of the Bat Yam concept home" /></picture></a></p></details>
 
 ### 🖼️ Gallery
-[Leonida Guide](https://kevincusnir.com/leonida) · [Fullstack 2026](https://kevincusnir.com/fullstack2026) · [Christopher Rodríguez](https://kevincusnir.com/christopher) · [All 14 projects](./docs/PROJECTS.md)
+[Leonida Guide](https://kevincusnir.com/leonida) · [PassKey Desktop](https://github.com/LiriothTeltanion/PassKey-Desktop) · [Christopher Rodríguez](https://kevincusnir.com/christopher) · [All 14 projects](./docs/PROJECTS.md)
 <p align="center">
   <a href="https://kevincusnir.com/leonida"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="49%" alt="Bilingual mission journal at the prologue" /></a>
-  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Coursework browser with week and exercise filters" /></a>
+  <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><img src="./assets/gallery/studio-219/passkey.png" width="49%" alt="Offline desktop vault with ten fictional entries" /></a>
   <a href="https://kevincusnir.com/christopher"><img src="./assets/gallery/2027-01-01/christopher.jpg" width="49%" alt="English teacher portfolio and course selection" /></a>
   <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="49%" alt="Rock radio site with a studio microphone" /></a>
 </p>
@@ -316,7 +317,8 @@ Country boundaries and deterministic tiny-state markers represent 195 sovereign 
 **Coverage:** Python, OOP, SQL, JavaScript, React, Redux, Node.js, Express, JWT, TypeScript, Git/GitHub and deployment.  
 **[Coursework](https://github.com/LiriothTeltanion/Fullstack2026)** · Run the exercises alongside their source and tests.
 
-The course archive keeps early solutions alongside later projects.
+[Open Fullstack2026 live demo](https://kevincusnir.netlify.app) · [Fullstack2026 source](https://github.com/LiriothTeltanion/Fullstack2026) · [Developers Institute exercises](https://kevincusnir.netlify.app/code.html?demos=1)
+[Python Fibonacci](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [SQL orders](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React calculator](https://kevincusnir.netlify.app/react/lab-45/index.html)
 
 </details>
 

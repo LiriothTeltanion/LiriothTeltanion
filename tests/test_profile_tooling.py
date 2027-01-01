@@ -344,11 +344,9 @@ class GeneratedProfileContractTests(unittest.TestCase):
     def test_flagship_evidence_is_visible_without_opening_a_toggle(self) -> None:
         """GitHub renders <details> collapsed, so evidence inside one is invisible.
 
-        Every Ivrit Sheli capture used to live inside the product-tour toggle.
-        A recruiter who merely scrolled the profile saw a picture for Nova Music
-        Lab and nothing at all for the project with the largest test suite. The
-        still frame has to sit outside; the moving tour may stay behind the
-        toggle, because motion should be asked for and evidence should not.
+        Still frames must remain visible in both modes. The Ivrit recording
+        also belongs in the reading flow, with the still chosen automatically
+        when someone has asked their device for less motion.
         """
         for mode, name in (
             (mode, name)
@@ -362,9 +360,14 @@ class GeneratedProfileContractTests(unittest.TestCase):
             outside = re.sub(r"(?is)<details\b.*?</details>", "", content)
             with self.subTest(mode=mode, project=name):
                 self.assertIn(still, outside, f"{still} must render without a click")
-                self.assertNotIn(
-                    tour, outside, f"{tour} is motion and belongs behind the toggle"
-                )
+                if name == "Ivrit Sheli":
+                    pictures = re.findall(r"(?is)<picture>(.*?)</picture>", outside)
+                    clips = [picture for picture in pictures if tour in picture]
+                    self.assertEqual(1, len(clips))
+                    self.assertIn('media="(prefers-reduced-motion: reduce)"', clips[0])
+                    self.assertIn(f'srcset="./{still}"', clips[0])
+                else:
+                    self.assertNotIn(tour, outside, f"{tour} remains in the desktop walkthrough")
 
     def test_every_picture_source_can_actually_win(self) -> None:
         """A <source> whose file a broader earlier query already claims is dead.
@@ -382,13 +385,34 @@ class GeneratedProfileContractTests(unittest.TestCase):
                         len(files), len(set(files)), "a source repeats an earlier srcset"
                     )
 
-    def test_first_screen_uses_english_portfolio_and_course_demos(self) -> None:
+    def test_product_first_screen_and_runnable_education_examples(self) -> None:
         links = self.data["links"]
         for mode in ("compact", "expanded"):
-            header = build_profile.render_profile(self.data, mode).split("## ⚡", 1)[0]
+            profile = build_profile.render_profile(self.data, mode)
+            header, education = profile.split("🎓 Education and structured learning", 1)
+            above_fold = profile.split("## ⚡", 1)[0]
             with self.subTest(mode=mode):
-                for key in ("portfolio_en", "course_python", "course_sql", "course_react"):
-                    self.assertIn(f"]({links[key]})", header)
+                self.assertIn(f"]({links['portfolio_en']})", above_fold)
+                self.assertNotIn("Fullstack2026", header)
+                for key in ("course_python", "course_sql", "course_react"):
+                    self.assertIn(f"]({links[key]})", education)
+                    self.assertNotIn(links[key], header)
+                cards = header.split("<table><tr>", 1)[1].split("</table>", 1)[0]
+                for slug in ("novadaw", "novamusiclab", "ivritsheli", "novafit"):
+                    self.assertIn(f'href="https://kevincusnir.com/{slug}"', cards)
+                self.assertEqual(4, cards.count("assets/service-marks/"))
+                self.assertIn("NovaDAW-Studio#instrument-gallery", profile)
+                for asset in ("ivrit-sheli-2140-today-desktop.webp", "ivrit-sheli-2140-tour.gif",
+                              "gallery/studio-219/words-en-1360.webp", "gallery/studio-219/today-en-940.webp"):
+                    before_view = profile.split(f'src="./assets/{asset}"', 1)
+                    self.assertEqual(len(before_view), 2)
+                    self.assertEqual(before_view[0].count("<details>"), before_view[0].count("</details>"))
+        for name in ("PROFILE_ES.md", "PROFILE_HE.md"):
+            text = (Path(__file__).resolve().parents[1] / name).read_text(encoding="utf-8")
+            introduction, course = text.split("### 📚 Fullstack2026", 1)
+            for key in ("course_python", "course_sql", "course_react"):
+                self.assertIn(links[key], course)
+                self.assertNotIn(links[key], introduction)
 
     def test_directory_and_linktree_are_unique_on_each_first_screen(self) -> None:
         links = self.data["links"]
@@ -461,10 +485,10 @@ class GeneratedProfileContractTests(unittest.TestCase):
             "deterministic synthetic records",
             "3d-worlds-showcase-poster.jpg",
             "casa-bat-yam-3d-tour-poster.jpg",
-            "gallery/2027-01-01/novafit.jpg",
+            "gallery/studio-219/fit-week.png",
             "gallery/2027-01-01/leonida.jpg",
-            "gallery/2027-01-01/fullstack2026.jpg",
-            "gallery/2027-01-01/ivritsheli.jpg",
+            "gallery/studio-219/neon-960.webp",
+            "gallery/studio-219/today-en-940.webp",
             "[Desktop & mobile gallery](./docs/PROJECTS.md)",
             "Source manifest v4.4.0",
             "161 discovered automated tests",

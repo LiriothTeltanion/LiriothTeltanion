@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title desc">
+  <title id="title">Offline vault</title>
+  <desc id="desc">A shield with a keyhole.</desc>
+  <defs>
+    <linearGradient id="ink" x2=".42" y2="1"><stop stop-color="#94703E"/><stop offset="1" stop-color="#292339"/></linearGradient>
+    <linearGradient id="rim" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#ACFFDF" stop-opacity=".55"/></linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="18" fill="url(#ink)" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M5 26V18Q5 5 20 5H43Q53 5 57 12Q25 7 5 26" fill="#fff" opacity=".15"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="4.3" fill="none">
+    <path d="M14 13Q32 18 50 13V31Q50 45 32 54 14 45 14 31Z" stroke="#fff"/>
+    <path d="M32 32A5 5 0 1 0 31.99 32 M32 32V41" stroke="#ACFFDF"/>
+  </g>
+</svg>
