@@ -296,7 +296,8 @@ def validate_localized_profiles(
     )
 
     stable_urls = {
-        _text(links.get("portfolio"), "profile.links.portfolio"),
+        *(_text(links.get(key), f"profile.links.{key}")
+          for key in ("course_python", "course_sql", "course_react")),
         _text(links.get("github"), "profile.links.github"),
         _text(links.get("linkedin"), "profile.links.linkedin"),
         _text(links.get("email"), "profile.links.email"),
@@ -359,6 +360,14 @@ def validate_localized_profiles(
         mailto = _text(links.get("email"), "profile.links.email")
         if mailto in content:
             present_urls.add(mailto)
+        # The English and Hebrew routes share the Spanish root as a prefix.
+        # Check exact Markdown destinations, including the first portfolio link.
+        portfolio_key = "portfolio_he" if locale == "he" else "portfolio"
+        portfolio = _text(links.get(portfolio_key), f"profile.links.{portfolio_key}")
+        portfolio_root = _text(links.get("portfolio"), "profile.links.portfolio")
+        portfolio_links = {url for url in present_urls if url.startswith(portfolio_root)}
+        if portfolio_links != {portfolio}:
+            problems.append(f"{path.name} must use its localized portfolio URL: {portfolio}")
         for missing_url in sorted(stable_urls - present_urls):
             problems.append(f"{path.name} is missing canonical URL: {missing_url}")
 

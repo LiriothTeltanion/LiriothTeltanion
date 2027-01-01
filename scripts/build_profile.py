@@ -44,7 +44,11 @@ IDENTITY_FIELDS = (
     "name",
     "positioning",
 )
-LINK_FIELDS = ("cv_en", "cv_es", "cv_he", "email", "github", "linkedin", "portfolio", "portfolio_en", "youtube")
+LINK_FIELDS = (
+    "cv_en", "cv_es", "cv_he", "email", "github", "linkedin",
+    "portfolio", "portfolio_en", "portfolio_he", "youtube",
+    "course_python", "course_sql", "course_react",
+)
 PROJECT_FIELDS = (
     "demo",
     "evidence",
@@ -1060,12 +1064,9 @@ def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
         )
         if index % 2 == 1:
             lines.append("</tr>")
-    course = by_name["Fullstack2026"]
     lines.extend(
         [
             "</table>",
-            "",
-            f"**Coursework:** [Fullstack2026]({course['source']}) holds fourteen weeks of exercises, from Python to React and Redux.",
             "",
         ]
     )
@@ -1100,6 +1101,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
     skills = data["skills"]
     novafit = next(project for project in projects if project["name"] == "NovaFit")
     ivrit = next(project for project in projects if project["name"] == "Ivrit Sheli")
+    course = next(project for project in projects if project["name"] == "Fullstack2026")
     ivrit_header_url = ivrit.get("demo") or ivrit["source"]
     ivrit_header_label = "א Ivrit Sheli live" if ivrit.get("demo") else "א Ivrit Sheli"
     novafit_sync = novafit["portfolio_sync"]
@@ -1124,6 +1126,8 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         '  <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />',
         "</picture>",
         "",
+        f"**Try my [coursework]({course['source']})** · [Python Fibonacci]({links['course_python']}) · [SQL orders]({links['course_sql']}) · [React calculator]({links['course_react']})",
+        "",
         "[Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Websites](#-live-websites) · [Global](#-global-communication) · [Contact](#-contact)",
         "",
         "</div>",
@@ -1132,17 +1136,17 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         "",
         "## ⚡ Recruiter snapshot",
         "",
-        f"I’m **{identity['name']}**, born in **{identity['birthplace']}** and now based in **{identity['location']}**. {identity['positioning']} I study **{data['education']['program']}** ({data['education']['period']}).",
+        f"{identity['positioning']} My [Developers Institute exercises]({course['demo']}/code.html?demos=1) span fourteen weeks, from Python to React and Redux.",
         "",
-        f"> **{identity['availability']}.** Best fit: a junior team with mentorship, real users, thoughtful review and room for structured creativity.",
+        f"> **{identity['availability']}.** I value mentorship, code review and direct feedback from users.",
         "",
         *_render_project_cards(projects),
-        "| What I can prove publicly | Strongest evidence |",
-        "|---|---|",
-        "| React and TypeScript product work | Nova Music Lab, Ivrit Sheli and Christopher Rodríguez Portfolio |",
-        f"| Full-stack, Python and data persistence | Ivrit Sheli v{ivrit['release_evidence']['version']} with FastAPI/PostgreSQL; NovaFit v{novafit_version} with Python/SQLite |",
-        "| Data, accessibility and multilingual UX | Honest source-aware analytics; EN/ES/HE, RTL, keyboard and reduced-motion work |",
-        f"| Delivery discipline | {ivrit['release_evidence']['total_tests']}-test full-stack proof, Docker, CI, live deployments, bundle budgets and release checks |",
+        "### Inside the projects",
+        "",
+        "- **Frontend** · React and TypeScript in Nova Music Lab, Ivrit Sheli and Christopher Rodríguez Portfolio.",
+        f"- **Data** · Ivrit Sheli v{ivrit['release_evidence']['version']} uses FastAPI and PostgreSQL. NovaFit v{novafit_version} stores data locally with Python and SQLite.",
+        "- **Accessibility** · English, Spanish and Hebrew, right-to-left layouts, keyboard navigation and reduced motion.",
+        f"- **Delivery** · {ivrit['release_evidence']['total_tests']} Ivrit Sheli tests, Docker, CI, deployment and bundle checks.",
         "",
         "### Try one lesson",
         "",
@@ -1206,7 +1210,8 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             "- **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site in HTML, CSS and JavaScript.",
             '- **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)** — a seaside house you can walk through. Three.js and plain ES modules. [Source](https://github.com/LiriothTeltanion/CasaBatYam3D)',
             '- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** — an offline password manager for the desktop. Python, Tkinter and SQLite, with 88 automated tests.',
-            '- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. JavaScript and Web Audio; Spanish interface. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio) Private project: [Nova TV case study](./docs/case-studies/nova-tv.md)',
+            '- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. JavaScript and Web Audio; Spanish interface. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio)',
+            '- **[Nova TV case study](./docs/case-studies/nova-tv.md)** — a look inside a private project.',
             "",
             f'<p align="center"><a href="{links['portfolio_en']}"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>',
             '  <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a> <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><img src="./assets/gallery/2026-12-27/casa-bat-yam-3d.jpg" width="49%" alt="Casa Bat Yam 3D from the street, with its garden, terrace and the sea behind" /></a> <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey unlocking a vault, finding an entry and copying its password with a countdown" /></picture></a> <a href="https://liriothteltanion.github.io/NovaDAW-Studio/"><img src="./assets/gallery/2026-12-28/nova-daw-stage.jpg" width="49%" alt="Nova DAW showing six recorded violins on an opera stage, with ways to play them and a keyboard" /></a>',
@@ -1643,16 +1648,14 @@ def _render_secondary(data: Mapping[str, Any]) -> dict[str, list[str]]:
         f"**{education['program']}**  ",
         f"{education['period']}  ",
         f"**Coverage:** {education['coverage']}  ",
-        f"**Current status:** {education['current']}",
+        f"**[Coursework](https://github.com/LiriothTeltanion/Fullstack2026)** · {education['current']}",
         "",
-        "The public learning archive remains separate from production-ready projects so recruiters can distinguish progression from finished product evidence.",
+        "The course archive keeps early solutions alongside later projects.",
     ]
     identity_lines = [
-        "**Kevin** is the professional engineering identity: implementation, debugging, documentation, responsibility and collaboration.",
+        f"I’m **Kevin Cusnir**, from **{data['identity']['birthplace']}**. I write, debug, test and document my software.",
         "",
-        "**Lirioth Teltanion** is the creative signature: music technology, visual language, narrative systems, experimental interfaces and generative art.",
-        "",
-        "Together, these identities make technically sound products easier to understand, remember and enjoy.",
+        "I sign my music tools, visual experiments and generative art as **Lirioth Teltanion**.",
     ]
     return {
         "approach": approach,

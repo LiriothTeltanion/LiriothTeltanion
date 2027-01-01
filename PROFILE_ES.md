@@ -1,12 +1,14 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.16.1; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
+<!-- canonical-project-facts: profile=2.16.2; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
 
 [English](./README.md) · **Español** · [עברית](./PROFILE_HE.md)
 
 [🌐 Portfolio de Kevin Cusnir](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
 
 **[Prueba Ivrit Sheli en español](https://ivrit-sheli.onrender.com/?collection=illustrated&volume=3&lang=es)** · [Escríbeme](mailto:kevincusnir@gmail.com)
+
+**[Ejercicios del curso](https://github.com/LiriothTeltanion/Fullstack2026)** · [Fibonacci en Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [Pedidos en SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [Calculadora en React](https://kevincusnir.netlify.app/react/lab-45/index.html)
 
 Creé Ivrit Sheli para aprender hebreo con ilustraciones. Puedes practicar 12 palabras sin registrarte. Separé las ilustraciones de la tercera lección para que la primera se abra sin descargarlas.
 
@@ -27,12 +29,10 @@ Cuatro sitios que puedes abrir ahora mismo, construidos y publicados por mí:
   </picture>
 </a>
 
-| Sitio | Qué es | Qué hice |
-|---|---|---|
-| [Mi portafolio en línea](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) | Página trilingüe ES/EN/HE con mis aplicaciones, un video corto y mis CV | Concepto y contenido, construido con OpenAI Codex, hebreo de derecha a izquierda, temas claro/oscuro y descarga de CV |
-| [Portafolio de Christopher Rodríguez](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) | Sitio bilingüe EN/ES para un profesor de inglés, con un buscador de programas para cuatro bootcamps en línea | Diseño, desarrollo con React + TypeScript + Tailwind, una URL por idioma, temas claro/oscuro, accesibilidad y publicación en GitHub Pages |
-| [Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/) | Museo interactivo de historia musical que funciona entero en el navegador | Diseño de producto, app en React + TypeScript, visualizaciones de datos, EN/ES/HE con diseño de derecha a izquierda y pruebas automatizadas |
-| [Jetstream89](https://liriothteltanion.github.io/Jetstream89/) | Radio de rock retrofuturista y sitio para descubrir música | Concepto, desarrollo en HTML/CSS/JavaScript, interfaz bilingüe y publicación estática |
+- **[Mi portafolio en línea](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)** — Página trilingüe ES/EN/HE con mis aplicaciones, un video corto y mis CV. Concepto y contenido, construido con OpenAI Codex, hebreo de derecha a izquierda, temas claro/oscuro y descarga de CV.
+- **[Portafolio de Christopher Rodríguez](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)** — Sitio bilingüe EN/ES para un profesor de inglés, con un buscador de programas para cuatro bootcamps en línea. Diseño, desarrollo con React + TypeScript + Tailwind, una URL por idioma, temas claro/oscuro, accesibilidad y publicación en GitHub Pages.
+- **[Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/)** — Museo interactivo de historia musical que funciona entero en el navegador. Diseño de producto, app en React + TypeScript, visualizaciones de datos, EN/ES/HE con diseño de derecha a izquierda y pruebas automatizadas.
+- **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — Radio de rock retrofuturista y sitio para descubrir música. Concepto, desarrollo en HTML/CSS/JavaScript, interfaz bilingüe y publicación estática.
 
 | Mi portafolio en línea | Portafolio de Christopher Rodríguez 1.4.0 |
 |---|---|
@@ -113,7 +113,7 @@ Caso de colaboración real: portafolio bilingüe React/TypeScript para un educad
 
 ### 📚 Fullstack2026
 
-Repositorio de mi curso en Developers Institute: catorce semanas, desde Python y programación orientada a objetos hasta JavaScript, TypeScript, SQL, Node.js, React y Redux. Tiene más de 100 archivos de pruebas automatizadas y muestra los avisos de calidad que siguen abiertos.
+Mis catorce semanas de ejercicios en Developers Institute van desde Python y programación orientada a objetos hasta React y Redux. La [biblioteca](https://kevincusnir.netlify.app/code.html?demos=1) permite ejecutar 277 ejemplos y ver su código. Prueba a dividir entre cero en la calculadora y comprueba que el error no se guarda en el historial.
 
 - [Muestra de ejercicios](https://kevincusnir.netlify.app)
 - [Repositorio](https://github.com/LiriothTeltanion/Fullstack2026)

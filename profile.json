@@ -1,17 +1,16 @@
 {
-  "profile_version": "2.16.1",
+  "profile_version": "2.16.2",
   "release": {
-    "title": "Profile 2.16.1 — Public Projects Edition",
-    "tag": "v2.16.1",
+    "title": "Profile 2.16.2 — Public Projects Edition",
+    "tag": "v2.16.2",
     "status": "released",
-    "prepared_on": "2026-12-30",
-    "baseline": "Profile 2.16.0 — Public Projects Edition",
-    "summary": "Portfolio links open in the language of the page that carries them.",
+    "prepared_on": "2027-01-01",
+    "baseline": "Profile 2.16.1 — Public Projects Edition",
+    "summary": "Three browser exercises connect the profile to the course repository in English, Spanish and Hebrew.",
     "focus": [
-      "English profile links open the English portfolio page",
-      "Ivrit Sheli 2.14.0 facts and pictures replace the 2.13.0 set in English, Spanish and Hebrew",
-      "NovaFit test and visual counts follow its published manifest",
-      "The visual payload check also counts WebP files"
+      "Run Python, PostgreSQL and React examples directly from the profile",
+      "Open the portfolio in the language of each profile",
+      "Read the project descriptions on a phone without scrolling across a table"
     ],
     "public_data_boundary": "Only public repository facts, deterministic or synthetic demonstration visuals and reviewed sanitized live captures are included; no private learning history, wellness history, runtime database record, secret, provider credential or personal export is published."
   },
@@ -21,7 +20,7 @@
     "birthplace": "San Cristóbal, Venezuela",
     "headline": "Junior Frontend & Full-Stack Developer · Creative Technologist",
     "location": "Beersheba, Israel",
-    "positioning": "I build React, TypeScript, Python and SQL products with accessible multilingual UX, data honesty and practical automation.",
+    "positioning": "I build multilingual web apps with React, TypeScript, Python and SQL. My projects pair Hebrew and English interfaces with keyboard navigation and automated tests.",
     "availability": "Open to junior frontend, full-stack and creative-technology opportunities"
   },
   "links": {
@@ -33,7 +32,11 @@
     "cv_en": "https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md",
     "cv_es": "https://github.com/LiriothTeltanion/CV/blob/main/CV_ES.md",
     "cv_he": "https://github.com/LiriothTeltanion/CV/blob/main/CV_HE.md",
-    "youtube": "https://www.youtube.com/@KevinCusnir"
+    "youtube": "https://www.youtube.com/@KevinCusnir",
+    "portfolio_he": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/",
+    "course_python": "https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci",
+    "course_sql": "https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders",
+    "course_react": "https://kevincusnir.netlify.app/react/lab-45/index.html"
   },
   "languages": [
     {
@@ -249,13 +252,13 @@
       "name": "Fullstack2026",
       "icon": "📚",
       "status": "Fourteen-week course archive",
-      "problem": "Course exercises need context, progression and reproducible quality checks.",
-      "solution": "One repository that follows my course from Python and OOP to JavaScript, TypeScript, SQL, Node.js, React and Redux.",
+      "problem": "How can a reader check an exercise without installing the stack?",
+      "solution": "I paired each exercise folder with a browser demo and a source viewer.",
       "stack": "Python · JavaScript · TypeScript · React · Redux · Node.js · SQL",
-      "evidence": "Fourteen course weeks, more than 100 automated test files, CI, and a list of the lint findings still open",
+      "evidence": "277 demo entries across fourteen weeks, with 100+ test files and CI",
       "source": "https://github.com/LiriothTeltanion/Fullstack2026",
       "demo": "https://kevincusnir.netlify.app",
-      "role_signal": "Learning progression · problem solving · Git/PR discipline",
+      "role_signal": "Python, SQL and React exercises · test coverage",
       "highlights": [
         "Python and OOP foundations",
         "DOM, asynchronous JavaScript, TypeScript, Node and SQL",
@@ -350,7 +353,7 @@
     "program": "Full-Stack Development — Developers Institute, Israel",
     "period": "2025–2026",
     "coverage": "Python, OOP, SQL, JavaScript, React, Redux, Node.js, Express, JWT, TypeScript, Git/GitHub and deployment.",
-    "current": "Completing and converting remaining coursework into tested, deployable portfolio evidence."
+    "current": "Run the exercises alongside their source and tests."
   },
   "review_path": [
     {
