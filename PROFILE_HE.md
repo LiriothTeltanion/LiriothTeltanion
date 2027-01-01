@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.17.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
+<!-- canonical-project-facts: profile=2.18.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
 
 [English](./README.md) · [Español](./PROFILE_ES.md) · **עברית**
 
@@ -17,6 +17,10 @@
 בניתי את ״עברית שלי״ כדי לעזור ללומדים לתרגל עברית באמצעות איורים. אפשר לנסות 12 מילים בלי להירשם. האיורים של השיעור השלישי נטענים רק כשפותחים אותו, כך שהם לא מכבידים על טעינת השיעור הראשון.
 
 </div>
+
+**[כיוון תוף הבס](https://kevincusnir.com/novadaw) · [ביקור במרפסת בשקיעה](https://kevincusnir.com/casabatyam3d)**
+
+<p align="center"><a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-drums.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-drums-inline.gif" width="49%" alt="כיוון תוף הבס בחצאי טון ומעבר בין ערכות תופים" /></picture></a> <a href="https://kevincusnir.com/casabatyam3d"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/casa-bat-yam.jpg" /><img src="./assets/gallery/2027-01-01/casa-bat-yam-inline.gif" width="49%" alt="סיבוב הבית ומעבר בין הסלון, המרפסת בשקיעה והבריכה בלילה" /></picture></a></p>
 
 ## מפתח Frontend ו־Full-Stack ג׳וניור · טכנולוג יצירתי
 
@@ -76,7 +80,7 @@
   <a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/2027-01-01/novafit.jpg" width="32%" alt="שבוע לדוגמה בגרסת ההדגמה של NovaFit" /></a>
   <a href="https://kevincusnir.com/leonida"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="32%" alt="מדריך דו־לשוני בתחילת העלילה" /></a>
   <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="32%" alt="קטלוג תרגילים לפי שבוע" /></a>
-  <a href="https://kevincusnir.com/danny"><img src="./assets/gallery/2027-01-01/danny.jpg" width="32%" alt="תיק עבודות למוזיקאי עם גיטרה על הבמה" /></a>
+  <a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-filter-inline.gif" width="32%" alt="שינוי תדר החיתוך והתהודה בסינתיסייזר בס" /></picture></a>
   <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="32%" alt="אתר רדיו רוק עם מיקרופון אולפן" /></a>
   <a href="https://kevincusnir.com/herolo"><img src="./assets/gallery/2027-01-01/herolo.jpg" width="32%" alt="חיפוש ותחזית מזג אוויר" /></a>
   <a href="https://kevincusnir.com/storytelling"><img src="./assets/gallery/2027-01-01/storytelling.jpg" width="32%" alt="כניסה והרשמה לכתיבה משותפת" /></a>
@@ -86,7 +90,7 @@
   <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, המשרד הווירטואלי בתלת־ממד של סוכני ה־AI שלי, שפועל מקומית במחשב שלי, במצב ביקור עם שולחנות, צמחים ומרפסת" />
 </p>
 
-הצילומים מ־2026-12-15, וצילום Crystal Signal מ־2026-12-17.
+הגלריה וההדגמות עודכנו ב־1 בינואר 2027. התמונות של Crystal Signal ושל Estudio Nova נשמרו מארכיון דצמבר.
 
 דוגמת Full-Stack: ‏[Ivrit Sheli](https://ivrit-sheli.onrender.com) ‏(React + FastAPI + PostgreSQL). ייתכן שיידרש לשרת ההדגמה החינמי כדקה כדי לעלות.
 

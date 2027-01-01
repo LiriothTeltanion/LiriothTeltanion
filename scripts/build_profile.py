@@ -985,7 +985,7 @@ def _require_unique(
 def _render_public_lesson(ivrit: Mapping[str, Any]) -> list[str]:
     """Keep the lesson separate from the versioned release gallery.
 
-    The screenshot and source links refer to the same revision. The demo URL
+    The recording shows the public lesson. Its implementation links stay pinned. The demo URL
     follows hosting changes and disappears when the manifest marks it offline.
     """
     if not ivrit.get("demo") or ivrit["portfolio_sync"]["demo_status"] == "unavailable":
@@ -993,15 +993,15 @@ def _render_public_lesson(ivrit: Mapping[str, Any]) -> list[str]:
     lesson = ivrit["demo"].rstrip("/") + "/?collection=illustrated&volume=3&lang="
     revision = "2235c0c8fcde63a99c592745d6eba2f8b4c1fad6"
     source = f"{ivrit['source']}/blob/{revision}/frontend"
-    gallery = "./assets/gallery/2026-12-21/ivrit-v3-he"
+    gallery = "./assets/gallery/2027-01-01/ivrit-lesson"
     return [
         f"**[Try Ivrit Sheli in English]({lesson}en)** · 12 Hebrew words · No sign-in · **[לשיעור בעברית]({lesson}he)**",
         "",
-        "I built this app with React, FastAPI and PostgreSQL. Open **Example** under **חלון** (window) to read a sentence.",
+        "I built this app with React, FastAPI and PostgreSQL. Select **Example** under **חלון** (window) to read a sentence.",
         "",
-        f'<p align="center"><a href="{lesson.replace("&", "&amp;")}he"><picture>',
-        f'  <source media="(max-width: 640px)" srcset="{gallery}-narrow.jpg" />',
-        f'  <img src="{gallery}.jpg" width="100%" alt="Open lesson three in Hebrew. Illustrated cards pair להקשיב (to listen) and חלון (window) with their pronunciations." />',
+        f'<p align="center"><a href="{lesson.replace("&", "&amp;")}en"><picture>',
+        f'  <source media="(max-width: 640px)" srcset="{gallery}-mobile.jpg" />',
+        f'  <source media="(prefers-reduced-motion: reduce)" srcset="{gallery}.jpg" /><img src="{gallery}-inline.gif" width="100%" alt="Open examples for two Hebrew words, including חלון (window), with the interface set to English." />',
         "</picture></a></p>",
         "",
         f"I [load this artwork on demand]({source}/src/components/SemanticWordIllustration.tsx#L93-L128) so lesson one skips the download. [Playwright test]({source}/e2e/illustrated-collection.spec.ts#L85-L105) · First load may take a minute.",
@@ -1041,11 +1041,11 @@ def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
             f"Python · Tkinter · SQLite · {novafit_tests} tests",
         ),
         (
-            "Christopher Rodríguez Portfolio",
-            "gallery/2027-01-01/christopher.jpg",
-            "Christopher Rodríguez portfolio home page",
-            "A bilingual site for an English teacher.",
-            "React · TypeScript · Tailwind CSS",
+            "Fullstack2026",
+            "gallery/2027-01-01/fullstack2026.jpg",
+            "Course exercises with a week selector and live demos",
+            "Run a Python exercise, a SQL query or a React calculator.",
+            "Python · SQL · Node.js · React",
         ),
     )
     lines = []
@@ -1054,7 +1054,7 @@ def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
         # Each card links to a stable public path even if the app changes hosts.
         target = "https://kevincusnir.com/" + Path(image).stem
         if index % 2 == 0:
-            lines.append("<tr>" if index else "<table><tr>")
+            lines.append("</tr><tr>" if index else "<table><tr>")
         code = f'<a href="{project["source"]}">Code</a>'
         links = f'<a href="{target}">Open</a> · {code}' if project.get("demo") else code
         # One line per cell: GitHub renders it the same and the README keeps
@@ -1064,11 +1064,9 @@ def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
             f'<img src="./assets/{image}" width="100%" alt="{alt}" /></a><br>'
             f"<strong>{name}</strong><br>{purpose}<br><sub>{proof}</sub><br>{links}</td>"
         )
-        if index % 2 == 1:
-            lines.append("</tr>")
     lines.extend(
         [
-            "</table>",
+            "</tr></table>",
             "",
         ]
     )
@@ -1114,8 +1112,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             f"release-title: {release['title']} -->"
         ),
         "",
-        '<a id="top"></a>',
-        '<div align="center">',
+        '<a id="top"></a><div align="center">',
         "",
         f"# {identity['name']} · Junior Full-Stack Developer",
         "",
@@ -1129,7 +1126,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         '  <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />',
         "</picture>",
         "",
-        f"**Try my [coursework]({course['source']})** · [Python Fibonacci]({links['course_python']}) · [SQL orders]({links['course_sql']}) · [React calculator]({links['course_react']})",
+        f"**Try my [coursework]({course['source']})** · [Python Fibonacci]({links['course_python']}) · [SQL orders]({links['course_sql']}) · [React calculator]({links['course_react']}) · [Express API](https://github.com/LiriothTeltanion/Fullstack2026/blob/main/Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/CollaborativeStorytellingApp/server/routes/storiesRoutes.js)",
         "",
         "[Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Websites](#-live-websites) · [Global](#-global-communication) · [Contact](#-contact)",
         "",
@@ -1145,6 +1142,9 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         "",
         *_render_project_cards(projects),
         "### Inside the projects",
+        "",
+        "**[Tune a kick drum](https://kevincusnir.com/novadaw) · [Explore a 3D house](https://kevincusnir.com/casabatyam3d) · [Pitch editor and VST3](./docs/PROJECTS.md#in-motion)**",
+        '<p align="center"><a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-drums.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-drums-inline.gif" width="49%" alt="English preview of the drum editor showing pitch and kit changes" /></picture></a> <a href="https://kevincusnir.com/casabatyam3d"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/casa-bat-yam.jpg" /><img src="./assets/gallery/2027-01-01/casa-bat-yam-inline.gif" width="49%" alt="Rotate the house and visit the living room, terrace at sunset and pool at night" /></picture></a></p>',
         "",
         "- **Frontend** · React and TypeScript in Nova Music Lab, Ivrit Sheli and Christopher Rodríguez Portfolio.",
         f"- **Data** · Ivrit Sheli v{ivrit['release_evidence']['version']} uses FastAPI and PostgreSQL. NovaFit v{novafit_version} stores data locally with Python and SQLite.",
@@ -1213,22 +1213,22 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             "- **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site in HTML, CSS and JavaScript.",
             '- **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)** — a seaside house you can walk through. Three.js and plain ES modules. [Source](https://github.com/LiriothTeltanion/CasaBatYam3D)',
             '- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** — an offline password manager for the desktop. Python, Tkinter and SQLite, with 88 automated tests.',
-            '- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. JavaScript and Web Audio; Spanish interface. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio)',
+            '- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. Built with JavaScript and Web Audio. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio)',
             '- **[Nova TV case study](./docs/case-studies/nova-tv.md)** — a look inside a private project.',
             "",
             f'<p align="center"><a href="{links['portfolio_en']}"><img src="./assets/gallery/2027-01-01/portfolio.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>',
-            '  <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/gallery/2027-01-01/christopher.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a> <a href="https://kevincusnir.com/casabatyam3d"><img src="./assets/gallery/2027-01-01/casabatyam3d.jpg" width="49%" alt="Three-dimensional coastal house viewed from the street" /></a> <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey unlocking a vault, finding an entry and copying its password with a countdown" /></picture></a> <a href="https://kevincusnir.com/novadaw"><img src="./assets/gallery/2027-01-01/novadaw.jpg" width="49%" alt="Music workspace and starter templates in Spanish" /></a>',
+            '  <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/gallery/2027-01-01/christopher.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a> <a href="https://kevincusnir.com/casabatyam3d"><img src="./assets/gallery/2027-01-01/casabatyam3d.jpg" width="49%" alt="Three-dimensional coastal house viewed from the street" /></a> <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey unlocking a vault, finding an entry and copying its password with a countdown" /></picture></a> <a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-filter-inline.gif" width="49%" alt="English preview of bass synth cutoff and resonance" /></picture></a>',
             "</p>",
             "",
             '<details><summary>3D portfolio · scenes and the first version of the house</summary>',
             '<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Four WebGL scenes from the 3D portfolio" /></picture></a> <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Five views of the Bat Yam concept home" /></picture></a></p></details>',
             '',
             "### 🖼️ Gallery",
-            "[Leonida Guide](https://kevincusnir.com/leonida) · [Fullstack 2026](https://kevincusnir.com/fullstack2026) · [Danny Arango](https://kevincusnir.com/danny) · [All 15 projects](./docs/PROJECTS.md)",
+            "[Leonida Guide](https://kevincusnir.com/leonida) · [Fullstack 2026](https://kevincusnir.com/fullstack2026) · [Christopher Rodríguez](https://kevincusnir.com/christopher) · [All 14 projects](./docs/PROJECTS.md)",
             '<p align="center">',
             '  <a href="https://kevincusnir.com/leonida"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="32%" alt="Bilingual mission journal at the prologue" /></a>',
             '  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="32%" alt="Coursework browser with week and exercise filters" /></a>',
-            '  <a href="https://kevincusnir.com/danny"><img src="./assets/gallery/2027-01-01/danny.jpg" width="32%" alt="Musician portfolio with a guitar on stage" /></a>',
+            '  <a href="https://kevincusnir.com/christopher"><img src="./assets/gallery/2027-01-01/christopher.jpg" width="32%" alt="English teacher portfolio and course selection" /></a>',
             '  <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="32%" alt="Rock radio site with a studio microphone" /></a>',
             '  <a href="https://kevincusnir.com/herolo"><img src="./assets/gallery/2027-01-01/herolo.jpg" width="32%" alt="Weather search and forecast for a sample city" /></a>',
             '  <a href="https://kevincusnir.com/storytelling"><img src="./assets/gallery/2027-01-01/storytelling.jpg" width="32%" alt="Sign-in and registration tabs for the collaborative editor" /></a>',

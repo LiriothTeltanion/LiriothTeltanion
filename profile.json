@@ -1,15 +1,15 @@
 {
-  "profile_version": "2.17.0",
+  "profile_version": "2.18.0",
   "release": {
-    "title": "Profile 2.17.0 — Project Gallery",
-    "tag": "v2.17.0",
-    "status": "released",
+    "title": "Profile 2.18.0 — Projects in Motion",
+    "tag": "v2.18.0",
+    "status": "release-candidate",
     "prepared_on": "2027-01-01",
-    "baseline": "Profile 2.16.3 — Public Projects Edition",
-    "summary": "Browse public projects on desktop and mobile and open each one from a short URL.",
+    "baseline": "Profile 2.17.0 — Project Gallery",
+    "summary": "See real interactions in a Hebrew lesson, a music studio and a 3D house.",
     "focus": [
-      "Explore real screens at two widths",
-      "Use permanent project paths across all three languages",
+      "Open runnable coursework from the first four cards",
+      "Watch short product demonstrations with still images for reduced motion",
       "Distinguish live tools from samples and desktop walkthroughs"
     ],
     "public_data_boundary": "Only public repository facts, deterministic or synthetic demonstration visuals and reviewed sanitized live captures are included; no private learning history, wellness history, runtime database record, secret, provider credential or personal export is published."
