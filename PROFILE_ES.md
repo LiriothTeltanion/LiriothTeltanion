@@ -150,13 +150,13 @@ Ivrit Sheli 2.14.0 ya convierte ese objetivo full-stack en evidencia pública y 
 
 ### 📚 Fullstack2026
 
-**[Ejercicios del curso](https://github.com/LiriothTeltanion/Fullstack2026)** · [Fibonacci en Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [Pedidos en SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [Calculadora en React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+**[Ejercicios del curso](https://github.com/LiriothTeltanion/Fullstack2026)** · [Fibonacci en Python](https://kevin-fullstack2026.vercel.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [Pedidos en SQL](https://kevin-fullstack2026.vercel.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [Calculadora en React](https://kevin-fullstack2026.vercel.app/react/lab-45/index.html)
 
 <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Catálogo con filtros por semana y ejercicio" /></a>
 
-Mis catorce semanas de ejercicios en Developers Institute van desde Python y programación orientada a objetos hasta React y Redux. La [biblioteca](https://kevincusnir.netlify.app/code.html?demos=1) permite ejecutar 277 ejemplos y ver su código. Prueba a dividir entre cero en la calculadora y comprueba que el error no se guarda en el historial.
+Mis catorce semanas de ejercicios en Developers Institute van desde Python y programación orientada a objetos hasta React y Redux. La [biblioteca](https://kevincusnir.com/fullstack2026) permite ejecutar 277 ejemplos y ver su código. Prueba a dividir entre cero en la calculadora y comprueba que el error no se guarda en el historial.
 
-- [Muestra de ejercicios](https://kevincusnir.netlify.app)
+- [Muestra de ejercicios](https://kevincusnir.com/fullstack2026)
 - [Repositorio](https://github.com/LiriothTeltanion/Fullstack2026)
 
 ## Contacto

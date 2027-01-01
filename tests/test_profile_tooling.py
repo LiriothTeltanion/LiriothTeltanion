@@ -487,6 +487,23 @@ class GeneratedProfileContractTests(unittest.TestCase):
                 self.assertIn(links[key], course)
                 self.assertNotIn(links[key], introduction)
 
+    def test_course_entry_points_use_current_hosts(self) -> None:
+        """Keep the public course catalogue and examples on the current deployment."""
+        catalogue = "https://kevincusnir.com/fullstack2026"
+        course = next(project for project in self.data["projects"] if project["name"] == "Fullstack2026")
+        self.assertEqual(course["demo"], catalogue)
+        for key in ("course_python", "course_sql", "course_react"):
+            self.assertTrue(self.data["links"][key].startswith("https://kevin-fullstack2026.vercel.app/"))
+        for profile in (
+            build_profile.render_profile(self.data, "compact"),
+            build_profile.render_profile(self.data, "expanded"),
+            (ROOT / "PROFILE_ES.md").read_text(encoding="utf-8"),
+            (ROOT / "PROFILE_HE.md").read_text(encoding="utf-8"),
+        ):
+            self.assertGreaterEqual(profile.count(f"]({catalogue})"), 2)
+            self.assertNotIn(catalogue + "/code.html", profile)
+            self.assertNotIn("https://kevincusnir.netlify.app", profile)
+
     def test_directory_and_linktree_are_unique_on_each_first_screen(self) -> None:
         links = self.data["links"]
         routes = {"en": "links/", "es": "es/links/", "he": "he/links/"}

@@ -158,13 +158,13 @@
 
 ### 📚 Fullstack2026
 
-**[תרגילים מהקורס](https://github.com/LiriothTeltanion/Fullstack2026)** · [פיבונאצ׳י בפייתון](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [הזמנות ב־SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [מחשבון ב־React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+**[תרגילים מהקורס](https://github.com/LiriothTeltanion/Fullstack2026)** · [פיבונאצ׳י בפייתון](https://kevin-fullstack2026.vercel.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [הזמנות ב־SQL](https://kevin-fullstack2026.vercel.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [מחשבון ב־React](https://kevin-fullstack2026.vercel.app/react/lab-45/index.html)
 
 <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="קטלוג תרגילים לפי שבוע" /></a>
 
-ארבעה־עשר שבועות של תרגילים ב־Developers Institute, מפייתון ותכנות מונחה עצמים ועד React ו־Redux. ב[ספריית התרגילים](https://kevincusnir.netlify.app/code.html?demos=1) אפשר להפעיל 277 דוגמאות ולקרוא את הקוד. במחשבון נסו לחלק באפס ובדקו שהשגיאה לא נשמרת בהיסטוריה.
+ארבעה־עשר שבועות של תרגילים ב־Developers Institute, מפייתון ותכנות מונחה עצמים ועד React ו־Redux. ב[ספריית התרגילים](https://kevincusnir.com/fullstack2026) אפשר להפעיל 277 דוגמאות ולקרוא את הקוד. במחשבון נסו לחלק באפס ובדקו שהשגיאה לא נשמרת בהיסטוריה.
 
-- [תצוגת התרגילים](https://kevincusnir.netlify.app)
+- [תצוגת התרגילים](https://kevincusnir.com/fullstack2026)
 - [מאגר](https://github.com/LiriothTeltanion/Fullstack2026)
 
 ## יצירת קשר
