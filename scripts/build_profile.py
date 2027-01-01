@@ -1429,17 +1429,19 @@ def _render_nova_music_spotlight(project: Mapping[str, Any]) -> list[str]:
     sync = project["portfolio_sync"]
     media = sync["media"]
     version = sync["version"]
+    # The synced phone capture is in Spanish, so this English page brings its own.
+    mobile_hero = project.get("readme_mobile_hero", media["profile-hero-mobile"])
     return [
         f'<a href="{project["demo"]}">',
         "<picture>",
-        f'  <source media="(max-width: 640px)" srcset="./{media["profile-hero-mobile"]}" />',
+        f'  <source media="(max-width: 640px)" srcset="./{mobile_hero}" />',
         f'  <img src="./{media["profile-hero-desktop"]}" width="100%" alt="Nova Music Lab {version} final release-candidate capture showing the bundled demonstration museum, navigation and product calls to action" />',
         "</picture>",
         "</a>",
         "",
         (
             f"**Released product — v{version}, deployed {sync['deployed_on']}:** "
-            "the preview was captured from the final private candidate before publication; "
+            "the desktop preview was captured from the final private candidate before publication and the phone preview from the live site; "
             "the live manifest, exact commit and CI verify the working deployment."
         ),
         "",

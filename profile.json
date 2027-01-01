@@ -1,11 +1,11 @@
 {
-  "profile_version": "2.19.1",
+  "profile_version": "2.19.2",
   "release": {
-    "title": "Profile 2.19.1 — Tours in View",
-    "tag": "v2.19.1",
+    "title": "Profile 2.19.2 — Signed in Three Languages",
+    "tag": "v2.19.2",
     "status": "released",
     "prepared_on": "2027-01-01",
-    "baseline": "Profile 2.19.0 — Inside the Instruments",
+    "baseline": "Profile 2.19.1 — Tours in View",
     "summary": "Watch the music, wellness and 3D tours without opening a section, next to the instruments and the Hebrew lesson.",
     "focus": [
       "Open four projects and follow their implementation links",
@@ -71,6 +71,7 @@
       "evidence": "Pages deployed on 2026-12-27 at 61e7c531c132. The [deployment run](https://github.com/LiriothTeltanion/NovaMusicLab/actions/runs/52148627836) passed browser journeys, privacy and bundle checks, and the Pages smoke test. Product tag commit e0d49d294034",
       "source": "https://github.com/LiriothTeltanion/NovaMusicLab",
       "demo": "https://liriothteltanion.github.io/NovaMusicLab/",
+      "readme_mobile_hero": "assets/nova-music-live-preview-mobile-en.webp",
       "role_signal": "Frontend engineering · data visualization · privacy-aware product thinking",
       "highlights": [
         "82,661 plays and 20,908 tracks explored across 6,593 exact-name catalog entries without presenting them as unique people",
