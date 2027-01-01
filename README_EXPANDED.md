@@ -1,11 +1,12 @@
-<!-- profile-version: 2.16.2; release-tag: v2.16.2; release-title: Profile 2.16.2 — Public Projects Edition -->
+<!-- profile-version: 2.16.3; release-tag: v2.16.3; release-title: Profile 2.16.3 — Public Projects Edition -->
 
 <a id="top"></a>
 <div align="center">
 
 # Kevin Cusnir · Junior Full-Stack Developer
 
-**Beersheba, Israel** · [Portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/) · [English CV](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · [Email Kevin](mailto:kevincusnir@gmail.com) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)
+**Beersheba, Israel** · [Portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/) · [English CV](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · [Email Kevin](mailto:kevincusnir@gmail.com) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)<br>
+**[All projects](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/links/)** · [Linktree](https://linktr.ee/kevincusnir)
 
 <picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />

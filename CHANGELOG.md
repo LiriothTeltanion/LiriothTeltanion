@@ -7,6 +7,13 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+## [2.16.3] — 2027-01-01 · Public Projects Edition — release-candidate
+
+### Added
+
+- Open the full project directory in the language of the current profile.
+- Find Linktree alongside the project directory on the first screen.
+
 ## [2.16.2] — 2027-01-01 · Public Projects Edition — released
 
 ### Changed
