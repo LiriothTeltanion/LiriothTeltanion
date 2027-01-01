@@ -2,9 +2,9 @@
 
 [Portfolio](https://kevincusnir.com/en/) · [Español](https://kevincusnir.com/es/links) · [עברית](https://kevincusnir.com/he/links) · [GitHub profile](../README.md)
 
-These screenshots show the public interfaces on January 1, 2027, at 1360 × 870 and 390 × 844 CSS pixels in Chromium. Select an image to inspect it at full size. Each project name opens the live site or walkthrough.
+The paired screenshots show the public interfaces on January 1, 2027, at 1360 × 870 and 390 × 844 CSS pixels in Chromium. Select an image to inspect it at full size. Each project name opens the live site or walkthrough.
 
-**Start with** [Hebrew learning](#ivrit-sheli) · [the field guide](#leonida-guide) · [music](#nova-music-lab) · [coursework](#fullstack-2026) · [3D](#casa-bat-yam-3d)
+**[Watch the controls in motion](#in-motion)** · **Start with** [Hebrew learning](#ivrit-sheli) · [the field guide](#leonida-guide) · [music](#nova-music-lab) · [coursework](#fullstack-2026) · [3D](#casa-bat-yam-3d)
 
 ## [Ivrit Sheli](https://kevincusnir.com/ivritsheli)
 
@@ -64,9 +64,9 @@ Explore the house in a browser. Jump to a room or use Walk to move around.
 
 ## [Nova DAW Studio](https://kevincusnir.com/novadaw)
 
-Choose a starter project or a blank session to explore the browser music studio.
+Start with a template or build a beat in an empty session. These recordings use an English preview of the 0.9.2 controls. The live studio opens in Spanish.
 
-<p><a href="../assets/gallery/2027-01-01/novadaw.jpg"><img src="../assets/gallery/2027-01-01/novadaw.jpg" width="71%" alt="Music workspace and starter templates in Spanish, desktop layout" /></a> &nbsp; <a href="../assets/gallery/2027-01-01/novadaw-mobile.jpg"><img src="../assets/gallery/2027-01-01/novadaw-mobile.jpg" width="21%" alt="Music workspace and starter templates in Spanish, phone layout" /></a></p>
+<p><a href="../assets/gallery/2027-01-01/novadaw.jpg"><img src="../assets/gallery/2027-01-01/novadaw.jpg" width="71%" alt="English preview of the sequencer and arrangement, desktop layout" /></a> &nbsp; <a href="../assets/gallery/2027-01-01/novadaw-mobile.jpg"><img src="../assets/gallery/2027-01-01/novadaw-mobile.jpg" width="21%" alt="English preview of the style picker, phone layout" /></a></p>
 
 [kevincusnir.com/novadaw](https://kevincusnir.com/novadaw) · [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio) · [Back to top](#project-gallery)
 
@@ -102,19 +102,11 @@ Compare English programs on this bilingual teaching portfolio.
 
 [kevincusnir.com/christopher](https://kevincusnir.com/christopher) · [Source](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline) · [Back to top](#project-gallery)
 
-## [Danny Arango](https://kevincusnir.com/danny)
-
-Browse a bilingual musician portfolio and the artist’s creative process.
-
-<p><a href="../assets/gallery/2027-01-01/danny.jpg"><img src="../assets/gallery/2027-01-01/danny.jpg" width="71%" alt="Musician portfolio with a guitar on stage, desktop layout" /></a> &nbsp; <a href="../assets/gallery/2027-01-01/danny-mobile.jpg"><img src="../assets/gallery/2027-01-01/danny-mobile.jpg" width="21%" alt="Musician portfolio with a guitar on stage, phone layout" /></a></p>
-
-[kevincusnir.com/danny](https://kevincusnir.com/danny) · [Back to top](#project-gallery)
-
 ## [Bitpip](https://kevincusnir.com/bitpip)
 
-Read the public privacy policy and terms. The companion itself is private.
+The public page explains how the private desktop companion handles data. The previews show its English paragraphs.
 
-<p><a href="../assets/gallery/2027-01-01/bitpip.jpg"><img src="../assets/gallery/2027-01-01/bitpip.jpg" width="71%" alt="Public privacy and terms page in Spanish, desktop layout" /></a> &nbsp; <a href="../assets/gallery/2027-01-01/bitpip-mobile.jpg"><img src="../assets/gallery/2027-01-01/bitpip-mobile.jpg" width="21%" alt="Public privacy and terms page in Spanish, phone layout" /></a></p>
+<p><a href="../assets/gallery/2027-01-01/bitpip.jpg"><img src="../assets/gallery/2027-01-01/bitpip.jpg" width="71%" alt="English excerpt from the bilingual project page, desktop layout" /></a> &nbsp; <a href="../assets/gallery/2027-01-01/bitpip-mobile.jpg"><img src="../assets/gallery/2027-01-01/bitpip-mobile.jpg" width="21%" alt="English excerpt from the bilingual project page, phone layout" /></a></p>
 
 [kevincusnir.com/bitpip](https://kevincusnir.com/bitpip) · [Source](https://github.com/LiriothTeltanion/bitpip-privacy) · [Back to top](#project-gallery)
 
@@ -125,3 +117,33 @@ Switch between English, Spanish and Hebrew. The [project directory](https://kevi
 <p><a href="../assets/gallery/2027-01-01/portfolio.jpg"><img src="../assets/gallery/2027-01-01/portfolio.jpg" width="71%" alt="Multilingual portfolio and an application preview, desktop layout" /></a> &nbsp; <a href="../assets/gallery/2027-01-01/portfolio-mobile.jpg"><img src="../assets/gallery/2027-01-01/portfolio-mobile.jpg" width="21%" alt="Multilingual portfolio and an application preview, phone layout" /></a></p>
 
 [kevincusnir.com/portfolio](https://kevincusnir.com/portfolio) · [Source](https://github.com/LiriothTeltanion/KevinPortfolio) · [Back to top](#project-gallery)
+
+## In motion
+
+These silent recordings show what changes when you use the controls. Select a recording to open its still image.
+
+**Ivrit Sheli** · Read two words in context by opening their examples in the English interface.
+
+<a href="../assets/gallery/2027-01-01/ivrit-lesson.jpg"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/gallery/2027-01-01/ivrit-lesson.jpg" /><img src="../assets/gallery/2027-01-01/ivrit-lesson.gif" width="100%" alt="Opening and closing example sentences on the first two cards" /></picture></a>
+
+**Nova DAW Studio** · In the English preview, tune the kick from zero to eight semitones up, then six down, and return it to zero.
+
+<a href="../assets/gallery/2027-01-01/nova-daw-drums.jpg"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/gallery/2027-01-01/nova-daw-drums.jpg" /><img src="../assets/gallery/2027-01-01/nova-daw-drums.gif" width="100%" alt="Tune the kick in semitones and change drum kit scenes" /></picture></a>
+
+**Vocal tuning** · The pitch editor detects 12 notes in a synthetic test signal. Watch a single note move, then see the timing markers snap to the grid. The controls use the English preview.
+
+<a href="../assets/gallery/2027-01-01/vocal-tuning.jpg"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/gallery/2027-01-01/vocal-tuning.jpg" /><img src="../assets/gallery/2027-01-01/vocal-tuning.gif" width="100%" alt="Twelve detected notes in the pitch editor and a manual pitch adjustment" /></picture></a>
+
+**Nova Sintes VST3** · The orange line traces the volume envelope as I turn the knobs in the native plug-in. The recording focuses on the controls above the keyboard.
+
+<a href="../assets/gallery/2027-01-01/nova-sintes.jpg"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/gallery/2027-01-01/nova-sintes.jpg" /><img src="../assets/gallery/2027-01-01/nova-sintes.gif" width="100%" alt="Volume envelope responding to three changes in the native synthesizer" /></picture></a>
+
+**Bass synthesizer** · Watch the filter curve respond to cutoff and resonance.
+
+<a href="../assets/gallery/2027-01-01/nova-daw-filter.jpg"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="../assets/gallery/2027-01-01/nova-daw-filter.gif" width="100%" alt="Adjust the cutoff and resonance of a bass synth filter" /></picture></a>
+
+**Casa Bat Yam 3D** · Orbit the house and compare the same terrace by day, at sunset and at night.
+
+<a href="../assets/gallery/2027-01-01/casa-bat-yam.jpg"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/gallery/2027-01-01/casa-bat-yam.jpg" /><img src="../assets/gallery/2027-01-01/casa-bat-yam.gif" width="100%" alt="Rotate the house and visit the living room, terrace at sunset and pool at night" /></picture></a>
+
+[Back to top](#project-gallery)

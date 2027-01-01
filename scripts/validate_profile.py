@@ -371,7 +371,7 @@ def validate_localized_profiles(
         # A wrong language, misspelled project or extra host path is a failure.
         project_paths = {
             "novamusiclab", "jetstream89", "novadaw", "casabatyam3d",
-            "herolo", "storytelling", "danny", "fullstack2026", "novafit",
+            "herolo", "storytelling", "fullstack2026", "novafit",
             f"ivritsheli/{locale}", "leonida/es" if locale == "es" else "leonida",
         }
         expected_projects = {portfolio_root + path for path in project_paths}

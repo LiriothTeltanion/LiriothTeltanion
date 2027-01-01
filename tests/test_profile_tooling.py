@@ -418,8 +418,8 @@ class GeneratedProfileContractTests(unittest.TestCase):
                     self.assertIn(self.data["links"][key], intro)
                 self.assertIn("SemanticWordIllustration.tsx#L93-L128", intro)
                 self.assertIn("illustrated-collection.spec.ts#L85-L105", intro)
-                self.assertIn("ivrit-v3-he-narrow.jpg", intro)
-                self.assertIn("ivrit-v3-he.jpg", intro)
+                self.assertIn("ivrit-lesson-mobile.jpg", intro)
+                self.assertIn("ivrit-lesson.jpg", intro)
         offline = {**ivrit, "portfolio_sync": {**ivrit["portfolio_sync"], "demo_status": "unavailable"}}
         self.assertEqual(build_profile._render_public_lesson(offline), [])
 
@@ -779,13 +779,25 @@ class GeneratedProfileContractTests(unittest.TestCase):
         for slug in (
             "ivritsheli", "leonida", "novamusiclab", "fullstack2026", "novafit",
             "passkey/demo", "casabatyam3d", "novadaw", "jetstream89", "herolo",
-            "storytelling", "christopher", "danny", "bitpip", "portfolio",
+            "storytelling", "christopher", "bitpip", "portfolio",
         ):
             self.assertIn(f"](https://kevincusnir.com/{slug})", gallery)
             for suffix in ("", "-mobile"):
                 file = f"assets/gallery/2027-01-01/{slug.replace('/', '-')}{suffix}.jpg"
                 self.assertEqual(gallery.count(f'src="../{file}"'), 1)
                 self.assertTrue((ROOT / file).read_bytes().startswith(b"\xff\xd8\xff"))
+
+    def test_public_gallery_matches_the_approved_collection(self) -> None:
+        gallery = (ROOT / "docs/PROJECTS.md").read_text(encoding="utf-8")
+        self.assertEqual(len(re.findall(r"^## \[", gallery, re.MULTILINE)), 14)
+        directory = ROOT / "assets/gallery/2027-01-01"
+        for recording in ("ivrit-lesson", "nova-daw-drums", "nova-daw-filter", "casa-bat-yam", "vocal-tuning", "nova-sintes"):
+            picture = next(tag for tag in re.findall(r"<picture>.*?</picture>", gallery) if recording + ".gif" in tag)
+            self.assertIn("prefers-reduced-motion: reduce", picture)
+            self.assertIn(recording + ".jpg", picture)
+            self.assertTrue((directory / (recording + ".jpg")).read_bytes().startswith(b"\xff\xd8\xff"))
+            self.assertTrue((directory / (recording + ".gif")).read_bytes().startswith(b"GIF8"))
+            self.assertLess((directory / (recording + ".gif")).stat().st_size, 4_000_000)
 
     def test_spanish_gallery_rejects_an_english_guide_link(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
