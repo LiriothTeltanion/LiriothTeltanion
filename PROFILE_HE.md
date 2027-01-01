@@ -78,12 +78,10 @@
   <a href="https://kevincusnir.com/ivritsheli/he"><img src="./assets/gallery/2027-01-01/ivritsheli.jpg" width="32%" alt="שיעור עברית מאויר" /></a>
   <a href="https://kevincusnir.com/novamusiclab"><img src="./assets/gallery/2027-01-01/novamusiclab.jpg" width="32%" alt="מסך הכניסה למוזיאון המוזיקה" /></a>
   <a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/2027-01-01/novafit.jpg" width="32%" alt="שבוע לדוגמה בגרסת ההדגמה של NovaFit" /></a>
-  <a href="https://kevincusnir.com/leonida"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="32%" alt="מדריך דו־לשוני בתחילת העלילה" /></a>
-  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="32%" alt="קטלוג תרגילים לפי שבוע" /></a>
+  <a href="https://kevincusnir.com/leonida"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="49%" alt="מדריך דו־לשוני בתחילת העלילה" /></a>
+  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="קטלוג תרגילים לפי שבוע" /></a>
   <a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-filter-inline.gif" width="32%" alt="שינוי תדר החיתוך והתהודה בסינתיסייזר בס" /></picture></a>
-  <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="32%" alt="אתר רדיו רוק עם מיקרופון אולפן" /></a>
-  <a href="https://kevincusnir.com/herolo"><img src="./assets/gallery/2027-01-01/herolo.jpg" width="32%" alt="חיפוש ותחזית מזג אוויר" /></a>
-  <a href="https://kevincusnir.com/storytelling"><img src="./assets/gallery/2027-01-01/storytelling.jpg" width="32%" alt="כניסה והרשמה לכתיבה משותפת" /></a>
+  <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="49%" alt="אתר רדיו רוק עם מיקרופון אולפן" /></a>
 </p>
 <p align="center">
   <a href="https://kevincusnir.com/he/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, פסל דיגיטלי בתלת־ממד של Lirioth Teltanion בתוך תיק העבודות שלי: שושן מזכוכית מעל הים בלילה" /></a>

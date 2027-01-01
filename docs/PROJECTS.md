@@ -78,22 +78,6 @@ Pick a rock playlist or explore a program schedule on this radio prototype.
 
 [kevincusnir.com/jetstream89](https://kevincusnir.com/jetstream89) · [Source](https://github.com/LiriothTeltanion/Jetstream89) · [Back to top](#project-gallery)
 
-## [Herolo Weather](https://kevincusnir.com/herolo)
-
-Search for a city and compare its daily forecasts. The service may take a moment to start.
-
-<p><a href="../assets/gallery/2027-01-01/herolo.jpg"><img src="../assets/gallery/2027-01-01/herolo.jpg" width="71%" alt="Weather search and forecast for a sample city, desktop layout" /></a> &nbsp; <a href="../assets/gallery/2027-01-01/herolo-mobile.jpg"><img src="../assets/gallery/2027-01-01/herolo-mobile.jpg" width="21%" alt="Weather search and forecast for a sample city, phone layout" /></a></p>
-
-[kevincusnir.com/herolo](https://kevincusnir.com/herolo) · [Source](https://github.com/LiriothTeltanion/Fullstack2026) · [Back to top](#project-gallery)
-
-## [Collaborative Stories](https://kevincusnir.com/storytelling)
-
-The public entry screen offers login and registration. Writing a chapter requires an account.
-
-<p><a href="../assets/gallery/2027-01-01/storytelling.jpg"><img src="../assets/gallery/2027-01-01/storytelling.jpg" width="71%" alt="Sign-in and registration tabs for the collaborative editor, desktop layout" /></a> &nbsp; <a href="../assets/gallery/2027-01-01/storytelling-mobile.jpg"><img src="../assets/gallery/2027-01-01/storytelling-mobile.jpg" width="21%" alt="Sign-in and registration tabs for the collaborative editor, phone layout" /></a></p>
-
-[kevincusnir.com/storytelling](https://kevincusnir.com/storytelling) · [Source](https://github.com/LiriothTeltanion/Fullstack2026) · [Back to top](#project-gallery)
-
 ## [Christopher Rodríguez](https://kevincusnir.com/christopher)
 
 Compare English programs on this bilingual teaching portfolio.

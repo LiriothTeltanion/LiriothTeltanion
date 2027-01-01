@@ -7,12 +7,12 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
-## [2.18.0] — 2027-01-01 · Projects in Motion — release-candidate
+## [2.18.0] — 2027-01-01 · Projects in Motion — released
 
 ### Added
 
 - Short, silent recordings of the Hebrew lesson, drum tuning, pitch editing, synth filter, VST3 controls and WebGL house, with still alternatives.
-- A direct path from the opening project cards to runnable Python, SQL and React exercises and the Express story routes.
+- A direct path from the opening project cards to runnable Python, SQL and React exercises.
 
 ### Changed
 
