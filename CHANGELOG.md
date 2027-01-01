@@ -7,7 +7,7 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
-## [2.16.3] — 2027-01-01 · Public Projects Edition — release-candidate
+## [2.16.3] — 2027-01-01 · Public Projects Edition — released
 
 ### Added
 
