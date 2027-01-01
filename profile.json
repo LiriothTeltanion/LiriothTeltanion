@@ -1,16 +1,16 @@
 {
-  "profile_version": "2.16.3",
+  "profile_version": "2.17.0",
   "release": {
-    "title": "Profile 2.16.3 — Public Projects Edition",
-    "tag": "v2.16.3",
-    "status": "released",
+    "title": "Profile 2.17.0 — Project Gallery",
+    "tag": "v2.17.0",
+    "status": "release-candidate",
     "prepared_on": "2027-01-01",
-    "baseline": "Profile 2.16.2 — Public Projects Edition",
-    "summary": "Each profile now opens the project directory in its own language and links to Linktree.",
+    "baseline": "Profile 2.16.3 — Public Projects Edition",
+    "summary": "Browse public projects on desktop and mobile and open each one from a short URL.",
     "focus": [
-      "Find the public projects from the first screen",
-      "Keep English, Spanish and Hebrew directory routes distinct",
-      "Reach the same Linktree profile from every language"
+      "Explore real screens at two widths",
+      "Use permanent project paths across all three languages",
+      "Distinguish live tools from samples and desktop walkthroughs"
     ],
     "public_data_boundary": "Only public repository facts, deterministic or synthetic demonstration visuals and reviewed sanitized live captures are included; no private learning history, wellness history, runtime database record, secret, provider credential or personal export is published."
   },
@@ -24,8 +24,8 @@
     "availability": "Open to junior frontend, full-stack and creative-technology opportunities"
   },
   "links": {
-    "portfolio": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/",
-    "portfolio_en": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/",
+    "portfolio": "https://kevincusnir.com/",
+    "portfolio_en": "https://kevincusnir.com/en/",
     "github": "https://github.com/LiriothTeltanion",
     "linkedin": "https://www.linkedin.com/in/kevin-cusnir-883173b4/",
     "email": "mailto:kevincusnir@gmail.com",
@@ -33,13 +33,13 @@
     "cv_es": "https://github.com/LiriothTeltanion/CV/blob/main/CV_ES.md",
     "cv_he": "https://github.com/LiriothTeltanion/CV/blob/main/CV_HE.md",
     "youtube": "https://www.youtube.com/@KevinCusnir",
-    "portfolio_he": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/",
+    "portfolio_he": "https://kevincusnir.com/he/",
     "course_python": "https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci",
     "course_sql": "https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders",
     "course_react": "https://kevincusnir.netlify.app/react/lab-45/index.html",
-    "directory_en": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/links/",
-    "directory_es": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/es/links/",
-    "directory_he": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/links/",
+    "directory_en": "https://kevincusnir.com/links/",
+    "directory_es": "https://kevincusnir.com/es/links/",
+    "directory_he": "https://kevincusnir.com/he/links/",
     "linktree": "https://linktr.ee/kevincusnir"
   },
   "languages": [

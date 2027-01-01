@@ -367,7 +367,15 @@ def validate_localized_profiles(
         portfolio_root = _text(links.get("portfolio"), "profile.links.portfolio")
         portfolio_links = {url for url in present_urls if url.startswith(portfolio_root)}
         directory = _text(links.get(f"directory_{locale}"), f"profile.links.directory_{locale}")
-        if portfolio_links != {portfolio, directory}:
+        # Exact allowlist. The personal domain also serves the gallery links.
+        # A wrong language, misspelled project or extra host path is a failure.
+        project_paths = {
+            "novamusiclab", "jetstream89", "novadaw", "casabatyam3d",
+            "herolo", "storytelling", "danny", "fullstack2026", "novafit",
+            f"ivritsheli/{locale}", "leonida/es" if locale == "es" else "leonida",
+        }
+        expected_projects = {portfolio_root + path for path in project_paths}
+        if portfolio_links != {portfolio, directory, *expected_projects}:
             problems.append(
                 f"{path.name} must use its localized portfolio URL and directory: {portfolio} and {directory}"
             )

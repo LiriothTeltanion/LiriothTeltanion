@@ -1021,28 +1021,28 @@ def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
     cards = (
         (
             "Nova Music Lab",
-            "gallery/2026-12-21/nova-music-lab.jpg",
-            "Nova Music Lab showing the Living Artist Atlas",
+            "gallery/2027-01-01/novamusiclab.jpg",
+            "Music museum entrance and collection controls",
             "Turn a listening history into a private museum.",
             "React · TypeScript · IndexedDB · Playwright",
         ),
         (
             "Ivrit Sheli",
-            "ivrit-sheli-2140-today-desktop.webp",
-            "Ivrit Sheli Today screen in English with a Hebrew word card",
+            "gallery/2027-01-01/ivritsheli.jpg",
+            "Illustrated Hebrew lesson with a listening card",
             "Learn Hebrew through illustrated everyday scenes.",
             f"React · FastAPI · PostgreSQL · {ivrit_tests} tests",
         ),
         (
             "NovaFit",
-            "gallery/2026-12-21/novafit-week.png",
-            "NovaFit sample week with daily steps",
+            "gallery/2027-01-01/novafit.jpg",
+            "NovaFit web demo with a sample week of steps",
             "Track daily habits in a private Windows app.",
             f"Python · Tkinter · SQLite · {novafit_tests} tests",
         ),
         (
             "Christopher Rodríguez Portfolio",
-            "live-websites/2026-12-16/christopher-en-light.jpg",
+            "gallery/2027-01-01/christopher.jpg",
             "Christopher Rodríguez portfolio home page",
             "A bilingual site for an English teacher.",
             "React · TypeScript · Tailwind CSS",
@@ -1051,7 +1051,8 @@ def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
     lines = []
     for index, (name, image, alt, purpose, proof) in enumerate(cards):
         project = by_name[name]
-        target = project.get("demo") or project["source"]
+        # Each card links to a stable public path even if the app changes hosts.
+        target = "https://kevincusnir.com/" + Path(image).stem
         if index % 2 == 0:
             lines.append("<tr>" if index else "<table><tr>")
         code = f'<a href="{project["source"]}">Code</a>'
@@ -1119,7 +1120,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         f"# {identity['name']} · Junior Full-Stack Developer",
         "",
         f"**{identity['location']}** · [Portfolio]({links['portfolio_en']}) · [English CV]({links['cv_en']}) · [LinkedIn]({links['linkedin']}) · [Email Kevin]({links['email']}) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)<br>",
-        f"**[All projects]({links['directory_en']})** · [Linktree]({links['linktree']})",
+        f"**[All projects]({links['directory_en']})** · [Desktop & mobile gallery](./docs/PROJECTS.md) · [Linktree]({links['linktree']})",
         "",
         "<picture>",
         '  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />',
@@ -1215,22 +1216,22 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             '- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. JavaScript and Web Audio; Spanish interface. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio)',
             '- **[Nova TV case study](./docs/case-studies/nova-tv.md)** — a look inside a private project.',
             "",
-            f'<p align="center"><a href="{links['portfolio_en']}"><img src="./assets/live-websites/2026-12-16/portfolio-en-light.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>',
-            '  <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/live-websites/2026-12-16/christopher-en-light.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a> <a href="https://liriothteltanion.github.io/CasaBatYam3D/"><img src="./assets/gallery/2026-12-27/casa-bat-yam-3d.jpg" width="49%" alt="Casa Bat Yam 3D from the street, with its garden, terrace and the sea behind" /></a> <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey unlocking a vault, finding an entry and copying its password with a countdown" /></picture></a> <a href="https://liriothteltanion.github.io/NovaDAW-Studio/"><img src="./assets/gallery/2026-12-28/nova-daw-stage.jpg" width="49%" alt="Nova DAW showing six recorded violins on an opera stage, with ways to play them and a keyboard" /></a>',
+            f'<p align="center"><a href="{links['portfolio_en']}"><img src="./assets/gallery/2027-01-01/portfolio.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>',
+            '  <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/gallery/2027-01-01/christopher.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a> <a href="https://kevincusnir.com/casabatyam3d"><img src="./assets/gallery/2027-01-01/casabatyam3d.jpg" width="49%" alt="Three-dimensional coastal house viewed from the street" /></a> <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey unlocking a vault, finding an entry and copying its password with a countdown" /></picture></a> <a href="https://kevincusnir.com/novadaw"><img src="./assets/gallery/2027-01-01/novadaw.jpg" width="49%" alt="Music workspace and starter templates in Spanish" /></a>',
             "</p>",
             "",
             '<details><summary>3D portfolio · scenes and the first version of the house</summary>',
             '<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Four WebGL scenes from the 3D portfolio" /></picture></a> <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Five views of the Bat Yam concept home" /></picture></a></p></details>',
             '',
             "### 🖼️ Gallery",
-            "",
+            "[Leonida Guide](https://kevincusnir.com/leonida) · [Fullstack 2026](https://kevincusnir.com/fullstack2026) · [Danny Arango](https://kevincusnir.com/danny) · [All 15 projects](./docs/PROJECTS.md)",
             '<p align="center">',
-            f'  <a href="{projects[0]['demo']}"><img src="./assets/gallery/2026-12-21/nova-music-lab.jpg" width="32%" alt="Nova Music Lab showing artist territories and genre paths in the Living Artist Atlas, captured 2026-12-21" /></a>',
-            f'  <a href="{ivrit_header_url}"><img src="./assets/gallery/2026-12-21/ivrit-bird.jpg" width="32%" alt="Ivrit Sheli word art preview, original and revised bird card" /></a>',
-            f'  <a href="{novafit['demo']}"><img src="./assets/gallery/2026-12-21/novafit-week.png" width="32%" alt="NovaFit 4.4 interactive sample week with daily steps and a missing record" /></a>',
-            '  <a href="https://liriothteltanion.github.io/Jetstream89/"><img src="./assets/gallery/2026-12-21/jetstream89.jpg" width="32%" alt="Jetstream89 rock radio with a studio microphone, listening room and playlist shortcuts, captured 2026-12-21" /></a>',
-            '  <a href="https://fullstack2026-herolo.onrender.com/"><img src="./assets/gallery/2026-12-21/herolo-weather.jpg" width="32%" alt="Herolo Weather showing a five-day forecast for Tel Aviv and a favorites control, captured 2026-12-21" /></a>',
-            '  <a href="https://fullstack2026-storytelling.onrender.com/"><img src="./assets/gallery/2026-12-21/storytelling.jpg" width="32%" alt="Collaborative Stories sign-in screen with a theme switch and registration tab, captured 2026-12-21" /></a>',
+            '  <a href="https://kevincusnir.com/leonida"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="32%" alt="Bilingual mission journal at the prologue" /></a>',
+            '  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="32%" alt="Coursework browser with week and exercise filters" /></a>',
+            '  <a href="https://kevincusnir.com/danny"><img src="./assets/gallery/2027-01-01/danny.jpg" width="32%" alt="Musician portfolio with a guitar on stage" /></a>',
+            '  <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="32%" alt="Rock radio site with a studio microphone" /></a>',
+            '  <a href="https://kevincusnir.com/herolo"><img src="./assets/gallery/2027-01-01/herolo.jpg" width="32%" alt="Weather search and forecast for a sample city" /></a>',
+            '  <a href="https://kevincusnir.com/storytelling"><img src="./assets/gallery/2027-01-01/storytelling.jpg" width="32%" alt="Sign-in and registration tabs for the collaborative editor" /></a>',
             "</p>",
             '<p align="center">',
             f'  <a href="{links['portfolio_en']}"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, a 3D digital sculpture by Lirioth Teltanion inside my online portfolio: a glass lily over a night sea, captured 2026-12-17" /></a>',

@@ -461,7 +461,11 @@ class GeneratedProfileContractTests(unittest.TestCase):
             "deterministic synthetic records",
             "3d-worlds-showcase-poster.jpg",
             "casa-bat-yam-3d-tour-poster.jpg",
-            "novafit-week.png",
+            "gallery/2027-01-01/novafit.jpg",
+            "gallery/2027-01-01/leonida.jpg",
+            "gallery/2027-01-01/fullstack2026.jpg",
+            "gallery/2027-01-01/ivritsheli.jpg",
+            "[Desktop & mobile gallery](./docs/PROJECTS.md)",
             "Source manifest v4.4.0",
             "161 discovered automated tests",
             "70 public visual assets",
@@ -769,6 +773,27 @@ class GeneratedProfileContractTests(unittest.TestCase):
 
     def test_localized_profiles_keep_canonical_identity_and_links(self) -> None:
         self.assertEqual(validate_profile.validate_localized_profiles(), [])
+
+    def test_gallery_has_one_desktop_and_one_phone_capture_per_project(self) -> None:
+        gallery = (ROOT / "docs/PROJECTS.md").read_text(encoding="utf-8")
+        for slug in (
+            "ivritsheli", "leonida", "novamusiclab", "fullstack2026", "novafit",
+            "passkey/demo", "casabatyam3d", "novadaw", "jetstream89", "herolo",
+            "storytelling", "christopher", "danny", "bitpip", "portfolio",
+        ):
+            self.assertIn(f"](https://kevincusnir.com/{slug})", gallery)
+            for suffix in ("", "-mobile"):
+                file = f"assets/gallery/2027-01-01/{slug.replace('/', '-')}{suffix}.jpg"
+                self.assertEqual(gallery.count(f'src="../{file}"'), 1)
+                self.assertTrue((ROOT / file).read_bytes().startswith(b"\xff\xd8\xff"))
+
+    def test_spanish_gallery_rejects_an_english_guide_link(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "PROFILE_ES.md"
+            original = (ROOT / path.name).read_text(encoding="utf-8")
+            path.write_text(original.replace("/leonida/es", "/leonida"), encoding="utf-8")
+            problems = validate_profile.validate_localized_profiles(localized_profiles={"es": path})
+            self.assertTrue(any("localized portfolio URL" in problem for problem in problems))
 
     def test_hebrew_profile_rejects_a_single_spanish_portfolio_link(self) -> None:
         links = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))["links"]
