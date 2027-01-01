@@ -7,7 +7,7 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
-## [2.17.0] — 2027-01-01 · Project Gallery — release-candidate
+## [2.17.0] — 2027-01-01 · Project Gallery — released
 
 ### Added
 
