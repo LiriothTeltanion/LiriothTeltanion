@@ -1,12 +1,12 @@
 {
-  "profile_version": "2.19.2",
+  "profile_version": "2.19.3",
   "release": {
-    "title": "Profile 2.19.2 — Signed in Three Languages",
-    "tag": "v2.19.2",
-    "status": "released",
+    "title": "Profile 2.19.3 — Fullstack Course Links",
+    "tag": "v2.19.3",
+    "status": "release-candidate",
     "prepared_on": "2027-01-01",
-    "baseline": "Profile 2.19.1 — Tours in View",
-    "summary": "Watch the music, wellness and 3D tours without opening a section, next to the instruments and the Hebrew lesson.",
+    "baseline": "Profile 2.19.2 — Signed in Three Languages",
+    "summary": "Open the current Fullstack2026 catalogue and its runnable Python, SQL and React examples.",
     "focus": [
       "Open four projects and follow their implementation links",
       "Watch short product demonstrations with still images for reduced motion",
