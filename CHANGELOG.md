@@ -7,7 +7,7 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
-## [2.18.1] — 2027-01-01 · Portfolio Preview — release candidate
+## [2.18.1] — 2027-01-01 · Portfolio Preview — released
 
 ### Fixed
 
