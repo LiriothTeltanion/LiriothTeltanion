@@ -403,7 +403,7 @@ class GeneratedProfileContractTests(unittest.TestCase):
                 self.assertEqual(4, cards.count("assets/service-marks/"))
                 self.assertIn("NovaDAW-Studio#instrument-gallery", profile)
                 for asset in ("ivrit-sheli-2140-today-desktop.webp", "ivrit-sheli-2140-tour.gif",
-                              "gallery/studio-219/words-en.webp", "gallery/studio-219/today-en.webp"):
+                              "gallery/studio-219/words-en-1360.webp", "gallery/studio-219/today-en-940.webp"):
                     before_view = profile.split(f'src="./assets/{asset}"', 1)
                     self.assertEqual(len(before_view), 2)
                     self.assertEqual(before_view[0].count("<details>"), before_view[0].count("</details>"))
@@ -488,7 +488,7 @@ class GeneratedProfileContractTests(unittest.TestCase):
             "gallery/studio-219/fit-week.png",
             "gallery/2027-01-01/leonida.jpg",
             "gallery/studio-219/neon-960.webp",
-            "gallery/studio-219/today-en.webp",
+            "gallery/studio-219/today-en-940.webp",
             "[Desktop & mobile gallery](./docs/PROJECTS.md)",
             "Source manifest v4.4.0",
             "161 discovered automated tests",

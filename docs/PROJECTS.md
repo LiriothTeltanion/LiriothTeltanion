@@ -122,6 +122,8 @@ These are Windows source previews with fictional records. The browser samples an
 
 [<img src="../assets/gallery/studio-219/fit-week.png" width="49%" alt="NovaFit activity chart with a sample week">](https://github.com/LiriothTeltanion/NovaFit) [<img src="../assets/gallery/studio-219/passkey.png" width="49%" alt="PassKey with sample accounts and masked values">](https://github.com/LiriothTeltanion/PassKey-Desktop)
 
+[Full theme sheet](../assets/theme-spectrum.png) · [Training atlas](../assets/analytics-training-atlas.png) · [Full first lesson](../assets/gallery/studio-219/today-en.webp) · [All keyboard controls](../assets/gallery/studio-219/violins.jpg)
+
 ## In motion
 
 These silent recordings show what changes when you use the controls. Select a recording to open its still image.

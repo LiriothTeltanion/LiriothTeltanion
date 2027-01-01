@@ -30,7 +30,7 @@ I build music tools and Hebrew learning apps with JavaScript, React, TypeScript,
 
 <table><tr>
 <td width="50%" valign="top"><a href="https://kevincusnir.com/novamusiclab"><img src="./assets/gallery/2027-01-01/novamusiclab.jpg" width="100%" alt="Music museum entrance and collection controls" /></a><br><img src="./assets/service-marks/music.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>Nova Music Lab</strong><br>Turn a listening history into a private museum.<br><sub>React · TypeScript · IndexedDB · Playwright</sub><br><a href="https://kevincusnir.com/novamusiclab">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaMusicLab">Code</a></td>
-<td width="50%" valign="top"><a href="https://kevincusnir.com/ivritsheli"><img src="./assets/gallery/studio-219/today-en.webp" width="100%" alt="The first Hebrew lesson with the park scene and listening controls" /></a><br><img src="./assets/service-marks/ivrit.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>Ivrit Sheli</strong><br>Hear a Hebrew word and use it in a sentence.<br><sub>React · FastAPI · PostgreSQL · 1884 tests</sub><br><a href="https://kevincusnir.com/ivritsheli">Open</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli">Code</a></td>
+<td width="50%" valign="top"><a href="https://kevincusnir.com/ivritsheli"><img src="./assets/gallery/studio-219/today-en-940.webp" width="100%" alt="The first Hebrew lesson with the park scene and listening controls" /></a><br><img src="./assets/service-marks/ivrit.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>Ivrit Sheli</strong><br>Hear a Hebrew word and use it in a sentence.<br><sub>React · FastAPI · PostgreSQL · 1884 tests</sub><br><a href="https://kevincusnir.com/ivritsheli">Open</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli">Code</a></td>
 </tr><tr>
 <td width="50%" valign="top"><a href="https://kevincusnir.com/novadaw"><img src="./assets/gallery/studio-219/neon-960.webp" width="100%" alt="Neon keyboard and chord pads with English preview labels" /></a><br><img src="./assets/service-marks/synth.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>Nova DAW Studio</strong><br>Shape a synth sound and export MIDI tracks.<br><sub>JavaScript · Web Audio · MIDI</sub><br><a href="https://kevincusnir.com/novadaw">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaDAW-Studio">Code</a></td>
 <td width="50%" valign="top"><a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/studio-219/fit-week.png" width="100%" alt="Desktop step chart with synthetic records and the weekly average" /></a><br><img src="./assets/service-marks/fit.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>NovaFit</strong><br>Compare a week of activity in a local journal.<br><sub>Python · Tkinter · SQLite · 161 tests</sub><br><a href="https://kevincusnir.com/novafit">Browser sample</a> · <a href="https://github.com/LiriothTeltanion/NovaFit">Code</a></td>
@@ -104,7 +104,7 @@ Five import families become one deduplicated, source-aware listening history. Mi
 **Evidence:** 536 backend + 1348 frontend = 1884 tests on the 2.14.0 source; a staging demo verified on 2026-12-29 at render-free; published as v2.14.0. Historical 2.4.0 production evidence verified identity-only Google sign-in, reload continuity, logout and signed-out persistence on 2026-07-21. It does not prove current hosted availability, a live GitHub session, re-login after logout, provider connector calls, two-real-user isolation or backup restoration. · **Role signal:** Full-stack architecture · backend security · PostgreSQL ownership · integration testing · multilingual RTL UX<br>
 [Open Ivrit Sheli live demo](https://ivrit-sheli.onrender.com) · [Ivrit Sheli source](https://github.com/LiriothTeltanion/IvritSheli)
 
-<a href="https://github.com/LiriothTeltanion/IvritSheli#picture-dictionary"><img src="./assets/gallery/studio-219/words-en.webp" width="100%" alt="Hebrew picture dictionary showing twelve illustrated grocery words with English translations" /></a>
+<a href="https://github.com/LiriothTeltanion/IvritSheli#picture-dictionary"><img src="./assets/gallery/studio-219/words-en-1360.webp" width="100%" alt="Hebrew picture dictionary showing twelve illustrated grocery words with English translations" /></a>
 <p><strong>Current Ivrit Sheli 2.14.0 interface:</strong> Hear a Hebrew word in the market. The previous Today view and the recorded lesson follow below.</p>
 
 <picture>
@@ -158,9 +158,9 @@ Drag an operator ring to shape an electric piano, or switch the string section f
 
 **Source manifest v4.4.0:** 161 discovered automated tests · 12 themes · 70 public visual assets · EN/ES/HE with Hebrew RTL · complete verified backups · installable static showcase. Windows builds may lag behind.
 
-<a href="./assets/analytics-training-atlas.png"><img src="./assets/analytics-training-atlas.png" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>
+<a href="./assets/gallery/studio-219/training-atlas-1440.webp"><img src="./assets/gallery/studio-219/training-atlas-1440.webp" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>
 
-<a href="./assets/theme-spectrum.png"><img src="./assets/theme-spectrum.png" width="100%" alt="NovaFit twelve-theme interface contact sheet" /></a>
+<a href="./assets/gallery/studio-219/theme-spectrum-1040.webp"><img src="./assets/gallery/studio-219/theme-spectrum-1040.webp" width="100%" alt="NovaFit twelve-theme interface contact sheet" /></a>
 
 Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demonstration records.
 

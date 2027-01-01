@@ -1031,7 +1031,7 @@ def _render_project_cards(projects: Sequence[Mapping[str, Any]]) -> list[str]:
         ),
         (
             "Ivrit Sheli", "ivritsheli", "ivrit",
-            "gallery/studio-219/today-en.webp",
+            "gallery/studio-219/today-en-940.webp",
             "The first Hebrew lesson with the park scene and listening controls",
             "Hear a Hebrew word and use it in a sentence.",
             f"React · FastAPI · PostgreSQL · {ivrit_tests} tests",
@@ -1515,7 +1515,7 @@ def _render_ivrit_spotlight(project: Mapping[str, Any]) -> list[str]:
         rtl_label = "Open the archived Hebrew RTL frame"
     # Only technical notes are collapsed. The tour has its own reduced-motion fallback.
     return [
-        '<a href="https://github.com/LiriothTeltanion/IvritSheli#picture-dictionary"><img src="./assets/gallery/studio-219/words-en.webp" width="100%" alt="Hebrew picture dictionary showing twelve illustrated grocery words with English translations" /></a>',
+        '<a href="https://github.com/LiriothTeltanion/IvritSheli#picture-dictionary"><img src="./assets/gallery/studio-219/words-en-1360.webp" width="100%" alt="Hebrew picture dictionary showing twelve illustrated grocery words with English translations" /></a>',
         f"<p><strong>{media['caption']}</strong> Hear a Hebrew word in the market. The previous Today view and the recorded lesson follow below.</p>",
         "",
         "<picture>",
@@ -1603,9 +1603,9 @@ def _render_novafit_spotlights(project: Mapping[str, Any]) -> list[str]:
             "static showcase. Windows builds may lag behind."
         ),
         "",
-        '<a href="./assets/analytics-training-atlas.png"><img src="./assets/analytics-training-atlas.png" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>',
+        '<a href="./assets/gallery/studio-219/training-atlas-1440.webp"><img src="./assets/gallery/studio-219/training-atlas-1440.webp" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>',
         "",
-        '<a href="./assets/theme-spectrum.png"><img src="./assets/theme-spectrum.png" width="100%" alt="NovaFit twelve-theme interface contact sheet" /></a>',
+        '<a href="./assets/gallery/studio-219/theme-spectrum-1040.webp"><img src="./assets/gallery/studio-219/theme-spectrum-1040.webp" width="100%" alt="NovaFit twelve-theme interface contact sheet" /></a>',
         "",
         "Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demonstration records.",
         "",
