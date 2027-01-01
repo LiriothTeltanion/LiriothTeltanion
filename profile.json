@@ -1,12 +1,12 @@
 {
-  "profile_version": "2.18.0",
+  "profile_version": "2.18.1",
   "release": {
-    "title": "Profile 2.18.0 — Projects in Motion",
-    "tag": "v2.18.0",
-    "status": "released",
+    "title": "Profile 2.18.1 — Portfolio Preview",
+    "tag": "v2.18.1",
+    "status": "release-candidate",
     "prepared_on": "2027-01-01",
-    "baseline": "Profile 2.17.0 — Project Gallery",
-    "summary": "See real interactions in a Hebrew lesson, a music studio and a 3D house.",
+    "baseline": "Profile 2.18.0 — Projects in Motion",
+    "summary": "Preview the interactive portfolio in English, Spanish and Hebrew.",
     "focus": [
       "Open runnable coursework from the first four cards",
       "Watch short product demonstrations with still images for reduced motion",
@@ -26,6 +26,7 @@
   "links": {
     "portfolio": "https://kevincusnir.com/",
     "portfolio_en": "https://kevincusnir.com/en/",
+    "portfolio_es": "https://kevincusnir.com/es/",
     "github": "https://github.com/LiriothTeltanion",
     "linkedin": "https://www.linkedin.com/in/kevin-cusnir-883173b4/",
     "email": "mailto:kevincusnir@gmail.com",

@@ -807,12 +807,22 @@ class GeneratedProfileContractTests(unittest.TestCase):
             problems = validate_profile.validate_localized_profiles(localized_profiles={"es": path})
             self.assertTrue(any("localized portfolio URL" in problem for problem in problems))
 
+    def test_spanish_profile_rejects_a_single_root_portfolio_link(self) -> None:
+        links = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))["links"]
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "PROFILE_ES.md"
+            original = (ROOT / path.name).read_text(encoding="utf-8")
+            path.write_text(original.replace(links["portfolio_es"], links["portfolio"], 1),
+                            encoding="utf-8")
+            problems = validate_profile.validate_localized_profiles(localized_profiles={"es": path})
+            self.assertTrue(any("localized portfolio URL" in problem for problem in problems))
+
     def test_hebrew_profile_rejects_a_single_spanish_portfolio_link(self) -> None:
         links = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))["links"]
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "PROFILE_HE.md"
             original = (ROOT / path.name).read_text(encoding="utf-8")
-            path.write_text(original.replace(links["portfolio_he"], links["portfolio"], 1),
+            path.write_text(original.replace(links["portfolio_he"], links["portfolio_es"], 1),
                             encoding="utf-8")
             problems = validate_profile.validate_localized_profiles(localized_profiles={"he": path})
             self.assertTrue(any("localized portfolio URL" in problem for problem in problems))

@@ -46,7 +46,7 @@ IDENTITY_FIELDS = (
 )
 LINK_FIELDS = (
     "cv_en", "cv_es", "cv_he", "email", "github", "linkedin",
-    "portfolio", "portfolio_en", "portfolio_he", "youtube",
+    "portfolio", "portfolio_en", "portfolio_es", "portfolio_he", "youtube",
     "course_python", "course_sql", "course_react",
     "directory_en", "directory_es", "directory_he", "linktree",
 )
@@ -1216,7 +1216,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             '- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. Built with JavaScript and Web Audio. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio)',
             '- **[Nova TV case study](./docs/case-studies/nova-tv.md)** — a look inside a private project.',
             "",
-            f'<p align="center"><a href="{links['portfolio_en']}"><img src="./assets/gallery/2027-01-01/portfolio.jpg" width="49%" alt="My online portfolio in English: name, short story, View projects and Download CV buttons, and an Ivrit Sheli preview" /></a>',
+            f'<p align="center"><a href="{links['portfolio_en']}"><img src="./assets/gallery/2027-01-01/portfolio.jpg" width="49%" alt="English portfolio with six interactive previews, a 3D view and an illustrated Hebrew lesson" /></a>',
             '  <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/gallery/2027-01-01/christopher.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a> <a href="https://kevincusnir.com/casabatyam3d"><img src="./assets/gallery/2027-01-01/casabatyam3d.jpg" width="49%" alt="Three-dimensional coastal house viewed from the street" /></a> <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey unlocking a vault, finding an entry and copying its password with a countdown" /></picture></a> <a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-filter-inline.gif" width="49%" alt="English preview of bass synth cutoff and resonance" /></picture></a>',
             "</p>",
             "",

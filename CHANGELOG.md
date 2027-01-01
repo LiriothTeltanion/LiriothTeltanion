@@ -7,6 +7,13 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+## [2.18.1] — 2027-01-01 · Portfolio Preview — release candidate
+
+### Fixed
+
+- Replace the four desktop and phone previews with captures from the published site. The home page now opens in English and shows the current Hebrew lesson.
+- Link the Spanish profile directly to the Spanish portfolio and test the exact language destination.
+
 ## [2.18.0] — 2027-01-01 · Projects in Motion — released
 
 ### Added
