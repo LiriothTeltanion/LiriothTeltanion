@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.19.1; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
+<!-- canonical-project-facts: profile=2.19.2; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
 
 [English](./README.md) · **Español** · [עברית](./PROFILE_HE.md)
 
@@ -88,6 +88,8 @@ Ejemplo full-stack: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + Fas
 
 ### 🎧 Nova Music Lab
 
+<a href="https://liriothteltanion.github.io/NovaMusicLab/"><picture><source media="(max-width: 640px)" srcset="./assets/nova-music-live-preview-mobile.jpg" /><img src="./assets/nova-music-live-preview.jpg" width="100%" alt="Portada de Nova Music Lab 1.6.0 con el museo de demostración, la navegación y los accesos principales" /></picture></a>
+
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/nova-music-product-tour-static.jpg" /><img src="./assets/nova-music-product-tour.gif" width="560" alt="Recorrido por Nova Music Lab 1.6.0, desde la entrada del museo hasta el Living Artist Atlas y los géneros" /></picture></p>
 
 **Nova Music Lab 1.6.0**, desplegada el **2026-12-27**, es una aplicación React 19/TypeScript local-first que presenta el archivo musical público de Kevin / Lirioth y permite que cada visitante convierta exportaciones compatibles de su propio historial en un museo privado dentro del navegador. El Living Artist Atlas puede recorrerse por escuchas o de la A a la Z, con biografías legibles, retratos, relaciones, géneros y procedencia transparente. El snapshot público contiene **82.661 reproducciones**, **20.908 canciones** y **6.593 entradas de nombres de artista** —no una afirmación de 6.593 personas únicas—; el **94,2 %** de las reproducciones tiene una familia analítica y 457 entradas cuentan con evidencia detallada separada de la clasificación automática.
@@ -163,3 +165,20 @@ Mis catorce semanas de ejercicios en Developers Institute van desde Python y pro
 - [GitHub](https://github.com/LiriothTeltanion)
 - [Currículum en español](https://github.com/LiriothTeltanion/CV/blob/main/CV_ES.md)
 - [Correo](mailto:kevincusnir@gmail.com)
+
+---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/brand/kc-lt-signature-v3b-on-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/kc-lt-signature-v3b-on-dark-animated.svg" />
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/brand/kc-lt-signature-v3b-on-light.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/brand/kc-lt-signature-v3b-on-light-animated.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/brand/kc-lt-signature-v3b.svg" />
+  <img src="./assets/brand/kc-lt-signature-v3b-animated.svg" width="360" alt="Firma KC estrella LT en azul grabado sobre un trazo de circuito, la marca personal de Kevin Cusnir y Lirioth Teltanion" />
+</picture>
+
+**Código con propósito. Diseño con personalidad. Datos con honestidad.** 💙
+
+</div>

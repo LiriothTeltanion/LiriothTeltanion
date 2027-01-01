@@ -18,7 +18,7 @@ The following families are referenced by both `README.md` and
 | Live websites screenshots (since 2.14.0) | `live-websites/2026-12-16/portfolio-en-light.jpg` and `christopher-en-light.jpg` in both README modes; `portfolio-es-dark.jpg` and `christopher-es-dark.jpg` in `PROFILE_ES.md`; `portfolio-he-light.jpg` and `christopher-en-light.jpg` in `PROFILE_HE.md` |
 | Online portfolio banner (since 2.14.0) | `live-websites/portfolio-banner-animated.svg` with `live-websites/portfolio-banner-static.svg` as the reduced-motion fallback; links to the online portfolio in all four profiles |
 | Work gallery (since 2.14.0) | `gallery/2026-12-17/`: four live-site captures from 2026-12-15 (`nova-music-lab`, `ivrit-sheli`, `novafit`, `jetstream89`, 720 px wide), the Crystal Signal 3D sculpture from the online portfolio on 2026-12-17 and Estudio Nova in visit mode from 2026-12-15 (960 px wide); used in all four profiles |
-| Nova Music Lab live preview | `nova-music-live-preview.jpg`, `nova-music-live-preview-mobile.jpg` |
+| Nova Music Lab live preview | `nova-music-live-preview.jpg`; on phones `nova-music-live-preview-mobile-en.webp` (live site, 2027-01-01, since 2.19.2) in the English and Hebrew profiles and `nova-music-live-preview-mobile.jpg` in `PROFILE_ES.md` |
 | Nova Music Lab 1.6.0 release tour | `nova-music-product-tour.gif`, `nova-music-product-tour-static.jpg` |
 | Ivrit Sheli archived 2.2.0 interface history | `ivrit-sheli-product-tour.gif`, `ivrit-sheli-2-dashboard.png`, `ivrit-sheli-2-mobile.png`, `ivrit-sheli-2-hebrew-rtl.png` |
 | NovaFit evidence | `novafit-product-tour.gif`, `novafit-product-tour-static.png`, `analytics-training-atlas.png`, `theme-spectrum.png`, `novafit-trust-system-animated.svg`, `novafit-trust-system-mobile.svg` |

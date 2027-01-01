@@ -1,4 +1,4 @@
-<!-- profile-version: 2.19.1; release-tag: v2.19.1; release-title: Profile 2.19.1 — Tours in View -->
+<!-- profile-version: 2.19.2; release-tag: v2.19.2; release-title: Profile 2.19.2 — Signed in Three Languages -->
 
 <a id="top"></a><div align="center">
 
@@ -75,12 +75,12 @@ Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 
 <a href="https://liriothteltanion.github.io/NovaMusicLab/">
 <picture>
-  <source media="(max-width: 640px)" srcset="./assets/nova-music-live-preview-mobile.jpg" />
+  <source media="(max-width: 640px)" srcset="./assets/nova-music-live-preview-mobile-en.webp" />
   <img src="./assets/nova-music-live-preview.jpg" width="100%" alt="Nova Music Lab 1.6.0 final release-candidate capture showing the bundled demonstration museum, navigation and product calls to action" />
 </picture>
 </a>
 
-**Released product — v1.6.0, deployed 2026-12-27:** the preview was captured from the final private candidate before publication; the live manifest, exact commit and CI verify the working deployment.
+**Released product — v1.6.0, deployed 2026-12-27:** the desktop preview was captured from the final private candidate before publication and the phone preview from the live site; the live manifest, exact commit and CI verify the working deployment.
 
 <p align="center"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/nova-music-product-tour-static.jpg" />

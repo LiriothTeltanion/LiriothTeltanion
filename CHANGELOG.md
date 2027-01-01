@@ -7,6 +7,17 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+## [2.19.2] — 2027-01-01 · Signed in Three Languages — released
+
+### Added
+
+- Close the Spanish and Hebrew profiles with the same KC star LT signature as the English page, including its light, dark and reduced-motion versions.
+- Show the Nova Music Lab home in the Spanish and Hebrew profiles. The Spanish page keeps the Spanish phone capture.
+
+### Fixed
+
+- Use an English phone capture of Nova Music Lab in the English page, taken from the live site on 2027-01-01.
+
 ## [2.19.1] — 2027-01-01 · Tours in View — released
 
 ### Fixed

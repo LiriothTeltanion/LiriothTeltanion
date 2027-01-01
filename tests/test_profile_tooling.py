@@ -400,6 +400,34 @@ class GeneratedProfileContractTests(unittest.TestCase):
                 self.assertLess(content.rindex("\n### ", 0, course), course)
                 self.assertNotIn("\n### ", content[course + 1 :])
 
+    def test_every_language_ends_with_the_same_signature(self) -> None:
+        """Kevin signs each page, with a still version for reduced motion."""
+        pages = {
+            mode: build_profile.render_profile(self.data, mode) for mode in ("compact", "expanded")
+        }
+        for name in ("PROFILE_ES.md", "PROFILE_HE.md"):
+            pages[name] = (ROOT / name).read_text(encoding="utf-8")
+        sources = set()
+        for page, content in pages.items():
+            with self.subTest(page=page):
+                last = re.findall(r"(?is)<picture>.*?</picture>", content)[-1]
+                self.assertIn('src="./assets/brand/kc-lt-signature-v3b-animated.svg"', last)
+                self.assertEqual(3, last.count("(prefers-reduced-motion: reduce)"))
+                self.assertEqual(1, content.count('src="./assets/brand/kc-lt-signature-v3b-animated.svg"'))
+                closing = content[content.rindex('<div align="center">') :]
+                self.assertIn(last, closing)
+                self.assertTrue(content.rstrip().endswith("</div>"))
+                self.assertNotIn("\n## ", closing)
+                sources.add(tuple(re.findall(r'(?:src|srcset)="([^"]+)"', last)))
+        self.assertEqual(1, len(sources))
+
+    def test_phone_captures_match_the_language_of_the_page(self) -> None:
+        english = build_profile.render_profile(self.data, "compact")
+        spanish = (ROOT / "PROFILE_ES.md").read_text(encoding="utf-8")
+        self.assertNotIn("nova-music-live-preview-mobile.jpg", english)
+        self.assertIn("nova-music-live-preview-mobile.jpg", spanish)
+        self.assertNotIn("nova-music-live-preview-mobile-en.webp", spanish)
+
     def test_markdown_links_never_sit_inside_an_html_block(self) -> None:
         """GitHub prints Markdown as plain text until a blank line ends the HTML."""
         pages = {
@@ -507,7 +535,7 @@ class GeneratedProfileContractTests(unittest.TestCase):
         for expected in (
             f"profile-version: {self.data['profile_version']}",
             "profile-banner-mobile-static.svg",
-            "nova-music-live-preview-mobile.jpg",
+            "nova-music-live-preview-mobile-en.webp",
             "nova-music-product-tour.gif",
             "nova-music-product-tour-static.jpg",
             "ivrit-sheli-2140-tour.gif",
@@ -626,6 +654,8 @@ class GeneratedProfileContractTests(unittest.TestCase):
 
     def test_nova_music_render_uses_profile_configured_release_media(self) -> None:
         data = copy.deepcopy(self.data)
+        # Without its own phone capture, the page falls back to the synced one.
+        data["projects"][0].pop("readme_mobile_hero")
         media = data["projects"][0]["portfolio_sync"]["media"]
         media.update(
             {

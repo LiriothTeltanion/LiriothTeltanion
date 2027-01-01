@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.19.1; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
+<!-- canonical-project-facts: profile=2.19.2; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
 
 [English](./README.md) · [Español](./PROFILE_ES.md) · **עברית**
 
@@ -96,6 +96,8 @@
 
 ### 🎧 Nova Music Lab
 
+<a href="https://liriothteltanion.github.io/NovaMusicLab/"><picture><source media="(max-width: 640px)" srcset="./assets/nova-music-live-preview-mobile-en.webp" /><img src="./assets/nova-music-live-preview.jpg" width="100%" alt="מסך הבית של Nova Music Lab 1.6.0 עם מוזיאון ההדגמה, הניווט והכפתורים הראשיים" /></picture></a>
+
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/nova-music-product-tour-static.jpg" /><img src="./assets/nova-music-product-tour.gif" width="560" alt="סיור ב־Nova Music Lab 1.6.0: מהכניסה למוזיאון אל Living Artist Atlas ואל הז׳אנרים" /></picture></p>
 
 ‏**Nova Music Lab 1.6.0**, שנפרסה ב־**2026-12-27**, היא אפליקציית React 19 ו־TypeScript בגישת local-first. היא מציגה את הארכיון המוזיקלי הציבורי של Kevin / Lirioth ומאפשרת לכל מבקר להפוך ייצוא נתמך מהיסטוריית ההאזנה שלו למוזיאון פרטי שנשאר בדפדפן. אפשר לנווט ב־Living Artist Atlas לפי מספר ההשמעות או מא׳ עד ת׳, עם ביוגרפיות קריאות, דיוקנאות, קשרים, ז׳אנרים ומקור נתונים שקוף. ה־snapshot הציבורי כולל **82,661 השמעות**, **20,908 שירים** ו־**6,593 רשומות של שמות אמנים** — בלי לטעון שמדובר ב־6,593 אנשים ייחודיים. ל־**94.2%** מההשמעות קיימת משפחה אנליטית, ול־457 רשומות יש ראיות מפורטות שנשמרות בנפרד מהסיווג האוטומטי.
@@ -171,3 +173,20 @@
 - [GitHub](https://github.com/LiriothTeltanion)
 - [קורות חיים בעברית](https://github.com/LiriothTeltanion/CV/blob/main/CV_HE.md)
 - [דוא״ל](mailto:kevincusnir@gmail.com)
+
+---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/brand/kc-lt-signature-v3b-on-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/kc-lt-signature-v3b-on-dark-animated.svg" />
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/brand/kc-lt-signature-v3b-on-light.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/brand/kc-lt-signature-v3b-on-light-animated.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/brand/kc-lt-signature-v3b.svg" />
+  <img src="./assets/brand/kc-lt-signature-v3b-animated.svg" width="360" alt="חתימת KC כוכב LT בכחול חרוט מעל קו של מעגל מודפס, הסימן האישי של Kevin Cusnir ו־Lirioth Teltanion" />
+</picture>
+
+**קוד עם מטרה. עיצוב עם אישיות. נתונים ביושר.** 💙
+
+</div>
