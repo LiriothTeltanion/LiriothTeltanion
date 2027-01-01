@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
+  <title>Listening museum</title>
+  <defs>
+    <linearGradient id="ink" x2=".42" y2="1"><stop stop-color="#6133C5"/><stop offset="1" stop-color="#251453"/></linearGradient>
+    <linearGradient id="rim" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#CEFEAC" stop-opacity=".55"/></linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="18" fill="url(#ink)" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M5 26V18Q5 5 20 5H43Q53 5 57 12Q25 7 5 26" fill="#fff" opacity=".15"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="4.3" fill="none">
+    <path d="M10 23 32 11 54 23H10M15 31V47M49 31V47M10 53H54" stroke="#fff"/>
+    <path d="M35 44V30L42 33M35 44C35 52 23 51 24 45Q25 40 35 44Z" stroke="#CEFEAC"/>
+  </g>
+</svg>

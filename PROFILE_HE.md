@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.18.1; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
+<!-- canonical-project-facts: profile=2.19.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
 
 [English](./README.md) · [Español](./PROFILE_ES.md) · **עברית**
 
@@ -12,7 +12,7 @@
 
 **[לשיעור בעברית](https://ivrit-sheli.onrender.com/?collection=illustrated&volume=3&lang=he)** · [יצירת קשר](mailto:kevincusnir@gmail.com)
 
-**[תרגילים מהקורס](https://github.com/LiriothTeltanion/Fullstack2026)** · [פיבונאצ׳י בפייתון](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [הזמנות ב־SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [מחשבון ב־React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+**[כלי הנגינה של Nova DAW](https://github.com/LiriothTeltanion/NovaDAW-Studio#instrument-gallery) · [המילון המאויר](https://github.com/LiriothTeltanion/IvritSheli#picture-dictionary)**
 
 בניתי את ״עברית שלי״ כדי לעזור ללומדים לתרגל עברית באמצעות איורים. אפשר לנסות 12 מילים בלי להירשם. האיורים של השיעור השלישי נטענים רק כשפותחים אותו, כך שהם לא מכבידים על טעינת השיעור הראשון.
 
@@ -75,11 +75,11 @@
 ### 🖼️ גלריה
 
 <p align="center">
-  <a href="https://kevincusnir.com/ivritsheli/he"><img src="./assets/gallery/2027-01-01/ivritsheli.jpg" width="32%" alt="שיעור עברית מאויר" /></a>
+  <a href="https://kevincusnir.com/ivritsheli/he"><img src="./assets/gallery/studio-219/today-en.webp" width="32%" alt="שיעור עברית מאויר" /></a>
   <a href="https://kevincusnir.com/novamusiclab"><img src="./assets/gallery/2027-01-01/novamusiclab.jpg" width="32%" alt="מסך הכניסה למוזיאון המוזיקה" /></a>
   <a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/2027-01-01/novafit.jpg" width="32%" alt="שבוע לדוגמה בגרסת ההדגמה של NovaFit" /></a>
   <a href="https://kevincusnir.com/leonida"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="49%" alt="מדריך דו־לשוני בתחילת העלילה" /></a>
-  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="קטלוג תרגילים לפי שבוע" /></a>
+  <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><img src="./assets/gallery/studio-219/passkey.png" width="49%" alt="ממשק שולחן העבודה עם חשבונות לדוגמה" /></a>
   <a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-filter-inline.gif" width="32%" alt="שינוי תדר החיתוך והתהודה בסינתיסייזר בס" /></picture></a>
   <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="49%" alt="אתר רדיו רוק עם מיקרופון אולפן" /></a>
 </p>
@@ -127,6 +127,10 @@
 - [קוד מקור](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline)
 
 ### 📚 Fullstack2026
+
+**[תרגילים מהקורס](https://github.com/LiriothTeltanion/Fullstack2026)** · [פיבונאצ׳י בפייתון](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [הזמנות ב־SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [מחשבון ב־React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+
+<a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="קטלוג תרגילים לפי שבוע" /></a>
 
 ארבעה־עשר שבועות של תרגילים ב־Developers Institute, מפייתון ותכנות מונחה עצמים ועד React ו־Redux. ב[ספריית התרגילים](https://kevincusnir.netlify.app/code.html?demos=1) אפשר להפעיל 277 דוגמאות ולקרוא את הקוד. במחשבון נסו לחלק באפס ובדקו שהשגיאה לא נשמרת בהיסטוריה.
 

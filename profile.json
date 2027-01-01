@@ -1,14 +1,14 @@
 {
-  "profile_version": "2.18.1",
+  "profile_version": "2.19.0",
   "release": {
-    "title": "Profile 2.18.1 — Portfolio Preview",
-    "tag": "v2.18.1",
-    "status": "released",
+    "title": "Profile 2.19.0 — Inside the Instruments",
+    "tag": "v2.19.0",
+    "status": "release-candidate",
     "prepared_on": "2027-01-01",
-    "baseline": "Profile 2.18.0 — Projects in Motion",
-    "summary": "Preview the interactive portfolio in English, Spanish and Hebrew.",
+    "baseline": "Profile 2.18.1 — Portfolio Preview",
+    "summary": "Explore five musical instruments, a Hebrew lesson and two offline desktop apps.",
     "focus": [
-      "Open runnable coursework from the first four cards",
+      "Open four projects and follow their implementation links",
       "Watch short product demonstrations with still images for reduced motion",
       "Distinguish live tools from samples and desktop walkthroughs"
     ],
@@ -20,7 +20,7 @@
     "birthplace": "San Cristóbal, Venezuela",
     "headline": "Junior Frontend & Full-Stack Developer · Creative Technologist",
     "location": "Beersheba, Israel",
-    "positioning": "I build multilingual web apps with React, TypeScript, Python and SQL. My projects pair Hebrew and English interfaces with keyboard navigation and automated tests.",
+    "positioning": "I build music tools and Hebrew learning apps with JavaScript, React, TypeScript, Python and SQL. I design the controls, write the APIs and test what happens when people switch languages.",
     "availability": "Open to junior frontend, full-stack and creative-technology opportunities"
   },
   "links": {

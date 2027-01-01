@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
+  <title>Synthesizer</title>
+  <defs>
+    <linearGradient id="ink" x2=".42" y2="1"><stop stop-color="#BE357F"/><stop offset="1" stop-color="#38164C"/></linearGradient>
+    <linearGradient id="rim" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#FFD372" stop-opacity=".55"/></linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="18" fill="url(#ink)" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M5 26V18Q5 5 20 5H43Q53 5 57 12Q25 7 5 26" fill="#fff" opacity=".15"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="4.3" fill="none">
+    <path d="M11 31V46Q11 51 16 51H48Q53 51 53 46V31Z M21 31V42M32 31V42M43 31V42" stroke="#fff"/>
+    <path d="M12 20H20L25 11 33 25 40 13 45 20H52" stroke="#FFD372"/>
+  </g>
+</svg>

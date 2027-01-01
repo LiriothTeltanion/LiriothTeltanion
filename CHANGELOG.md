@@ -7,6 +7,14 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+## [2.19.0] — 2027-01-01 · Inside the Instruments — release-candidate
+
+### Changed
+
+- Put music software, Hebrew learning and offline desktop tools first. Keep the three runnable exercises together under Education.
+- Link directly to the controls inside Nova DAW Studio and show the current Ivrit Sheli lesson, dictionary and letter practice.
+- Give projects and contact links distinct icons. Label desktop previews and sample records separately from live browser demos.
+
 ## [2.18.1] — 2027-01-01 · Portfolio Preview — released
 
 ### Fixed

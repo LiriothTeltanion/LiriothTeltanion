@@ -4,7 +4,7 @@
 
 The paired screenshots show the public interfaces on January 1, 2027, at 1360 × 870 and 390 × 844 CSS pixels in Chromium. Select an image to inspect it at full size. Each project name opens the live site or walkthrough.
 
-**[Watch the controls in motion](#in-motion)** · **Start with** [Hebrew learning](#ivrit-sheli) · [the field guide](#leonida-guide) · [music](#nova-music-lab) · [coursework](#fullstack-2026) · [3D](#casa-bat-yam-3d)
+**[Watch the controls in motion](#in-motion)** · **Start with** [Hebrew learning](#ivrit-sheli) · [the field guide](#leonida-guide) · [music](#nova-music-lab) · [instruments](#instrument-controls) · [desktop apps](#desktop-workspaces) · [3D](#casa-bat-yam-3d)
 
 ## [Ivrit Sheli](https://kevincusnir.com/ivritsheli)
 
@@ -101,6 +101,26 @@ Switch between English, Spanish and Hebrew. The [project directory](https://kevi
 <p><a href="../assets/gallery/2027-01-01/portfolio.jpg"><img src="../assets/gallery/2027-01-01/portfolio.jpg" width="71%" alt="Multilingual portfolio and an application preview, desktop layout" /></a> &nbsp; <a href="../assets/gallery/2027-01-01/portfolio-mobile.jpg"><img src="../assets/gallery/2027-01-01/portfolio-mobile.jpg" width="21%" alt="Multilingual portfolio and an application preview, phone layout" /></a></p>
 
 [kevincusnir.com/portfolio](https://kevincusnir.com/portfolio) · [Source](https://github.com/LiriothTeltanion/KevinPortfolio) · [Back to top](#project-gallery)
+
+## Instrument controls
+
+[Open Nova DAW Studio](https://kevincusnir.com/novadaw) · [Inspect all five instruments](https://github.com/LiriothTeltanion/NovaDAW-Studio#instrument-gallery)
+
+These desktop windows show how two synthesizers expose different controls. Operator shows signal routing. Neón puts the chord pads beside the keyboard. The English labels are for these captures of version 0.9.2. The studio opens in Spanish.
+
+[<img src="../assets/gallery/studio-219/operator.jpg" width="49%" alt="Electric piano with six FM operators and envelopes">](../assets/gallery/studio-219/operator.jpg) [<img src="../assets/gallery/studio-219/neon.jpg" width="49%" alt="Synthesizer with chord pads, envelope and keyboard">](../assets/gallery/studio-219/neon.jpg)
+
+## From a word to a letter
+
+[Ivrit Sheli 2.14.0](https://github.com/LiriothTeltanion/IvritSheli#picture-dictionary) · Start in the market, listen to a word, then trace a letter. The interface is in English and the Hebrew examples read right to left.
+
+[<img src="../assets/gallery/studio-219/words-en.webp" width="57%" alt="Twelve foods in the Hebrew picture dictionary">](../assets/gallery/studio-219/words-en.webp) [<img src="../assets/gallery/studio-219/alphabet-en.webp" width="42%" alt="An illustrated aleph with pronunciation and writing practice">](../assets/gallery/studio-219/alphabet-en.webp)
+
+## Desktop workspaces
+
+These are Windows source previews with fictional records. The browser samples and packaged downloads may show other versions.
+
+[<img src="../assets/gallery/studio-219/fit-week.png" width="49%" alt="NovaFit activity chart with a sample week">](https://github.com/LiriothTeltanion/NovaFit) [<img src="../assets/gallery/studio-219/passkey.png" width="49%" alt="PassKey with sample accounts and masked values">](https://github.com/LiriothTeltanion/PassKey-Desktop)
 
 ## In motion
 

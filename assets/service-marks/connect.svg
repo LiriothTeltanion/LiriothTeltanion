@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
+  <title>Professional network</title>
+  <defs>
+    <linearGradient id="ink" x2=".42" y2="1"><stop stop-color="#2D6EBC"/><stop offset="1" stop-color="#102756"/></linearGradient>
+    <linearGradient id="rim" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#A4F7FC" stop-opacity=".55"/></linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="18" fill="url(#ink)" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M5 26V18Q5 5 20 5H43Q53 5 57 12Q25 7 5 26" fill="#fff" opacity=".15"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="4.3" fill="none">
+    <path d="M12 50V46Q12 37 25 37 38 37 38 46V50Z M25 30A8 8 0 1 1 25.1 30" stroke="#fff"/>
+    <path d="M40 26 52 14 M42 14H52V24 M43 37Q51 37 52 46" stroke="#A4F7FC"/>
+  </g>
+</svg>
