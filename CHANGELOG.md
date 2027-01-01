@@ -7,6 +7,20 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+## [2.19.1] — 2027-01-01 · Tours in View — released
+
+### Fixed
+
+- Bring back the three captures that 2.19.0 took out of the English page: the "At home and at work" Hebrew lesson, the NovaFit web demo and the Fullstack2026 catalog. The lesson also returns to the Spanish and Hebrew galleries.
+- Show the Nova Music Lab, NovaFit and 3D tours in the page instead of inside closed sections. Each recording keeps a still image for reduced motion, and the NovaFit tour now plays on phones.
+- Restore the two Nova DAW Studio links that GitHub displayed as plain text.
+
+### Changed
+
+- Education is visible and closes the project content in all three languages. Only text notes remain collapsible.
+- Add the Nova Music Lab, Ivrit Sheli and NovaFit tours to the Spanish and Hebrew profiles.
+- Arrange the twelve NovaFit themes in a wide sheet that links to the detailed one. Update the PassKey test count to 90.
+
 ## [2.19.0] — 2027-01-01 · Inside the Instruments — released
 
 ### Changed

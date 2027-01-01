@@ -1,4 +1,4 @@
-<!-- profile-version: 2.19.0; release-tag: v2.19.0; release-title: Profile 2.19.0 — Inside the Instruments -->
+<!-- profile-version: 2.19.1; release-tag: v2.19.1; release-title: Profile 2.19.1 — Tours in View -->
 
 <a id="top"></a><div align="center">
 
@@ -38,8 +38,9 @@ I build music tools and Hebrew learning apps with JavaScript, React, TypeScript,
 
 ### Inside the projects
 
-**[Tune a kick drum](https://kevincusnir.com/novadaw) · [Explore a 3D house](https://kevincusnir.com/casabatyam3d) · [Pitch editor and VST3](./docs/PROJECTS.md#in-motion)**
+**[Tune a kick drum](https://kevincusnir.com/novadaw) · [Explore a 3D house](https://kevincusnir.com/casabatyam3d) · [Learn words for home and work](https://kevincusnir.com/ivritsheli) · [Check a sample week](https://kevincusnir.com/novafit) · [Pitch editor and VST3](./docs/PROJECTS.md#in-motion)**
 <p align="center"><a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-drums.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-drums-inline.gif" width="49%" alt="English preview of the drum editor showing pitch and kit changes" /></picture></a> <a href="https://kevincusnir.com/casabatyam3d"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/casa-bat-yam.jpg" /><img src="./assets/gallery/2027-01-01/casa-bat-yam-inline.gif" width="49%" alt="Rotate the house and visit the living room, terrace at sunset and pool at night" /></picture></a></p>
+<p align="center"><a href="https://kevincusnir.com/ivritsheli"><img src="./assets/gallery/2027-01-01/ivritsheli.jpg" width="49%" alt="Ivrit Sheli lesson called At home and at work, with illustrated Hebrew words" /></a> <a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/2027-01-01/novafit.jpg" width="49%" alt="NovaFit web demo with a sample week of steps" /></a></p>
 
 - **Frontend** · React and TypeScript in Nova Music Lab, Ivrit Sheli and Christopher Rodríguez Portfolio.
 - **Data** · Ivrit Sheli v2.14.0 uses FastAPI and PostgreSQL. NovaFit v4.4.0 stores data locally with Python and SQLite.
@@ -81,21 +82,16 @@ Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 
 **Released product — v1.6.0, deployed 2026-12-27:** the preview was captured from the final private candidate before publication; the live manifest, exact commit and CI verify the working deployment.
 
-<details>
-<summary><strong>🎧 Open the Nova Music Lab 1.6.0 product tour</strong></summary>
-
-<picture>
+<p align="center"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/nova-music-product-tour-static.jpg" />
-  <img src="./assets/nova-music-product-tour.gif" width="100%" alt="Nova Music Lab 1.6.0 product tour moving from the home museum to the Living Artist Atlas and genre discovery" />
-</picture>
+  <img src="./assets/nova-music-product-tour.gif" width="560" alt="Nova Music Lab 1.6.0 product tour moving from the home museum to the Living Artist Atlas and genre discovery" />
+</picture></p>
 
 **Release evidence:** candidate media captured 2026-08-09 and included in deployed commit `61e7c531c132`; the static frame above replaces animation when reduced motion is preferred.
 
 Five import families become one deduplicated, source-aware listening history. Missing fields remain visible as gaps, and raw exports stay in the browser.
 
 [Explore the live music museum](https://liriothteltanion.github.io/NovaMusicLab/) · [Inspect the Nova Music Lab source](https://github.com/LiriothTeltanion/NovaMusicLab)
-
-</details>
 
 ### &lrm;א Ivrit Sheli
 
@@ -129,6 +125,7 @@ Five import families become one deduplicated, source-aware listening history. Mi
 
 Drag an operator ring to shape an electric piano, or switch the string section from bowed notes to pizzicato. These English previews show the controls in version 0.9.2. The studio opens in Spanish.
 <p><a href="./assets/gallery/studio-219/operator.jpg"><img src="./assets/gallery/studio-219/operator-960.webp" width="49%" alt="Six FM operators, their routing and an envelope" /></a> <a href="./assets/gallery/studio-219/violins.jpg"><img src="./assets/gallery/studio-219/violins-960.webp" width="49%" alt="String section with articulation and bow controls" /></a></p>
+
 [Open the studio](https://kevincusnir.com/novadaw) · [Inspect all five instruments and the source](https://github.com/LiriothTeltanion/NovaDAW-Studio#instrument-gallery)
 
 ### 💙 NovaFit
@@ -139,30 +136,29 @@ Drag an operator ring to shape an electric piano, or switch the string section f
 [Open NovaFit live demo](https://liriothteltanion.github.io/NovaFit/) · [NovaFit source](https://github.com/LiriothTeltanion/NovaFit)
 
 <picture>
-  <img src="./assets/novafit-product-tour-static.png" width="100%" alt="NovaFit 4.2.0 Wellness Command Center from the seeded public demo: consistency, tracked days, coverage and step tiles above charts for movement, hydration, mood check-ins and a weekday consistency field" />
-</picture>
-
-<details>
-<summary><strong>💙 NovaFit tour and v4.4.0 source details</strong></summary>
-
-> **Public-data boundary:** The tour and static fallback use clearly labeled seeded demo profiles and deterministic synthetic records; they contain no real wellness history, runtime database, secret or private export.
-
-<picture>
-  <source media="(max-width: 640px), (prefers-reduced-motion: reduce)" srcset="./assets/novafit-product-tour-static.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/novafit-product-tour-static.png" />
   <img src="./assets/novafit-product-tour.gif" width="100%" alt="NovaFit 4.2.0 seeded public demo moving through the Wellness Command Center, Motivation Center, Sport and Data Coach, isolated profiles, English, Spanish and Hebrew, including a Hebrew RTL workspace" />
 </picture>
 
 **NovaFit 4.2.0 in motion:** A concise recruiter-facing desktop tour demonstrates navigation, motivation design, explainable coaching, profile isolation and multilingual RTL behavior; the static evidence below documents the analytics and twelve-theme system.
 
+<p align="center"><a href="./assets/novafit-product-tour-static.png"><img src="./assets/novafit-product-tour-static.png" width="49%" alt="NovaFit 4.2.0 Wellness Command Center from the seeded public demo: consistency, tracked days, coverage and step tiles above charts for movement, hydration, mood check-ins and a weekday consistency field" /></a> <a href="./assets/gallery/studio-219/training-atlas-1440.webp"><img src="./assets/gallery/studio-219/training-atlas-1440.webp" width="49%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a></p>
+<p align="center"><a href="./assets/gallery/studio-219/theme-spectrum-1040.webp"><img src="./assets/gallery/studio-219/theme-spectrum-wide.webp" width="100%" alt="The same NovaFit dashboard in twelve named color themes, from Midnight Neon to Sunset Arcade" /></a></p>
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/novafit-trust-system-mobile.svg" />
+  <img src="./assets/novafit-trust-system-animated.svg" width="100%" alt="NovaFit protects profile boundaries, checks data quality, explains conservative suggestions, verifies the workspace and stages clean releases" />
+</picture>
+
+Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demonstration records.
+
+<details>
+<summary><strong>💙 NovaFit v4.4.0 source details</strong></summary>
+
+> **Public-data boundary:** The tour and static fallback use clearly labeled seeded demo profiles and deterministic synthetic records; they contain no real wellness history, runtime database, secret or private export.
+
 **Manifest-backed product summary:** A local-first Windows wellness intelligence studio with isolated profiles, English, Spanish and Hebrew RTL, efficient motion, explainable analytics, complete verified backups and one-click self-repair.
 
 **Source manifest v4.4.0:** 161 discovered automated tests · 12 themes · 70 public visual assets · EN/ES/HE with Hebrew RTL · complete verified backups · installable static showcase. Windows builds may lag behind.
-
-<a href="./assets/gallery/studio-219/training-atlas-1440.webp"><img src="./assets/gallery/studio-219/training-atlas-1440.webp" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>
-
-<a href="./assets/gallery/studio-219/theme-spectrum-1040.webp"><img src="./assets/gallery/studio-219/theme-spectrum-1040.webp" width="100%" alt="NovaFit twelve-theme interface contact sheet" /></a>
-
-Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demonstration records.
 
 **12 curated themes:** Midnight Neon · Aurora Borealis · Negev Sunrise · Ocean Depth · Forest Focus · Rose Quartz · Cloud Day · Solar Paper · High Contrast · Royal Sapphire · Cyber Lime · Sunset Arcade.
 
@@ -171,14 +167,9 @@ Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demo
 </details>
 
 <details>
-<summary><strong>🌍 Open NovaFit profiles, EN/ES/HE, coach and safe delivery</strong></summary>
+<summary><strong>🌍 NovaFit profiles, EN/ES/HE, coach and safe delivery</strong></summary>
 
-> **Public-data boundary:** this system map contains no profile names, dates or wellness metrics.
-
-<picture>
-  <source media="(max-width: 640px)" srcset="./assets/novafit-trust-system-mobile.svg" />
-  <img src="./assets/novafit-trust-system-animated.svg" width="100%" alt="NovaFit protects profile boundaries, checks data quality, explains conservative suggestions, verifies the workspace and stages clean releases" />
-</picture>
+> **Public-data boundary:** the system map contains no profile names, dates or wellness metrics.
 
 Each profile owns isolated records, goals, language, theme and activity preferences. English and Spanish use LTR; Hebrew moves the shell to RTL. Suggestions expose data confidence and reasons while avoiding medical claims.
 
@@ -227,7 +218,7 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 - **[Nova Music Lab](https://liriothteltanion.github.io/NovaMusicLab/)** — a listening-history museum in React.
 - **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site in HTML, CSS and JavaScript.
 - **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)** — a seaside house you can walk through. Three.js and plain ES modules. [Source](https://github.com/LiriothTeltanion/CasaBatYam3D)
-- <img src="./assets/service-marks/passkey.svg" width="20" height="20" alt="" aria-hidden="true" /> **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** · An offline password manager built with Python, Tkinter and SQLite. The source preview uses fictional entries.
+- <img src="./assets/service-marks/passkey.svg" width="20" height="20" alt="" aria-hidden="true" /> **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** · An offline password manager built with Python, Tkinter and SQLite, with 90 automated tests. The source preview uses fictional entries.
 - **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. Built with JavaScript and Web Audio. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio)
 - **[Nova TV case study](./docs/case-studies/nova-tv.md)** — a look inside a private project.
 
@@ -235,8 +226,8 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
   <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/gallery/2027-01-01/christopher.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a> <a href="https://kevincusnir.com/casabatyam3d"><img src="./assets/gallery/2027-01-01/casabatyam3d.jpg" width="49%" alt="Three-dimensional coastal house viewed from the street" /></a> <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey unlocking a vault, finding an entry and copying its password with a countdown" /></picture></a> <a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-filter-inline.gif" width="49%" alt="English preview of bass synth cutoff and resonance" /></picture></a>
 </p>
 
-<details><summary>3D portfolio · scenes and the first version of the house</summary>
-<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Four WebGL scenes from the 3D portfolio" /></picture></a> <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Five views of the Bat Yam concept home" /></picture></a></p></details>
+**3D portfolio** · scenes and the first version of the house
+<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Four WebGL scenes from the 3D portfolio" /></picture></a> <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Five views of the Bat Yam concept home" /></picture></a></p>
 
 ### 🖼️ Gallery
 [Leonida Guide](https://kevincusnir.com/leonida) · [PassKey Desktop](https://github.com/LiriothTeltanion/PassKey-Desktop) · [Christopher Rodríguez](https://kevincusnir.com/christopher) · [All 14 projects](./docs/PROJECTS.md)
@@ -310,19 +301,6 @@ Country boundaries and deterministic tiny-state markers represent 195 sovereign 
 </details>
 
 <details>
-<summary><strong>🎓 Education and structured learning</strong></summary>
-
-**Full-Stack Development — Developers Institute, Israel**  
-2025–2026  
-**Coverage:** Python, OOP, SQL, JavaScript, React, Redux, Node.js, Express, JWT, TypeScript, Git/GitHub and deployment.  
-**[Coursework](https://github.com/LiriothTeltanion/Fullstack2026)** · Run the exercises alongside their source and tests.
-
-[Open Fullstack2026 live demo](https://kevincusnir.netlify.app) · [Fullstack2026 source](https://github.com/LiriothTeltanion/Fullstack2026) · [Developers Institute exercises](https://kevincusnir.netlify.app/code.html?demos=1)
-[Python Fibonacci](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [SQL orders](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React calculator](https://kevincusnir.netlify.app/react/lab-45/index.html)
-
-</details>
-
-<details>
 <summary><strong>🧙‍♂️ Kevin and Lirioth — professional structure and creative signature</strong></summary>
 
 I’m **Kevin Cusnir**, from **San Cristóbal, Venezuela**. I write, debug, test and document my software.
@@ -330,6 +308,21 @@ I’m **Kevin Cusnir**, from **San Cristóbal, Venezuela**. I write, debug, test
 I sign my music tools, visual experiments and generative art as **Lirioth Teltanion**.
 
 </details>
+
+## 🎓 Education and structured learning
+
+**Full-Stack Development — Developers Institute, Israel**  
+2025–2026  
+**Coverage:** Python, OOP, SQL, JavaScript, React, Redux, Node.js, Express, JWT, TypeScript, Git/GitHub and deployment.  
+**[Coursework](https://github.com/LiriothTeltanion/Fullstack2026)** · Run the exercises alongside their source and tests.
+
+### 📚 Fullstack2026
+
+<a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Course exercises with a week selector and live demos" /></a>
+
+277 demo entries across fourteen weeks, with 100+ test files and CI. Each exercise folder has a browser demo and a source viewer.  
+[Open Fullstack2026 live demo](https://kevincusnir.netlify.app) · [Fullstack2026 source](https://github.com/LiriothTeltanion/Fullstack2026) · [Developers Institute exercises](https://kevincusnir.netlify.app/code.html?demos=1)
+[Python Fibonacci](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [SQL orders](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React calculator](https://kevincusnir.netlify.app/react/lab-45/index.html)
 
 ---
 

@@ -226,7 +226,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--mode",
         choices=["compact", "expanded"],
         default="compact",
-        help="Compact keeps secondary content inside details blocks.",
+        help="Compact keeps secondary notes inside details blocks; images always stay visible.",
     )
     parser.add_argument(
         "--check",
@@ -1146,8 +1146,9 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
         *_render_project_cards(projects),
         "### Inside the projects",
         "",
-        "**[Tune a kick drum](https://kevincusnir.com/novadaw) · [Explore a 3D house](https://kevincusnir.com/casabatyam3d) · [Pitch editor and VST3](./docs/PROJECTS.md#in-motion)**",
+        "**[Tune a kick drum](https://kevincusnir.com/novadaw) · [Explore a 3D house](https://kevincusnir.com/casabatyam3d) · [Learn words for home and work](https://kevincusnir.com/ivritsheli) · [Check a sample week](https://kevincusnir.com/novafit) · [Pitch editor and VST3](./docs/PROJECTS.md#in-motion)**",
         '<p align="center"><a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-drums.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-drums-inline.gif" width="49%" alt="English preview of the drum editor showing pitch and kit changes" /></picture></a> <a href="https://kevincusnir.com/casabatyam3d"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/casa-bat-yam.jpg" /><img src="./assets/gallery/2027-01-01/casa-bat-yam-inline.gif" width="49%" alt="Rotate the house and visit the living room, terrace at sunset and pool at night" /></picture></a></p>',
+        '<p align="center"><a href="https://kevincusnir.com/ivritsheli"><img src="./assets/gallery/2027-01-01/ivritsheli.jpg" width="49%" alt="Ivrit Sheli lesson called At home and at work, with illustrated Hebrew words" /></a> <a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/2027-01-01/novafit.jpg" width="49%" alt="NovaFit web demo with a sample week of steps" /></a></p>',
         "",
         "- **Frontend** · React and TypeScript in Nova Music Lab, Ivrit Sheli and Christopher Rodríguez Portfolio.",
         f"- **Data** · Ivrit Sheli v{ivrit['release_evidence']['version']} uses FastAPI and PostgreSQL. NovaFit v{novafit_version} stores data locally with Python and SQLite.",
@@ -1178,6 +1179,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
                 "",
                 "Drag an operator ring to shape an electric piano, or switch the string section from bowed notes to pizzicato. These English previews show the controls in version 0.9.2. The studio opens in Spanish.",
                 '<p><a href="./assets/gallery/studio-219/operator.jpg"><img src="./assets/gallery/studio-219/operator-960.webp" width="49%" alt="Six FM operators, their routing and an envelope" /></a> <a href="./assets/gallery/studio-219/violins.jpg"><img src="./assets/gallery/studio-219/violins-960.webp" width="49%" alt="String section with articulation and bow controls" /></a></p>',
+                "",
                 "[Open the studio](https://kevincusnir.com/novadaw) · [Inspect all five instruments and the source](https://github.com/LiriothTeltanion/NovaDAW-Studio#instrument-gallery)",
                 "",
             ])
@@ -1225,7 +1227,7 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             f"- **[Nova Music Lab]({projects[0]['demo']})** — a listening-history museum in React.",
             "- **[Jetstream89](https://liriothteltanion.github.io/Jetstream89/)** — a bilingual rock radio site in HTML, CSS and JavaScript.",
             '- **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)** — a seaside house you can walk through. Three.js and plain ES modules. [Source](https://github.com/LiriothTeltanion/CasaBatYam3D)',
-            '- <img src="./assets/service-marks/passkey.svg" width="20" height="20" alt="" aria-hidden="true" /> **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** · An offline password manager built with Python, Tkinter and SQLite. The source preview uses fictional entries.',
+            '- <img src="./assets/service-marks/passkey.svg" width="20" height="20" alt="" aria-hidden="true" /> **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)** · An offline password manager built with Python, Tkinter and SQLite, with 90 automated tests. The source preview uses fictional entries.',
             '- **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)** — a browser music studio with drums, mixer and WAV export. Built with JavaScript and Web Audio. [Source](https://github.com/LiriothTeltanion/NovaDAW-Studio)',
             '- **[Nova TV case study](./docs/case-studies/nova-tv.md)** — a look inside a private project.',
             "",
@@ -1233,8 +1235,8 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
             '  <a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/"><img src="./assets/gallery/2027-01-01/christopher.jpg" width="49%" alt="Christopher Rodríguez portfolio in English: Helping learners communicate with confidence, a Find your program button and his current teaching card" /></a> <a href="https://kevincusnir.com/casabatyam3d"><img src="./assets/gallery/2027-01-01/casabatyam3d.jpg" width="49%" alt="Three-dimensional coastal house viewed from the street" /></a> <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-27/passkey-demo-poster.jpg" /><img src="./assets/gallery/2026-12-27/passkey-demo.gif" width="49%" alt="PassKey unlocking a vault, finding an entry and copying its password with a countdown" /></picture></a> <a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-filter-inline.gif" width="49%" alt="English preview of bass synth cutoff and resonance" /></picture></a>',
             "</p>",
             "",
-            '<details><summary>3D portfolio · scenes and the first version of the house</summary>',
-            '<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Four WebGL scenes from the 3D portfolio" /></picture></a> <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Five views of the Bat Yam concept home" /></picture></a></p></details>',
+            '**3D portfolio** · scenes and the first version of the house',
+            '<p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Four WebGL scenes from the 3D portfolio" /></picture></a> <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Five views of the Bat Yam concept home" /></picture></a></p>',
             '',
             "### 🖼️ Gallery",
             "[Leonida Guide](https://kevincusnir.com/leonida) · [PassKey Desktop](https://github.com/LiriothTeltanion/PassKey-Desktop) · [Christopher Rodríguez](https://kevincusnir.com/christopher) · [All 14 projects](./docs/PROJECTS.md)",
@@ -1311,18 +1313,12 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
                 "</details>",
                 "",
                 "<details>",
-                "<summary><strong>🎓 Education and structured learning</strong></summary>",
-                "",
-                *secondary["education"],
-                "",
-                "</details>",
-                "",
-                "<details>",
                 "<summary><strong>🧙‍♂️ Kevin and Lirioth — professional structure and creative signature</strong></summary>",
                 "",
                 *secondary["identity"],
                 "",
                 "</details>",
+                "",
             ]
         )
     else:
@@ -1332,18 +1328,19 @@ def render_profile(data: Mapping[str, Any], mode: str = "compact") -> str:
                 "",
                 *secondary["approach"],
                 "",
-                "## 🎓 Education and structured learning",
-                "",
-                *secondary["education"],
-                "",
                 "## 🧙‍♂️ Kevin and Lirioth",
                 "",
                 *secondary["identity"],
+                "",
             ]
         )
 
+    # The course stays in view in both modes, after the projects and the notes.
     lines.extend(
         [
+            "## 🎓 Education and structured learning",
+            "",
+            *secondary["education"],
             "",
             "---",
             "",
@@ -1446,13 +1443,11 @@ def _render_nova_music_spotlight(project: Mapping[str, Any]) -> list[str]:
             "the live manifest, exact commit and CI verify the working deployment."
         ),
         "",
-        "<details>",
-        f"<summary><strong>🎧 Open the Nova Music Lab {version} product tour</strong></summary>",
-        "",
-        "<picture>",
+        # The recording is 560 pixels wide; a larger frame would only blur it.
+        '<p align="center"><picture>',
         f'  <source media="(prefers-reduced-motion: reduce)" srcset="./{media["profile-tour-static"]}" />',
-        f'  <img src="./{media["profile-tour"]}" width="100%" alt="Nova Music Lab {version} product tour moving from the home museum to the Living Artist Atlas and genre discovery" />',
-        "</picture>",
+        f'  <img src="./{media["profile-tour"]}" width="560" alt="Nova Music Lab {version} product tour moving from the home museum to the Living Artist Atlas and genre discovery" />',
+        "</picture></p>",
         "",
         (
             f"**Release evidence:** candidate media captured {sync['captured_on']} and "
@@ -1463,8 +1458,6 @@ def _render_nova_music_spotlight(project: Mapping[str, Any]) -> list[str]:
         "Five import families become one deduplicated, source-aware listening history. Missing fields remain visible as gaps, and raw exports stay in the browser.",
         "",
         f"[Explore the live music museum]({project['demo']}) · [Inspect the Nova Music Lab source]({project['source']})",
-        "",
-        "</details>",
         "",
     ]
 
@@ -1565,34 +1558,32 @@ def _render_novafit_spotlights(project: Mapping[str, Any]) -> list[str]:
     release_audit = sync["release_audit"]
     manifest_source = sync["source"]
     live_demo = project["demo"]
-    # Same as Ivrit Sheli since 2.9.0: GitHub renders <details> closed, so the
-    # still capture goes outside and the animated tour stays inside.
+    # GitHub renders <details> closed, so every image stays outside and only
+    # the technical notes are collapsed, as in Ivrit Sheli.
     return [
         "<picture>",
-        f'  <img src="./{media["static"]}" width="100%" alt="{media["static_alt"]}" />',
-        "</picture>",
-        "",
-        "<details>",
-        (
-            f"<summary><strong>💙 NovaFit tour and v{version} "
-            "source details</strong></summary>"
-        ),
-        "",
-        f"> **Public-data boundary:** {media['public_data_boundary']}",
-        "",
-        "<picture>",
-        # NovaFit's contract requires the three variants to be the same canonical
-        # file, so emitting them on three lines repeated the same srcset three times.
-        # A comma-separated media list is an OR and says the same thing in one line:
-        # narrow screen or reduced motion -> still.
-        (
-            '  <source media="(max-width: 640px), (prefers-reduced-motion: reduce)" '
-            f'srcset="./{media["static"]}" />'
-        ),
+        f'  <source media="(prefers-reduced-motion: reduce)" srcset="./{media["reduced_motion_static"]}" />',
         f'  <img src="./{media["animation"]}" width="100%" alt="{media["alt"]}" />',
         "</picture>",
         "",
         f"**{media['caption']}** {media['description']}",
+        "",
+        (
+            f'<p align="center"><a href="./{media["static"]}"><img src="./{media["static"]}" width="49%" alt="{media["static_alt"]}" /></a> '
+            '<a href="./assets/gallery/studio-219/training-atlas-1440.webp"><img src="./assets/gallery/studio-219/training-atlas-1440.webp" width="49%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a></p>'
+        ),
+        '<p align="center"><a href="./assets/gallery/studio-219/theme-spectrum-1040.webp"><img src="./assets/gallery/studio-219/theme-spectrum-wide.webp" width="100%" alt="The same NovaFit dashboard in twelve named color themes, from Midnight Neon to Sunset Arcade" /></a></p>',
+        "<picture>",
+        '  <source media="(max-width: 640px)" srcset="./assets/novafit-trust-system-mobile.svg" />',
+        '  <img src="./assets/novafit-trust-system-animated.svg" width="100%" alt="NovaFit protects profile boundaries, checks data quality, explains conservative suggestions, verifies the workspace and stages clean releases" />',
+        "</picture>",
+        "",
+        "Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demonstration records.",
+        "",
+        "<details>",
+        f"<summary><strong>💙 NovaFit v{version} source details</strong></summary>",
+        "",
+        f"> **Public-data boundary:** {media['public_data_boundary']}",
         "",
         f"**Manifest-backed product summary:** {project['solution']}",
         "",
@@ -1602,12 +1593,6 @@ def _render_novafit_spotlights(project: Mapping[str, Any]) -> list[str]:
             "EN/ES/HE with Hebrew RTL · complete verified backups · installable "
             "static showcase. Windows builds may lag behind."
         ),
-        "",
-        '<a href="./assets/gallery/studio-219/training-atlas-1440.webp"><img src="./assets/gallery/studio-219/training-atlas-1440.webp" width="100%" alt="NovaFit Training Atlas workspace showing seeded analytical charts" /></a>',
-        "",
-        '<a href="./assets/gallery/studio-219/theme-spectrum-1040.webp"><img src="./assets/gallery/studio-219/theme-spectrum-1040.webp" width="100%" alt="NovaFit twelve-theme interface contact sheet" /></a>',
-        "",
-        "Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demonstration records.",
         "",
         f"**{theme_count} curated themes:** Midnight Neon · Aurora Borealis · Negev Sunrise · Ocean Depth · Forest Focus · Rose Quartz · Cloud Day · Solar Paper · High Contrast · Royal Sapphire · Cyber Lime · Sunset Arcade.",
         "",
@@ -1621,14 +1606,9 @@ def _render_novafit_spotlights(project: Mapping[str, Any]) -> list[str]:
         "</details>",
         "",
         "<details>",
-        "<summary><strong>🌍 Open NovaFit profiles, EN/ES/HE, coach and safe delivery</strong></summary>",
+        "<summary><strong>🌍 NovaFit profiles, EN/ES/HE, coach and safe delivery</strong></summary>",
         "",
-        "> **Public-data boundary:** this system map contains no profile names, dates or wellness metrics.",
-        "",
-        "<picture>",
-        '  <source media="(max-width: 640px)" srcset="./assets/novafit-trust-system-mobile.svg" />',
-        '  <img src="./assets/novafit-trust-system-animated.svg" width="100%" alt="NovaFit protects profile boundaries, checks data quality, explains conservative suggestions, verifies the workspace and stages clean releases" />',
-        "</picture>",
+        "> **Public-data boundary:** the system map contains no profile names, dates or wellness metrics.",
         "",
         "Each profile owns isolated records, goals, language, theme and activity preferences. English and Spanish use LTR; Hebrew moves the shell to RTL. Suggestions expose data confidence and reasons while avoiding medical claims.",
         "",
@@ -1662,6 +1642,11 @@ def _render_secondary(data: Mapping[str, Any]) -> dict[str, list[str]]:
         f"**Coverage:** {education['coverage']}  ",
         f"**[Coursework](https://github.com/LiriothTeltanion/Fullstack2026)** · {education['current']}",
         "",
+        "### 📚 Fullstack2026",
+        "",
+        '<a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Course exercises with a week selector and live demos" /></a>',
+        "",
+        f"{course['evidence']}. Each exercise folder has a browser demo and a source viewer.  ",
         f"[Open Fullstack2026 live demo]({course['demo']}) · [Fullstack2026 source]({course['source']}) · [Developers Institute exercises]({course['demo']}/code.html?demos=1)",
         f"[Python Fibonacci]({links['course_python']}) · [SQL orders]({links['course_sql']}) · [React calculator]({links['course_react']})",
     ]

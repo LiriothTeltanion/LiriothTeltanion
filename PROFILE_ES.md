@@ -1,6 +1,6 @@
 # Kevin Cusnir · Lirioth Teltanion ✨
 
-<!-- canonical-project-facts: profile=2.19.0; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
+<!-- canonical-project-facts: profile=2.19.1; nova=1.6.0; nova_status=deployed; nova_deployed=2026-12-27; nova_commit=61e7c531c13259991ca4e77ccb95c637c719621d; ivrit_source=2.14.0; ivrit_status=published-source-release; ivrit_published=v2.14.0; ivrit_backend=536; ivrit_frontend=1348; ivrit_total=1884; ivrit_demo=staging-verified; ivrit_google_signin=true; ivrit_github_session=false; ivrit_media=2.14.0; ivrit_media_current=true; ivrit_capture_commit=ae53f74d9ae9c46004b33ab5189428909c5a1c86; novafit=4.4.0 -->
 
 [English](./README.md) · **Español** · [עברית](./PROFILE_HE.md)
 
@@ -49,7 +49,7 @@ Capturas tomadas de los sitios publicados el 2027-01-01.
 ### Más proyectos
 
 - **[Casa Bat Yam 3D](https://liriothteltanion.github.io/CasaBatYam3D/)**: una casa junto al mar que se recorre en el navegador. Three.js y módulos ES sin compilación. [Código](https://github.com/LiriothTeltanion/CasaBatYam3D)
-- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)**: un gestor de contraseñas de escritorio que funciona sin conexión. Python, Tkinter y SQLite, con 88 pruebas automáticas.
+- **[PassKey](https://github.com/LiriothTeltanion/PassKey-Desktop)**: un gestor de contraseñas de escritorio que funciona sin conexión. Python, Tkinter y SQLite, con 90 pruebas automáticas.
 - **[Nova DAW](https://liriothteltanion.github.io/NovaDAW-Studio/)**: un estudio de música en el navegador, con batería, piano roll, mezclador y exportación a WAV o MIDI. JavaScript y Web Audio. [Código](https://github.com/LiriothTeltanion/NovaDAW-Studio)
 - **[Nova TV](./docs/case-studies/nova-tv.md#español)**: la pantalla de inicio de mi propia Android TV. Caso de estudio con datos de ejemplo.
 
@@ -59,20 +59,20 @@ Capturas tomadas de los sitios publicados el 2027-01-01.
   <a href="https://kevincusnir.com/novadaw"><img src="./assets/gallery/2027-01-01/novadaw.jpg" width="49%" alt="Estudio de música y plantillas de inicio" /></a>
 </p>
 
-<details><summary>Portafolio 3D · escenas y primera versión de la casa</summary>
+**Portafolio 3D · escenas y primera versión de la casa**
 <p align="center">  <a href="./assets/gallery/2026-12-18/3d-worlds-showcase.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/3d-worlds-showcase-poster.jpg" /><img src="./assets/gallery/2026-12-18/3d-worlds-showcase.gif" width="49%" alt="Cuatro escenas del portafolio 3D" /></picture></a>
   <a href="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour-poster.jpg" /><img src="./assets/gallery/2026-12-18/casa-bat-yam-3d-tour.gif" width="49%" alt="Cinco vistas de la casa conceptual de Bat Yam" /></picture></a></p>
-</details>
 
 ### 🖼️ Galería
 
 <p align="center">
-  <a href="https://kevincusnir.com/ivritsheli/es"><img src="./assets/gallery/studio-219/today-en.webp" width="32%" alt="Lección ilustrada de hebreo" /></a>
-  <a href="https://kevincusnir.com/novamusiclab"><img src="./assets/gallery/2027-01-01/novamusiclab.jpg" width="32%" alt="Entrada al museo musical" /></a>
-  <a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/2027-01-01/novafit.jpg" width="32%" alt="Semana de ejemplo de la demo web de NovaFit" /></a>
-  <a href="https://kevincusnir.com/leonida/es"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="32%" alt="Guía bilingüe abierta en el prólogo" /></a>
+  <a href="https://kevincusnir.com/ivritsheli/es"><img src="./assets/gallery/studio-219/today-en.webp" width="49%" alt="Lección ilustrada de hebreo" /></a>
+  <a href="https://kevincusnir.com/ivritsheli/es"><img src="./assets/gallery/2027-01-01/ivritsheli.jpg" width="49%" alt="Lección En casa y en el trabajo, con palabras en hebreo ilustradas" /></a>
+  <a href="https://kevincusnir.com/novamusiclab"><img src="./assets/gallery/2027-01-01/novamusiclab.jpg" width="49%" alt="Entrada al museo musical" /></a>
+  <a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/2027-01-01/novafit.jpg" width="49%" alt="Semana de ejemplo de la demo web de NovaFit" /></a>
+  <a href="https://kevincusnir.com/leonida/es"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="49%" alt="Guía bilingüe abierta en el prólogo" /></a>
   <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><img src="./assets/gallery/studio-219/passkey.png" width="49%" alt="Interfaz de escritorio con cuentas ficticias" /></a>
-  <a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-filter-inline.gif" width="32%" alt="Ajuste del corte y la resonancia del filtro del sintetizador de bajo" /></picture></a>
+  <a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-filter-inline.gif" width="49%" alt="Ajuste del corte y la resonancia del filtro del sintetizador de bajo" /></picture></a>
   <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="49%" alt="Sitio de radio rock con micrófono de estudio" /></a>
 </p>
 <p align="center">
@@ -88,6 +88,8 @@ Ejemplo full-stack: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + Fas
 
 ### 🎧 Nova Music Lab
 
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/nova-music-product-tour-static.jpg" /><img src="./assets/nova-music-product-tour.gif" width="560" alt="Recorrido por Nova Music Lab 1.6.0, desde la entrada del museo hasta el Living Artist Atlas y los géneros" /></picture></p>
+
 **Nova Music Lab 1.6.0**, desplegada el **2026-12-27**, es una aplicación React 19/TypeScript local-first que presenta el archivo musical público de Kevin / Lirioth y permite que cada visitante convierta exportaciones compatibles de su propio historial en un museo privado dentro del navegador. El Living Artist Atlas puede recorrerse por escuchas o de la A a la Z, con biografías legibles, retratos, relaciones, géneros y procedencia transparente. El snapshot público contiene **82.661 reproducciones**, **20.908 canciones** y **6.593 entradas de nombres de artista** —no una afirmación de 6.593 personas únicas—; el **94,2 %** de las reproducciones tiene una familia analítica y 457 entradas cuentan con evidencia detallada separada de la clasificación automática.
 
 - [Demo pública](https://liriothteltanion.github.io/NovaMusicLab/)
@@ -95,6 +97,8 @@ Ejemplo full-stack: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + Fas
 - Pages sirve el commit `61e7c531c132` y la etiqueta del producto apunta a `e0d49d294034`. En la [ejecución del despliegue](https://github.com/LiriothTeltanion/NovaMusicLab/actions/runs/52148627836) pasaron los recorridos de navegador, los controles de privacidad y tamaño del paquete, y la prueba de Pages.
 
 ### א Ivrit Sheli
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/ivrit-sheli-2140-today-desktop.webp" /><img src="./assets/ivrit-sheli-2140-tour.gif" width="100%" alt="Recorrido de once segundos por Ivrit Sheli 2.14.0: pantalla Today en inglés, temas del diccionario ilustrado, perfil, metas del día y la misma pantalla en hebreo de derecha a izquierda" /></picture></p>
 
 **Ivrit Sheli 2.14.0** es un producto full-stack trilingüe para aprender hebreo desde situaciones reales. Enseña **300 palabras**, cada una con su propia pintura, un clip corto sin sonido, la transliteración y una frase. Cada día propone una lección según el nivel, las metas y los minutos del aprendiz, y el perfil suma 100 niveles, recompensas y un avatar propio. Conserva un modo local privado con SQLite y añade React 19/TypeScript, FastAPI, PostgreSQL 17, Alembic, Docker y una experiencia autenticada con límites explícitos. Su base verificada suma **536 pruebas de backend + 1348 de frontend = 1884 pruebas automatizadas**. La interfaz funciona en inglés, español y hebreo con RTL; el recorrido público usa datos sintéticos y mantiene desactivadas por defecto las llamadas pagadas a proveedores.
 
@@ -105,6 +109,8 @@ Ejemplo full-stack: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + Fas
 - El GIF y las capturas son los que publica el propio proyecto para la **2.14.0**, tomados el 27 dic 2026 en el commit `ae53f74d9ae9` con el aprendiz sintético del demo; la racha, el nivel y la precisión son valores de muestra. Son copias idénticas, byte a byte, de los archivos del proyecto, y se miraron una a una a tamaño completo. La matriz completa de navegador y la verificación de proveedores siguen siendo puertas aparte. No contienen historial privado, tokens ni registros de producción. El despliegue histórico de **Railway está apagado**.
 
 ### 💙 NovaFit
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/novafit-product-tour-static.png" /><img src="./assets/novafit-product-tour.gif" width="100%" alt="Recorrido por NovaFit 4.2.0 con datos de ejemplo: centro de mando, motivación, deporte y consejos, perfiles separados y la interfaz en inglés, español y hebreo" /></picture></p>
 
 NovaFit 4.4 es una aplicación local de escritorio y terminal con Python, Tkinter y SQLite. Incluye cuatro espacios de analítica —Command Center, Trend Lab, Consistency Map y Training Atlas—, 161 pruebas automatizadas, perfiles aislados, interfaz EN/ES/HE con RTL en hebreo, doce temas, Sport & Data Coach, reportes portátiles, migración segura, distribución para Windows y una vitrina PWA instalable en GitHub Pages. La web usa exclusivamente datos demostrativos y no lee ni publica el historial personal del escritorio.
 
@@ -117,17 +123,6 @@ Caso de colaboración real: portafolio bilingüe React/TypeScript para un educad
 
 - [Demo pública](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)
 - [Código fuente](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline)
-
-### 📚 Fullstack2026
-
-**[Ejercicios del curso](https://github.com/LiriothTeltanion/Fullstack2026)** · [Fibonacci en Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [Pedidos en SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [Calculadora en React](https://kevincusnir.netlify.app/react/lab-45/index.html)
-
-<a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Catálogo con filtros por semana y ejercicio" /></a>
-
-Mis catorce semanas de ejercicios en Developers Institute van desde Python y programación orientada a objetos hasta React y Redux. La [biblioteca](https://kevincusnir.netlify.app/code.html?demos=1) permite ejecutar 277 ejemplos y ver su código. Prueba a dividir entre cero en la calculadora y comprueba que el error no se guarda en el historial.
-
-- [Muestra de ejercicios](https://kevincusnir.netlify.app)
-- [Repositorio](https://github.com/LiriothTeltanion/Fullstack2026)
 
 ## Fortalezas comprobables
 
@@ -148,6 +143,19 @@ Ivrit Sheli 2.14.0 ya convierte ese objetivo full-stack en evidencia pública y 
 - Español — nativo
 - Inglés — profesional avanzado
 - Hebreo — competencia laboral local
+
+## Formación
+
+### 📚 Fullstack2026
+
+**[Ejercicios del curso](https://github.com/LiriothTeltanion/Fullstack2026)** · [Fibonacci en Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [Pedidos en SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [Calculadora en React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+
+<a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Catálogo con filtros por semana y ejercicio" /></a>
+
+Mis catorce semanas de ejercicios en Developers Institute van desde Python y programación orientada a objetos hasta React y Redux. La [biblioteca](https://kevincusnir.netlify.app/code.html?demos=1) permite ejecutar 277 ejemplos y ver su código. Prueba a dividir entre cero en la calculadora y comprueba que el error no se guarda en el historial.
+
+- [Muestra de ejercicios](https://kevincusnir.netlify.app)
+- [Repositorio](https://github.com/LiriothTeltanion/Fullstack2026)
 
 ## Contacto
 

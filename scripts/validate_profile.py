@@ -179,7 +179,8 @@ def validate_profile(
         if compact_summary not in content:
             problems.append("Compact profile must keep secondary sections collapsible.")
         for heading in expanded_headings:
-            if heading in content:
+            # Education carries the course capture, so both modes keep it in view.
+            if heading in content and "🎓" not in heading:
                 problems.append(
                     f"Compact profile unexpectedly contains expanded heading: {heading}"
                 )
