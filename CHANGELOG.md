@@ -7,7 +7,7 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
-## [2.19.0] — 2027-01-01 · Inside the Instruments — release-candidate
+## [2.19.0] — 2027-01-01 · Inside the Instruments — released
 
 ### Changed
 
