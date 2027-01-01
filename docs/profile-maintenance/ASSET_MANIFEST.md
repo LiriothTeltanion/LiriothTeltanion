@@ -57,8 +57,9 @@ authoritative check for missing local assets.
   motion is static and the monochrome variant has no blur. The mark does not
   replace Kevin Cusnir or Lirioth Teltanion with an unreadable symbol.
 - `assets/novafit-product-tour.gif` is the Profile 2.0 desktop motion proof for
-  NovaFit 4.2.0. `assets/novafit-product-tour-static.png` is the canonical mobile
-  and reduced-motion fallback. Both must tell the same recruiter-facing story,
+  NovaFit 4.2.0. Since Profile 2.19.1 it also plays on phones, and
+  `assets/novafit-product-tour-static.png` is the canonical reduced-motion
+  fallback. Both must tell the same recruiter-facing story,
   use clearly labeled seeded demo profiles and deterministic synthetic records,
   and exclude real wellness history, runtime databases, secrets and private
   exports. Profile 2.4 reduces the GIF to five deliberate scenes over the same

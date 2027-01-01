@@ -344,30 +344,75 @@ class GeneratedProfileContractTests(unittest.TestCase):
     def test_flagship_evidence_is_visible_without_opening_a_toggle(self) -> None:
         """GitHub renders <details> collapsed, so evidence inside one is invisible.
 
-        Still frames must remain visible in both modes. The Ivrit recording
-        also belongs in the reading flow, with the still chosen automatically
-        when someone has asked their device for less motion.
+        Still frames and recordings belong in the reading flow in both modes.
+        The still is chosen automatically when someone has asked their device
+        for less motion.
         """
         for mode, name in (
             (mode, name)
             for mode in ("compact", "expanded")
-            for name in ("Ivrit Sheli", "NovaFit")
+            for name in ("Nova Music Lab", "Ivrit Sheli", "NovaFit")
         ):
             content = build_profile.render_profile(self.data, mode)
             project = [p for p in self.data["projects"] if p["name"] == name][0]
-            still = project["media"]["static"]
-            tour = project["media"]["animation"]
+            if name == "Nova Music Lab":
+                still = project["portfolio_sync"]["media"]["profile-tour-static"]
+                tour = project["portfolio_sync"]["media"]["profile-tour"]
+            else:
+                still = project["media"]["static"]
+                tour = project["media"]["animation"]
             outside = re.sub(r"(?is)<details\b.*?</details>", "", content)
             with self.subTest(mode=mode, project=name):
                 self.assertIn(still, outside, f"{still} must render without a click")
-                if name == "Ivrit Sheli":
-                    pictures = re.findall(r"(?is)<picture>(.*?)</picture>", outside)
-                    clips = [picture for picture in pictures if tour in picture]
-                    self.assertEqual(1, len(clips))
-                    self.assertIn('media="(prefers-reduced-motion: reduce)"', clips[0])
-                    self.assertIn(f'srcset="./{still}"', clips[0])
-                else:
-                    self.assertNotIn(tour, outside, f"{tour} remains in the desktop walkthrough")
+                pictures = re.findall(r"(?is)<picture>(.*?)</picture>", outside)
+                clips = [picture for picture in pictures if tour in picture]
+                self.assertEqual(1, len(clips))
+                self.assertIn('media="(prefers-reduced-motion: reduce)"', clips[0])
+                self.assertIn(f'srcset="./{still}"', clips[0])
+
+    def test_no_language_hides_an_image_or_drops_a_gallery_capture(self) -> None:
+        """Collapsed sections may hold notes, never images.
+
+        The same captures and tours must stay in view in every language.
+        """
+        pages = {
+            mode: build_profile.render_profile(self.data, mode) for mode in ("compact", "expanded")
+        }
+        for name in ("PROFILE_ES.md", "PROFILE_HE.md"):
+            pages[name] = (ROOT / name).read_text(encoding="utf-8")
+        for page, content in pages.items():
+            with self.subTest(page=page):
+                for block in re.findall(r"(?is)<details\b.*?</details>", content):
+                    self.assertNotIn("<img", block)
+                for asset in (
+                    "gallery/2027-01-01/ivritsheli.jpg",
+                    "gallery/2027-01-01/novafit.jpg",
+                    "gallery/2027-01-01/fullstack2026.jpg",
+                    "nova-music-product-tour.gif",
+                    "ivrit-sheli-2140-tour.gif",
+                    "novafit-product-tour.gif",
+                    "gallery/2026-12-18/3d-worlds-showcase.gif",
+                    "gallery/2026-12-18/casa-bat-yam-3d-tour.gif",
+                ):
+                    self.assertEqual(1, content.count(f'src="./assets/{asset}"'), asset)
+                # The course is the last project on the page.
+                course = content.index("### 📚 Fullstack2026")
+                self.assertLess(content.rindex("\n### ", 0, course), course)
+                self.assertNotIn("\n### ", content[course + 1 :])
+
+    def test_markdown_links_never_sit_inside_an_html_block(self) -> None:
+        """GitHub prints Markdown as plain text until a blank line ends the HTML."""
+        pages = {
+            mode: build_profile.render_profile(self.data, mode) for mode in ("compact", "expanded")
+        }
+        for name in ("PROFILE_ES.md", "PROFILE_HE.md"):
+            pages[name] = (ROOT / name).read_text(encoding="utf-8")
+        for page, content in pages.items():
+            lines = content.splitlines()
+            for previous, line in zip(lines, lines[1:]):
+                if previous.endswith("</p>"):
+                    with self.subTest(page=page, line=line[:60]):
+                        self.assertNotRegex(line, r"^\**\[[^\]]+\]\(")
 
     def test_every_picture_source_can_actually_win(self) -> None:
         """A <source> whose file a broader earlier query already claims is dead.
@@ -486,6 +531,8 @@ class GeneratedProfileContractTests(unittest.TestCase):
             "3d-worlds-showcase-poster.jpg",
             "casa-bat-yam-3d-tour-poster.jpg",
             "gallery/studio-219/fit-week.png",
+            "gallery/studio-219/theme-spectrum-wide.webp",
+            "gallery/studio-219/training-atlas-1440.webp",
             "gallery/2027-01-01/leonida.jpg",
             "gallery/studio-219/neon-960.webp",
             "gallery/studio-219/today-en-940.webp",

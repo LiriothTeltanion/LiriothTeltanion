@@ -1,12 +1,12 @@
 {
-  "profile_version": "2.19.0",
+  "profile_version": "2.19.1",
   "release": {
-    "title": "Profile 2.19.0 — Inside the Instruments",
-    "tag": "v2.19.0",
+    "title": "Profile 2.19.1 — Tours in View",
+    "tag": "v2.19.1",
     "status": "released",
     "prepared_on": "2027-01-01",
-    "baseline": "Profile 2.18.1 — Portfolio Preview",
-    "summary": "Explore five musical instruments, a Hebrew lesson and two offline desktop apps.",
+    "baseline": "Profile 2.19.0 — Inside the Instruments",
+    "summary": "Watch the music, wellness and 3D tours without opening a section, next to the instruments and the Hebrew lesson.",
     "focus": [
       "Open four projects and follow their implementation links",
       "Watch short product demonstrations with still images for reduced motion",
