@@ -3,7 +3,7 @@
   "release": {
     "title": "Profile 2.18.1 — Portfolio Preview",
     "tag": "v2.18.1",
-    "status": "release-candidate",
+    "status": "released",
     "prepared_on": "2027-01-01",
     "baseline": "Profile 2.18.0 — Projects in Motion",
     "summary": "Preview the interactive portfolio in English, Spanish and Hebrew.",
