@@ -14,7 +14,7 @@
   <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />
 </picture>
 
-**Try my [coursework](https://github.com/LiriothTeltanion/Fullstack2026)** · [Python Fibonacci](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [SQL orders](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React calculator](https://kevincusnir.netlify.app/react/lab-45/index.html) · [Express API](https://github.com/LiriothTeltanion/Fullstack2026/blob/main/Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/CollaborativeStorytellingApp/server/routes/storiesRoutes.js)
+**Try my [coursework](https://github.com/LiriothTeltanion/Fullstack2026)** · [Python Fibonacci](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [SQL orders](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React calculator](https://kevincusnir.netlify.app/react/lab-45/index.html)
 
 [Snapshot](#-recruiter-snapshot) · [Projects](#-featured-projects) · [Evidence](#-engineering-evidence) · [Websites](#-live-websites) · [Global](#-global-communication) · [Contact](#-contact)
 
@@ -240,12 +240,10 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
 ### 🖼️ Gallery
 [Leonida Guide](https://kevincusnir.com/leonida) · [Fullstack 2026](https://kevincusnir.com/fullstack2026) · [Christopher Rodríguez](https://kevincusnir.com/christopher) · [All 14 projects](./docs/PROJECTS.md)
 <p align="center">
-  <a href="https://kevincusnir.com/leonida"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="32%" alt="Bilingual mission journal at the prologue" /></a>
-  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="32%" alt="Coursework browser with week and exercise filters" /></a>
-  <a href="https://kevincusnir.com/christopher"><img src="./assets/gallery/2027-01-01/christopher.jpg" width="32%" alt="English teacher portfolio and course selection" /></a>
-  <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="32%" alt="Rock radio site with a studio microphone" /></a>
-  <a href="https://kevincusnir.com/herolo"><img src="./assets/gallery/2027-01-01/herolo.jpg" width="32%" alt="Weather search and forecast for a sample city" /></a>
-  <a href="https://kevincusnir.com/storytelling"><img src="./assets/gallery/2027-01-01/storytelling.jpg" width="32%" alt="Sign-in and registration tabs for the collaborative editor" /></a>
+  <a href="https://kevincusnir.com/leonida"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="49%" alt="Bilingual mission journal at the prologue" /></a>
+  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Coursework browser with week and exercise filters" /></a>
+  <a href="https://kevincusnir.com/christopher"><img src="./assets/gallery/2027-01-01/christopher.jpg" width="49%" alt="English teacher portfolio and course selection" /></a>
+  <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="49%" alt="Rock radio site with a studio microphone" /></a>
 </p>
 <p align="center">
   <a href="https://kevincusnir.com/en/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, a 3D digital sculpture by Lirioth Teltanion inside my online portfolio: a glass lily over a night sea, captured 2026-12-17" /></a>

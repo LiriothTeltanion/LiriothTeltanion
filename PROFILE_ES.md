@@ -71,11 +71,9 @@ Capturas tomadas de los sitios publicados el 2027-01-01.
   <a href="https://kevincusnir.com/novamusiclab"><img src="./assets/gallery/2027-01-01/novamusiclab.jpg" width="32%" alt="Entrada al museo musical" /></a>
   <a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/2027-01-01/novafit.jpg" width="32%" alt="Semana de ejemplo de la demo web de NovaFit" /></a>
   <a href="https://kevincusnir.com/leonida/es"><img src="./assets/gallery/2027-01-01/leonida.jpg" width="32%" alt="Guía bilingüe abierta en el prólogo" /></a>
-  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="32%" alt="Catálogo con filtros por semana y ejercicio" /></a>
+  <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Catálogo con filtros por semana y ejercicio" /></a>
   <a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-filter-inline.gif" width="32%" alt="Ajuste del corte y la resonancia del filtro del sintetizador de bajo" /></picture></a>
-  <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="32%" alt="Sitio de radio rock con micrófono de estudio" /></a>
-  <a href="https://kevincusnir.com/herolo"><img src="./assets/gallery/2027-01-01/herolo.jpg" width="32%" alt="Buscador del tiempo y pronóstico para una ciudad" /></a>
-  <a href="https://kevincusnir.com/storytelling"><img src="./assets/gallery/2027-01-01/storytelling.jpg" width="32%" alt="Formulario de acceso a las historias colaborativas" /></a>
+  <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="49%" alt="Sitio de radio rock con micrófono de estudio" /></a>
 </p>
 <p align="center">
   <a href="https://kevincusnir.com/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, una escultura digital 3D de Lirioth Teltanion dentro de mi portafolio: un lirio de cristal sobre un mar nocturno" /></a>

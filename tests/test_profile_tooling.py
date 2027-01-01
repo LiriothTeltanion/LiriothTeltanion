@@ -778,8 +778,8 @@ class GeneratedProfileContractTests(unittest.TestCase):
         gallery = (ROOT / "docs/PROJECTS.md").read_text(encoding="utf-8")
         for slug in (
             "ivritsheli", "leonida", "novamusiclab", "fullstack2026", "novafit",
-            "passkey/demo", "casabatyam3d", "novadaw", "jetstream89", "herolo",
-            "storytelling", "christopher", "bitpip", "portfolio",
+            "passkey/demo", "casabatyam3d", "novadaw", "jetstream89",
+            "christopher", "bitpip", "portfolio",
         ):
             self.assertIn(f"](https://kevincusnir.com/{slug})", gallery)
             for suffix in ("", "-mobile"):
@@ -789,7 +789,7 @@ class GeneratedProfileContractTests(unittest.TestCase):
 
     def test_public_gallery_matches_the_approved_collection(self) -> None:
         gallery = (ROOT / "docs/PROJECTS.md").read_text(encoding="utf-8")
-        self.assertEqual(len(re.findall(r"^## \[", gallery, re.MULTILINE)), 14)
+        self.assertEqual(len(re.findall(r"^## \[", gallery, re.MULTILINE)), 12)
         directory = ROOT / "assets/gallery/2027-01-01"
         for recording in ("ivrit-lesson", "nova-daw-drums", "nova-daw-filter", "casa-bat-yam", "vocal-tuning", "nova-sintes"):
             picture = next(tag for tag in re.findall(r"<picture>.*?</picture>", gallery) if recording + ".gif" in tag)
