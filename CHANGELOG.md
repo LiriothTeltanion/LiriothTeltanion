@@ -7,6 +7,13 @@ patch for a narrow correction.
 
 ## [Unreleased]
 
+## [2.19.3] — 2027-01-01 · Fullstack Course Links — release-candidate
+
+### Fixed
+
+- Route Fullstack2026 catalogue links to the canonical portfolio and runnable examples to the up-to-date Vercel deployment in the English, Spanish and Hebrew profiles.
+- Keep the signed profile galleries, animated assets and existing published releases intact.
+
 ## [2.19.2] — 2027-01-01 · Signed in Three Languages — released
 
 ### Added

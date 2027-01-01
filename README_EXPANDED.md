@@ -1,4 +1,4 @@
-<!-- profile-version: 2.19.2; release-tag: v2.19.2; release-title: Profile 2.19.2 — Signed in Three Languages -->
+<!-- profile-version: 2.19.3; release-tag: v2.19.3; release-title: Profile 2.19.3 — Fullstack Course Links -->
 
 <a id="top"></a><div align="center">
 
@@ -315,8 +315,8 @@ I sign my music tools, visual experiments and generative art as **Lirioth Teltan
 <a href="https://kevincusnir.com/fullstack2026"><img src="./assets/gallery/2027-01-01/fullstack2026.jpg" width="49%" alt="Course exercises with a week selector and live demos" /></a>
 
 277 demo entries across fourteen weeks, with 100+ test files and CI. Each exercise folder has a browser demo and a source viewer.  
-[Open Fullstack2026 live demo](https://kevincusnir.netlify.app) · [Fullstack2026 source](https://github.com/LiriothTeltanion/Fullstack2026) · [Developers Institute exercises](https://kevincusnir.netlify.app/code.html?demos=1)  
-[Python Fibonacci](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [SQL orders](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React calculator](https://kevincusnir.netlify.app/react/lab-45/index.html)
+[Open Fullstack2026 live demo](https://kevincusnir.com/fullstack2026) · [Fullstack2026 source](https://github.com/LiriothTeltanion/Fullstack2026) · [Developers Institute exercises](https://kevincusnir.com/fullstack2026)  
+[Python Fibonacci](https://kevin-fullstack2026.vercel.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [SQL orders](https://kevin-fullstack2026.vercel.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React calculator](https://kevin-fullstack2026.vercel.app/react/lab-45/index.html)
 
 ---
 
