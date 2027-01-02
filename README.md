@@ -243,6 +243,10 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
   <a href="https://kevincusnir.com/en/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, a 3D digital sculpture by Lirioth Teltanion inside my online portfolio: a glass lily over a night sea, captured 2026-12-17" /></a>
   <img src="./assets/gallery/2026-12-17/estudio-nova.jpg" width="49%" alt="Estudio Nova, the 3D virtual office for my AI agents that runs locally on my PC, shown in visit mode with desks, plants and a balcony, captured 2026-12-15" />
 </p>
+<p align="center"><strong>Interface archive · December 2026 to January 2027</strong><br />
+  <img src="./assets/gallery/2026-12-21/ivrit-v3-he.jpg" width="39%" alt="Hebrew lesson three, desktop view from December 21" />
+  <img src="./assets/gallery/2026-12-21/ivrit-v3-he-narrow.jpg" width="17%" alt="The same Hebrew lesson on a narrow screen" />
+  <img src="./assets/gallery/2027-01-01/novadaw.jpg" width="39%" alt="January 1 view of the Nova DAW sequencer and arrangement" /></p>
 
 [🎧 Nova Music Lab live](https://liriothteltanion.github.io/NovaMusicLab/) · [א Ivrit Sheli live](https://ivrit-sheli.onrender.com)
 

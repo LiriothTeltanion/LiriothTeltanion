@@ -181,3 +181,7 @@ The public entry screen offers login and registration. Writing a chapter require
 **2026-12-21**
 
 <p><img src="../assets/gallery/2026-12-21/herolo-weather.jpg" width="49%" alt="Herolo forecast, 2026-12-21" /> <img src="../assets/gallery/2026-12-21/storytelling.jpg" width="49%" alt="Collaborative Stories, 2026-12-21" /></p>
+
+**Nova Music Lab · Spanish mobile edition**
+
+<img src="../assets/nova-music-live-preview-mobile.jpg" width="32%" alt="Mobile music archive with Spanish labels" />
