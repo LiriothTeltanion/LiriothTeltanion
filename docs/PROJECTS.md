@@ -154,25 +154,7 @@ These silent recordings show what changes when you use the controls. Select a re
 
 [Back to top](#project-gallery)
 
-## Coursework archive
-
-## [Collaborative Stories](https://fullstack2026-storytelling.vercel.app/)
-
-The public entry screen offers login and registration. Writing a chapter requires an account.
-
-<p><a href="../assets/gallery/2027-01-01/storytelling.jpg"><img src="../assets/gallery/2027-01-01/storytelling.jpg" width="71%" alt="Sign-in and registration tabs for the collaborative editor, desktop layout" /></a> &nbsp; <a href="../assets/gallery/2027-01-01/storytelling-mobile.jpg"><img src="../assets/gallery/2027-01-01/storytelling-mobile.jpg" width="21%" alt="Sign-in and registration tabs for the collaborative editor, phone layout" /></a></p>
-
-[Open demo](https://fullstack2026-storytelling.vercel.app/) · [Source](https://github.com/LiriothTeltanion/Fullstack2026) · [Back to top](#project-gallery)
-
-### Earlier layouts
-
-**2026-12-17**
-
-<p><img src="../assets/gallery/2026-12-17/storytelling.jpg" width="49%" alt="Collaborative Stories, 2026-12-17" /></p>
-
-**2026-12-21**
-
-<p><img src="../assets/gallery/2026-12-21/storytelling.jpg" width="49%" alt="Collaborative Stories, 2026-12-21" /></p>
+## Earlier layouts
 
 **Nova Music Lab · Spanish mobile edition**
 

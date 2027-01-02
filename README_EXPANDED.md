@@ -236,7 +236,6 @@ The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, 
   <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><img src="./assets/gallery/studio-219/passkey.png" width="49%" alt="Offline desktop vault with ten fictional entries" /></a>
   <a href="https://kevincusnir.com/christopher"><img src="./assets/gallery/2027-01-01/christopher.jpg" width="49%" alt="English teacher portfolio and course selection" /></a>
   <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="49%" alt="Rock radio site with a studio microphone" /></a>
-  <a href="./docs/PROJECTS.md#collaborative-stories"><img src="./assets/gallery/2027-01-01/storytelling.jpg" width="49%" alt="Sign-in and registration tabs for the collaborative editor" /></a>
 </p>
 <p align="center">
   <a href="https://kevincusnir.com/en/"><img src="./assets/gallery/2026-12-17/crystal-signal.jpg" width="49%" alt="Crystal Signal, a 3D digital sculpture by Lirioth Teltanion inside my online portfolio: a glass lily over a night sea, captured 2026-12-17" /></a>
