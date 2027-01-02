@@ -921,9 +921,22 @@ class GeneratedProfileContractTests(unittest.TestCase):
                 self.assertEqual(gallery.count(f'src="../{file}"'), 1)
                 self.assertTrue((ROOT / file).read_bytes().startswith(b"\xff\xd8\xff"))
 
+    def test_coursework_remains_visible_in_every_language(self) -> None:
+        gallery = (ROOT / "docs/PROJECTS.md").read_text(encoding="utf-8")
+        for app in ("herolo", "storytelling"):
+            for page in ("README.md", "README_EXPANDED.md", "PROFILE_ES.md", "PROFILE_HE.md"):
+                markup = (ROOT / page).read_text(encoding="utf-8")
+                self.assertIn(f'src="./assets/gallery/2027-01-01/{app}.jpg"', markup)
+            for day in ("2026-12-17", "2026-12-21", "2027-01-01"):
+                name = "herolo-weather" if app == "herolo" and day.startswith("2026") else app
+                for suffix in (("", "-mobile") if day.startswith("2027") else ("",)):
+                    path = f"assets/gallery/{day}/{name}{suffix}.jpg"
+                    self.assertEqual(gallery.count(f'src="../{path}"'), 1)
+                    self.assertTrue((ROOT / path).is_file())
+
     def test_public_gallery_matches_the_approved_collection(self) -> None:
         gallery = (ROOT / "docs/PROJECTS.md").read_text(encoding="utf-8")
-        self.assertEqual(len(re.findall(r"^## \[", gallery, re.MULTILINE)), 12)
+        self.assertEqual(len(re.findall(r"^## \[", gallery, re.MULTILINE)), 14)
         directory = ROOT / "assets/gallery/2027-01-01"
         for recording in ("ivrit-lesson", "nova-daw-drums", "nova-daw-filter", "casa-bat-yam", "vocal-tuning", "nova-sintes"):
             picture = next(tag for tag in re.findall(r"<picture>.*?</picture>", gallery) if recording + ".gif" in tag)
