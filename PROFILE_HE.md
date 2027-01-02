@@ -94,6 +94,8 @@
 
 ## פרויקטים מרכזיים
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/sections/project-path-he-still.svg" /><img src="./assets/readme/sections/project-path-he.svg" width="100%" alt="שלושה שלבים: כתיבת קוד, ממשק ובדיקת התפקוד." /></picture>
+
 ### 🎧 Nova Music Lab
 
 <a href="https://liriothteltanion.github.io/NovaMusicLab/"><picture><source media="(max-width: 640px)" srcset="./assets/nova-music-live-preview-mobile-en.webp" /><img src="./assets/nova-music-live-preview.jpg" width="100%" alt="מסך הבית של Nova Music Lab 1.6.0 עם מוזיאון ההדגמה, הניווט והכפתורים הראשיים" /></picture></a>
@@ -155,6 +157,8 @@
 - עברית — רמת עבודה מקומית
 
 ## לימודים
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/sections/study-path-he-still.svg" /><img src="./assets/readme/sections/study-path-he.svg" width="100%" alt="מחברת, קוד ושלבים מחוברים מובילים להדגמה אינטראקטיבית." /></picture>
 
 ### 📚 Fullstack2026
 

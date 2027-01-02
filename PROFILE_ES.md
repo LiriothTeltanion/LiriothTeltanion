@@ -86,6 +86,8 @@ Ejemplo full-stack: [Ivrit Sheli](https://ivrit-sheli.onrender.com) (React + Fas
 
 ## Proyectos principales
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/sections/project-path-es-still.svg" /><img src="./assets/readme/sections/project-path-es.svg" width="100%" alt="Tres etapas conceptuales de producto: escribir, explorar una interfaz y comprobarla." /></picture>
+
 ### 🎧 Nova Music Lab
 
 <a href="https://liriothteltanion.github.io/NovaMusicLab/"><picture><source media="(max-width: 640px)" srcset="./assets/nova-music-live-preview-mobile.jpg" /><img src="./assets/nova-music-live-preview.jpg" width="100%" alt="Portada de Nova Music Lab 1.6.0 con el museo de demostración, la navegación y los accesos principales" /></picture></a>
@@ -147,6 +149,8 @@ Ivrit Sheli 2.14.0 ya convierte ese objetivo full-stack en evidencia pública y 
 - Hebreo — competencia laboral local
 
 ## Formación
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/sections/study-path-es-still.svg" /><img src="./assets/readme/sections/study-path-es.svg" width="100%" alt="Un cuaderno, código y pasos enlazados llevan a una demostración; el curso conserva su propia sección." /></picture>
 
 ### 📚 Fullstack2026
 

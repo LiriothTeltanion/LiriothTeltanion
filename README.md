@@ -7,12 +7,7 @@
 **Beersheba, Israel** · <img src="./assets/service-marks/site.svg" width="18" height="18" alt="" aria-hidden="true" /> [Portfolio](https://kevincusnir.com/en/) · <img src="./assets/service-marks/resume.svg" width="18" height="18" alt="" aria-hidden="true" /> [English CV](https://github.com/LiriothTeltanion/CV/blob/main/CV_EN.md) · <img src="./assets/service-marks/connect.svg" width="18" height="18" alt="" aria-hidden="true" /> [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) · <img src="./assets/service-marks/mail.svg" width="18" height="18" alt="" aria-hidden="true" /> [Email Kevin](mailto:kevincusnir@gmail.com) · [Español](./PROFILE_ES.md) · [עברית](./PROFILE_HE.md)<br>
 **[All projects](https://kevincusnir.com/links/)** · <img src="./assets/service-marks/gallery.svg" width="18" height="18" alt="" aria-hidden="true" /> [Desktop & mobile gallery](./docs/PROJECTS.md) · [Linktree](https://linktr.ee/kevincusnir)
 
-<picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" />
-  <source media="(max-width: 640px)" srcset="./assets/profile-banner-mobile-animated.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-static.svg" />
-  <img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" />
-</picture>
+<picture><source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-mobile-static.svg" /><source media="(max-width: 640px)" srcset="./assets/profile-banner-mobile-animated.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-static.svg" /><img src="./assets/profile-banner-animated.svg" width="100%" alt="Portrait of Kevin Cusnir with the Lirioth Teltanion creative identity, KC star LT signature and frontend, full-stack and creative engineering focus" /></picture>
 
 **[Play a synth](https://kevincusnir.com/novadaw) · [Take a Hebrew lesson](https://kevincusnir.com/ivritsheli) · [Browse the desktop apps](./docs/PROJECTS.md#desktop-workspaces)**
 
@@ -65,6 +60,8 @@ Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 ---
 
 ## 🚀 Featured projects
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/sections/project-path-still.svg" /><img src="./assets/readme/sections/project-path.svg" width="100%" alt="Three conceptual product stages: writing code, exploring an interface and checking its behavior." /></picture>
 
 ### 🎧 Nova Music Lab
 
@@ -314,6 +311,8 @@ I sign my music tools, visual experiments and generative art as **Lirioth Teltan
 </details>
 
 ## 🎓 Education and structured learning
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/sections/study-path-still.svg" /><img src="./assets/readme/sections/study-path.svg" width="100%" alt="An open notebook, code bracket and linked steps lead to an interactive demo; educational projects stay in their course section." /></picture>
 
 **Full-Stack Development — Developers Institute, Israel**  
 2025–2026  
