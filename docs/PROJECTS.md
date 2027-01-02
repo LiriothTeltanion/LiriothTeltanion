@@ -156,14 +156,6 @@ These silent recordings show what changes when you use the controls. Select a re
 
 ## Coursework archive
 
-## [Herolo Weather](https://fullstack2026-herolo.onrender.com/)
-
-Search for a city and compare its daily forecasts. The service may take a moment to start.
-
-<p><a href="../assets/gallery/2027-01-01/herolo.jpg"><img src="../assets/gallery/2027-01-01/herolo.jpg" width="71%" alt="Weather search and forecast for a sample city, desktop layout" /></a> &nbsp; <a href="../assets/gallery/2027-01-01/herolo-mobile.jpg"><img src="../assets/gallery/2027-01-01/herolo-mobile.jpg" width="21%" alt="Weather search and forecast for a sample city, phone layout" /></a></p>
-
-[Open demo](https://fullstack2026-herolo.onrender.com/) · [Source](https://github.com/LiriothTeltanion/Fullstack2026) · [Back to top](#project-gallery)
-
 ## [Collaborative Stories](https://fullstack2026-storytelling.vercel.app/)
 
 The public entry screen offers login and registration. Writing a chapter requires an account.
@@ -176,11 +168,11 @@ The public entry screen offers login and registration. Writing a chapter require
 
 **2026-12-17**
 
-<p><img src="../assets/gallery/2026-12-17/herolo-weather.jpg" width="49%" alt="Herolo forecast, 2026-12-17" /> <img src="../assets/gallery/2026-12-17/storytelling.jpg" width="49%" alt="Collaborative Stories, 2026-12-17" /></p>
+<p><img src="../assets/gallery/2026-12-17/storytelling.jpg" width="49%" alt="Collaborative Stories, 2026-12-17" /></p>
 
 **2026-12-21**
 
-<p><img src="../assets/gallery/2026-12-21/herolo-weather.jpg" width="49%" alt="Herolo forecast, 2026-12-21" /> <img src="../assets/gallery/2026-12-21/storytelling.jpg" width="49%" alt="Collaborative Stories, 2026-12-21" /></p>
+<p><img src="../assets/gallery/2026-12-21/storytelling.jpg" width="49%" alt="Collaborative Stories, 2026-12-21" /></p>
 
 **Nova Music Lab · Spanish mobile edition**
 
