@@ -537,10 +537,26 @@ class GeneratedProfileContractTests(unittest.TestCase):
         offline = {**ivrit, "portfolio_sync": {**ivrit["portfolio_sync"], "demo_status": "unavailable"}}
         self.assertEqual(build_profile._render_public_lesson(offline), [])
 
+    def test_localized_novafit_evidence_matches_public_snapshot(self) -> None:
+        snapshot = ROOT / "data" / "project-snapshots" / "novafit.json"
+        manifest = json.loads(snapshot.read_text(encoding="utf-8"))
+        count = manifest["quality"]["automated_tests_discovered"]
+        for filename, label in (
+            ("PROFILE_ES.md", "pruebas automatizadas"),
+            ("PROFILE_HE.md", "בדיקות אוטומטיות"),
+        ):
+            with self.subTest(filename=filename):
+                lines = (ROOT / filename).read_text(encoding="utf-8").splitlines()
+                evidence = [line for line in lines if "NovaFit" in line and label in line]
+                self.assertEqual(len(evidence), 1)
+                self.assertRegex(evidence[0], rf"(?<!\d){count} {label}")
+
     def test_compact_profile_keeps_responsive_and_privacy_contracts(self) -> None:
         content = build_profile.render_profile(self.data, "compact")
         nova_sync = self.data["projects"][0]["portfolio_sync"]
 
+        manifest_path = ROOT / "data" / "project-snapshots" / "novafit.json"
+        fit = json.loads(manifest_path.read_text(encoding="utf-8"))
         self.assertLessEqual(
             len(content.splitlines()), validate_profile.STRUCTURAL_LINE_CEILING
         )
@@ -583,8 +599,8 @@ class GeneratedProfileContractTests(unittest.TestCase):
             "gallery/studio-219/today-en-940.webp",
             "[Desktop & mobile gallery](./docs/PROJECTS.md)",
             "Source manifest v4.4.0",
-            "161 discovered automated tests",
-            "70 public visual assets",
+            f"{fit['quality']['automated_tests_discovered']} discovered automated tests",
+            f"{fit['assets']['count']} public visual assets",
             "Latest Windows release](https://github.com/LiriothTeltanion/NovaFit/releases/latest)",
             "Nova Music Lab source",
             "536 backend + 1348 frontend = 1884 tests",

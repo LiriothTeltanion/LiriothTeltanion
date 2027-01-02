@@ -21,7 +21,7 @@
   "theme_count": 12,
   "quality": {
     "workflow": ".github/workflows/quality.yml",
-    "automated_tests_discovered": 161,
+    "automated_tests_discovered": 185,
     "verification_command": "VERIFY_ALL.bat",
     "release_audit": "python tools/package_audit.py --strict-distribution",
     "pages_audit": "python tools/site_audit.py --site-root _site --base-path /NovaFit/"
@@ -67,8 +67,8 @@
     "site_publishes_runtime_data": false
   },
   "assets": {
-    "count": 70,
-    "total_bytes": 29605085,
+    "count": 72,
+    "total_bytes": 29618271,
     "hero": "assets/novafit-ultimate-banner-animated.svg",
     "poster": "assets/novafit-week-en.png",
     "hebrew": "assets/novafit-week-he.png",
