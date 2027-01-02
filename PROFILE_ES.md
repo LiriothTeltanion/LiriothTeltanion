@@ -74,7 +74,6 @@ Capturas tomadas de los sitios publicados el 2027-01-01.
   <a href="https://github.com/LiriothTeltanion/PassKey-Desktop"><img src="./assets/gallery/studio-219/passkey.png" width="49%" alt="Interfaz de escritorio con cuentas ficticias" /></a>
   <a href="https://kevincusnir.com/novadaw"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/gallery/2027-01-01/nova-daw-filter.jpg" /><img src="./assets/gallery/2027-01-01/nova-daw-filter-inline.gif" width="49%" alt="Ajuste del corte y la resonancia del filtro del sintetizador de bajo" /></picture></a>
   <a href="https://kevincusnir.com/jetstream89"><img src="./assets/gallery/2027-01-01/jetstream89.jpg" width="49%" alt="Sitio de radio rock con micrófono de estudio" /></a>
-  <a href="./docs/PROJECTS.md#herolo-weather"><img src="./assets/gallery/2027-01-01/herolo.jpg" width="49%" alt="Buscador del tiempo y pronóstico para una ciudad" /></a>
   <a href="./docs/PROJECTS.md#collaborative-stories"><img src="./assets/gallery/2027-01-01/storytelling.jpg" width="49%" alt="Formulario de acceso a las historias colaborativas" /></a>
 </p>
 <p align="center">
