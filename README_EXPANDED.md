@@ -33,7 +33,7 @@ I build music tools and Hebrew learning apps with JavaScript, React, TypeScript,
 <td width="50%" valign="top"><a href="https://kevincusnir.com/ivritsheli"><img src="./assets/gallery/studio-219/today-en-940.webp" width="100%" alt="The first Hebrew lesson with the park scene and listening controls" /></a><br><img src="./assets/service-marks/ivrit.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>Ivrit Sheli</strong><br>Hear a Hebrew word and use it in a sentence.<br><sub>React · FastAPI · PostgreSQL · 1884 tests</sub><br><a href="https://kevincusnir.com/ivritsheli">Open</a> · <a href="https://github.com/LiriothTeltanion/IvritSheli">Code</a></td>
 </tr><tr>
 <td width="50%" valign="top"><a href="https://kevincusnir.com/novadaw"><img src="./assets/gallery/studio-219/neon-960.webp" width="100%" alt="Neon keyboard and chord pads with English preview labels" /></a><br><img src="./assets/service-marks/synth.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>Nova DAW Studio</strong><br>Shape a synth sound and export MIDI tracks.<br><sub>JavaScript · Web Audio · MIDI</sub><br><a href="https://kevincusnir.com/novadaw">Open</a> · <a href="https://github.com/LiriothTeltanion/NovaDAW-Studio">Code</a></td>
-<td width="50%" valign="top"><a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/studio-219/fit-week.png" width="100%" alt="Desktop step chart with synthetic records and the weekly average" /></a><br><img src="./assets/service-marks/fit.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>NovaFit</strong><br>Compare a week of activity in a local journal.<br><sub>Python · Tkinter · SQLite · 161 tests</sub><br><a href="https://kevincusnir.com/novafit">Browser sample</a> · <a href="https://github.com/LiriothTeltanion/NovaFit">Code</a></td>
+<td width="50%" valign="top"><a href="https://kevincusnir.com/novafit"><img src="./assets/gallery/studio-219/fit-week.png" width="100%" alt="Desktop step chart with synthetic records and the weekly average" /></a><br><img src="./assets/service-marks/fit.svg" width="21" height="21" alt="" aria-hidden="true" /> <strong>NovaFit</strong><br>Compare a week of activity in a local journal.<br><sub>Python · Tkinter · SQLite · 185 tests</sub><br><a href="https://kevincusnir.com/novafit">Browser sample</a> · <a href="https://github.com/LiriothTeltanion/NovaFit">Code</a></td>
 </tr></table>
 
 ### Inside the projects
@@ -132,7 +132,7 @@ Drag an operator ring to shape an electric piano, or switch the string section f
 
 **Status:** Active v4.4.0 local-first desktop product · **Stack:** Python · Tkinter · SQLite · Requests · Faker · Matplotlib<br>
 **Problem → solution:** Daily wellness data should remain portable, understandable and private. A local-first Windows wellness intelligence studio with isolated profiles, English, Spanish and Hebrew RTL, efficient motion, explainable analytics, complete verified backups and one-click self-repair.<br>
-**Evidence:** 161 discovered automated tests, 12 themes, EN/ES/HE RTL UX, verified complete backups, 70 public visual assets, one-click verification and strict release audit · **Role signal:** Python application architecture · desktop UX · SQLite migrations · i18n/RTL · analytics · release engineering<br>
+**Evidence:** 185 discovered automated tests, 12 themes, EN/ES/HE RTL UX, verified complete backups, 72 public visual assets, one-click verification and strict release audit · **Role signal:** Python application architecture · desktop UX · SQLite migrations · i18n/RTL · analytics · release engineering<br>
 [Open NovaFit live demo](https://liriothteltanion.github.io/NovaFit/) · [NovaFit source](https://github.com/LiriothTeltanion/NovaFit)
 
 <picture>
@@ -158,7 +158,7 @@ Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demo
 
 **Manifest-backed product summary:** A local-first Windows wellness intelligence studio with isolated profiles, English, Spanish and Hebrew RTL, efficient motion, explainable analytics, complete verified backups and one-click self-repair.
 
-**Source manifest v4.4.0:** 161 discovered automated tests · 12 themes · 70 public visual assets · EN/ES/HE with Hebrew RTL · complete verified backups · installable static showcase. Windows builds may lag behind.
+**Source manifest v4.4.0:** 185 discovered automated tests · 12 themes · 72 public visual assets · EN/ES/HE with Hebrew RTL · complete verified backups · installable static showcase. Windows builds may lag behind.
 
 **12 curated themes:** Midnight Neon · Aurora Borealis · Negev Sunrise · Ocean Depth · Forest Focus · Rose Quartz · Cloud Day · Solar Paper · High Contrast · Royal Sapphire · Cyber Lime · Sunset Arcade.
 
@@ -173,7 +173,7 @@ Training Atlas is profile-independent. The theme sheet uses unnamed, seeded demo
 
 Each profile owns isolated records, goals, language, theme and activity preferences. English and Spanish use LTR; Hebrew moves the shell to RTL. Suggestions expose data confidence and reasons while avoiding medical claims.
 
-The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, runs 161 discovered automated tests, preserves an existing user database in workspace mode, and uses `VERIFY_ALL.bat` plus `python tools/package_audit.py --strict-distribution` for reproducible verification and clean downloadable releases.
+The checker repairs a local `.venv`, validates Matplotlib and `Asia/Jerusalem`, runs 185 discovered automated tests, preserves an existing user database in workspace mode, and uses `VERIFY_ALL.bat` plus `python tools/package_audit.py --strict-distribution` for reproducible verification and clean downloadable releases.
 
 </details>
 

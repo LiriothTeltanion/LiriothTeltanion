@@ -122,7 +122,7 @@
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/novafit-product-tour-static.png" /><img src="./assets/novafit-product-tour.gif" width="100%" alt="סיור ב־NovaFit 4.2.0 עם נתוני הדגמה: מרכז הבקרה, מוטיבציה, ספורט והמלצות, פרופילים נפרדים והממשק באנגלית, בספרדית ובעברית" /></picture></p>
 
-‏NovaFit 4.4 היא אפליקציה מקומית לשולחן העבודה ולשורת הפקודה ב־Python, Tkinter ו־SQLite. היא כוללת ארבעה מרחבי אנליטיקה — Command Center, Trend Lab, Consistency Map ו־Training Atlas — ‏161 בדיקות אוטומטיות, פרופילים מבודדים, ממשק EN/ES/HE עם RTL בעברית, 12 ערכות נושא, Sport & Data Coach, דוחות ניידים, מיגרציה בטוחה, הפצה ל־Windows ואתר PWA ניתן להתקנה ב־GitHub Pages. האתר משתמש אך ורק בנתוני הדגמה, ואינו קורא או מפרסם את ההיסטוריה האישית מהמחשב.
+‏NovaFit 4.4 היא אפליקציה מקומית לשולחן העבודה ולשורת הפקודה ב־Python, Tkinter ו־SQLite. היא כוללת ארבעה מרחבי אנליטיקה — Command Center, Trend Lab, Consistency Map ו־Training Atlas — ‏185 בדיקות אוטומטיות, פרופילים מבודדים, ממשק EN/ES/HE עם RTL בעברית, 12 ערכות נושא, Sport & Data Coach, דוחות ניידים, מיגרציה בטוחה, הפצה ל־Windows ואתר PWA ניתן להתקנה ב־GitHub Pages. האתר משתמש אך ורק בנתוני הדגמה, ואינו קורא או מפרסם את ההיסטוריה האישית מהמחשב.
 
 - [פתיחת הדמו האינטראקטיבי](https://liriothteltanion.github.io/NovaFit/)
 - [קוד מקור](https://github.com/LiriothTeltanion/NovaFit)
